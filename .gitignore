@@ -1,0 +1,26 @@
+# Cloudflare Worker files
+worker/
+wrangler.toml
+
+# Local environment
+.DS_Store
+.claude/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node (if any)
+node_modules/
+package-lock.json

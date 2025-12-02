@@ -1,0 +1,4074 @@
+  1
+00:00:04,347 --> 00:00:06,612
+Announcer: The last word in
+podcasting news.
+
+2
+00:00:06,612 --> 00:00:11,762
+This is the Pod News Weekly
+Review with James Cridland and
+
+3
+00:00:11,884 --> 00:00:12,627
+Sam Sethi.
+
+4
+00:00:14,441 --> 00:00:15,724
+James Cridland: Hello, I'm James
+Cridland.
+
+5
+00:00:15,724 --> 00:00:17,167
+I'm the editor of Pod News.
+
+6
+00:00:17,167 --> 00:00:20,844
+Sam and I are away this week,
+but we don't want to leave you
+
+7
+00:00:20,884 --> 00:00:23,310
+empty handed, so we thought we'd
+give you this.
+
+8
+00:00:23,310 --> 00:00:27,067
+This is a great interview with
+Norma Jean Belenke, who Sam
+
+9
+00:00:27,187 --> 00:00:28,611
+caught up with last week.
+
+10
+00:00:28,611 --> 00:00:32,424
+She's just launched a new
+podcast called Podbiz all about
+
+11
+00:00:32,524 --> 00:00:36,031
+how podcasts make money, and
+it's a great listen.
+
+12
+00:00:36,031 --> 00:00:36,753
+Enjoy it.
+
+13
+00:00:36,753 --> 00:00:39,286
+This podcast is sponsored by
+Buzzsprout, with the tools,
+
+14
+00:00:39,466 --> 00:00:42,862
+support and community to ensure
+you keep podcasting.
+
+15
+00:00:42,862 --> 00:00:46,871
+Start podcasting, keep
+podcasting with buzzsproutcom.
+
+16
+00:00:48,201 --> 00:00:50,987
+Sam Sethi: Hello and welcome
+back to Pod News Weekly Review.
+
+17
+00:00:50,987 --> 00:00:52,531
+We have a friend of the show
+here.
+
+18
+00:00:52,531 --> 00:00:54,003
+Her name's Norma Jean Belenki.
+
+19
+00:00:54,003 --> 00:00:56,610
+She is based over in Portugal
+at the moment.
+
+20
+00:00:56,610 --> 00:00:59,026
+You wouldn't guess that by her
+accent.
+
+21
+00:00:59,026 --> 00:01:00,170
+Norma hello, how are you?
+
+22
+00:01:00,700 --> 00:01:02,125
+Norma Jean Belenky: Hi Sam, it's
+a pleasure to be here.
+
+23
+00:01:02,125 --> 00:01:02,728
+I'm doing great.
+
+24
+00:01:02,728 --> 00:01:09,441
+Now, you've just launched a new
+podcast called Podbiz.
+
+25
+00:01:09,441 --> 00:01:10,143
+Tell me more about Podbiz.
+
+26
+00:01:10,143 --> 00:01:13,028
+Yes, podbiz is here to answer
+one big question when is the
+
+27
+00:01:13,087 --> 00:01:15,012
+money in podcasting Show?
+
+28
+00:01:15,111 --> 00:01:22,519
+Sam Sethi: me the money Exactly.
+
+29
+00:01:22,540 --> 00:01:23,022
+Norma Jean Belenky: Show me the
+money.
+
+30
+00:01:23,022 --> 00:01:23,743
+Show me the money Exactly.
+
+31
+00:01:23,743 --> 00:01:24,887
+So we're really excited to have
+conversations.
+
+32
+00:01:24,887 --> 00:01:26,370
+I partnered with a former
+colleague, john Kiernan from the
+
+33
+00:01:26,370 --> 00:01:30,021
+Podhouse Productions, and what
+Podbiz is really here to do is
+
+34
+00:01:30,061 --> 00:01:33,069
+to have transparent
+conversations on monetization
+
+35
+00:01:33,269 --> 00:01:34,492
+within the podcasting industry.
+
+36
+00:01:34,492 --> 00:01:38,474
+So everybody's first thought is
+ads and of course, we have all
+
+37
+00:01:38,495 --> 00:01:39,379
+the ads folks on.
+
+38
+00:01:39,379 --> 00:01:40,501
+We're here to talk about ads.
+
+39
+00:01:40,501 --> 00:01:42,043
+We're here to talk with all the
+ad nerds.
+
+40
+00:01:42,043 --> 00:01:44,828
+We're here to talk about all
+the acronyms, and then we've
+
+41
+00:01:45,009 --> 00:01:47,733
+also had a lot of really amazing
+guests talking about salary
+
+42
+00:01:47,774 --> 00:01:50,825
+transparency and podcasting,
+talking about how they package
+
+43
+00:01:51,066 --> 00:01:54,983
+their podcast and their
+offerings for clients, what the
+
+44
+00:01:55,022 --> 00:01:55,566
+strategy is.
+
+45
+00:01:55,566 --> 00:01:57,638
+Around that, we've had
+independent creators come on who
+
+46
+00:01:57,638 --> 00:02:00,746
+are getting, on average, 1200
+downloads an episode, who are
+
+47
+00:02:00,766 --> 00:02:02,552
+making six figures from their
+podcast.
+
+48
+00:02:02,552 --> 00:02:04,885
+We have some incredible
+episodes coming up.
+
+49
+00:02:04,885 --> 00:02:06,912
+We've just launched, but we
+have quite a few in the can.
+
+50
+00:02:07,100 --> 00:02:09,867
+So I'm trying not to talk about
+everybody who's been on the show
+
+51
+00:02:09,867 --> 00:02:12,325
+but whose episode isn't out yet
+, because it's just too exciting
+
+52
+00:02:12,325 --> 00:02:12,325
+.
+
+53
+00:02:12,325 --> 00:02:14,822
+It's one of those things where
+you just want everyone to know
+
+54
+00:02:14,901 --> 00:02:17,225
+all the things that you know,
+and we've been so lucky.
+
+55
+00:02:17,225 --> 00:02:19,046
+Everyone has been really
+generous with their time.
+
+56
+00:02:19,046 --> 00:02:22,685
+Everyone we've asked has said
+yes, and I think we all really
+
+57
+00:02:22,724 --> 00:02:25,087
+want to have these conversations
+and hear these conversations.
+
+58
+00:02:25,087 --> 00:02:26,591
+Right, how much are you making?
+
+59
+00:02:26,591 --> 00:02:30,802
+What's a fair salary to ask for
+If you are a production editor
+
+60
+00:02:31,125 --> 00:02:32,027
+or a story editor?
+
+61
+00:02:32,027 --> 00:02:34,979
+How much are people making
+within the podcasting software
+
+62
+00:02:35,140 --> 00:02:35,461
+space?
+
+63
+00:02:35,461 --> 00:02:39,675
+How much are ads running for
+and what's the gold standard in
+
+64
+00:02:39,796 --> 00:02:39,977
+ads?
+
+65
+00:02:39,977 --> 00:02:42,223
+And I think that people really
+want to have these conversations
+
+66
+00:02:42,223 --> 00:02:45,211
+and sometimes people are really
+shy to admit what they don't
+
+67
+00:02:45,271 --> 00:02:48,813
+know, and I have a history in
+terms of my previous experience
+
+68
+00:02:48,913 --> 00:02:51,264
+of asking all the dumb questions
+, so other people don't have to,
+
+69
+00:02:51,264 --> 00:02:52,685
+even when I know the answer.
+
+70
+00:02:52,685 --> 00:02:55,299
+It's really important to make
+things accessible and inclusive
+
+71
+00:02:55,318 --> 00:02:58,008
+within podcasting because we are
+an open medium and there is
+
+72
+00:02:58,048 --> 00:02:58,650
+room for everybody.
+
+73
+00:02:59,300 --> 00:03:00,824
+Sam Sethi: I've got so many
+questions off the back of that
+
+74
+00:03:01,165 --> 00:03:02,210
+already, right?
+
+75
+00:03:02,210 --> 00:03:05,454
+So let's break this down off
+the back of that already, right?
+
+76
+00:03:05,454 --> 00:03:06,659
+So let's break this down.
+
+77
+00:03:06,659 --> 00:03:08,894
+First of all, stephen Colbert
+had 200 staff making his show,
+
+78
+00:03:08,913 --> 00:03:11,907
+the Late Late Show, and it cost
+100 million and he was losing 40
+
+79
+00:03:11,907 --> 00:03:14,278
+million, and so none of that's
+sustainable, right?
+
+80
+00:03:14,278 --> 00:03:17,789
+The old TV gatekeepers, I think
+, are going to go away.
+
+81
+00:03:17,789 --> 00:03:22,502
+I think we are seeing the rise
+of YouTube-based podcasts, and
+
+82
+00:03:23,082 --> 00:03:26,189
+so, in terms of what's an
+acceptable size?
+
+83
+00:03:26,189 --> 00:03:28,985
+When you look at somebody like
+Stephen Bartlett with Diary of a
+
+84
+00:03:28,985 --> 00:03:32,840
+CEO roughly, I don't know, he's
+got a staff of anywhere between
+
+85
+00:03:32,840 --> 00:03:38,009
+20 and 50, depends who you ask
+what is an acceptable size for a
+
+86
+00:03:38,009 --> 00:03:40,161
+hit team, then what would you
+say?
+
+87
+00:03:40,161 --> 00:03:41,866
+You know the team should be.
+
+88
+00:03:41,866 --> 00:03:43,550
+What's the acceptable payment
+levels?
+
+89
+00:03:45,219 --> 00:03:45,862
+Norma Jean Belenky: Yeah,
+absolutely.
+
+90
+00:03:45,862 --> 00:03:47,550
+Well, how long is a piece of
+string?
+
+91
+00:03:47,550 --> 00:03:51,844
+Number one I think it's really
+important to make sure that your
+
+92
+00:03:51,844 --> 00:03:54,692
+team is equitably compensated
+for the work that they do.
+
+93
+00:03:54,692 --> 00:03:58,026
+I think sometimes, if it's your
+face on it or you're the one
+
+94
+00:03:58,087 --> 00:04:00,921
+selling it or it's your business
+and your name on the door,
+
+95
+00:04:01,462 --> 00:04:03,305
+people have a bit of an
+entitlement around that, which
+
+96
+00:04:03,344 --> 00:04:04,287
+is important, right.
+
+97
+00:04:04,287 --> 00:04:08,013
+And also, as the industry
+emerges, that rising tide is
+
+98
+00:04:08,032 --> 00:04:16,862
+here to lift all boats, and so
+we had an opportunity to speak
+
+99
+00:04:16,882 --> 00:04:18,567
+to Aaron from AIR, the
+Association of Independent Radio
+
+100
+00:04:18,567 --> 00:04:19,949
+Professionals, and they publish
+a rate card every year of what
+
+101
+00:04:19,970 --> 00:04:23,461
+those jobs should be paid, and
+so I think that that's a really
+
+102
+00:04:23,500 --> 00:04:26,923
+important statistic for
+transparency in our industry.
+
+103
+00:04:27,024 --> 00:04:28,524
+I'm not going to tell you what
+they are because I want you to
+
+104
+00:04:28,564 --> 00:04:32,468
+listen to the episode teaser,
+and I also think you know in
+
+105
+00:04:32,507 --> 00:04:36,370
+terms of the staff of a show,
+it's important to make profit
+
+106
+00:04:36,391 --> 00:04:46,401
+plague of creators, either at
+small production companies or
+
+107
+00:04:46,603 --> 00:04:49,235
+independent one man band
+creators get so overwhelmed by
+
+108
+00:04:49,276 --> 00:04:52,088
+trying to do everything, and I
+think everybody listening has
+
+109
+00:04:52,148 --> 00:04:56,303
+seen that trend where, when
+social media came out 15 years
+
+110
+00:04:56,363 --> 00:04:59,596
+ago and started to be important
+and profitable for companies,
+
+111
+00:04:59,797 --> 00:05:02,266
+they let the intern do it all
+the social media all the time.
+
+112
+00:05:02,266 --> 00:05:05,841
+And now, running social media
+is depending on what kind of
+
+113
+00:05:05,880 --> 00:05:06,702
+company you work for.
+
+114
+00:05:06,702 --> 00:05:10,872
+One person can run several
+accounts, or one person can run
+
+115
+00:05:11,240 --> 00:05:15,495
+one account, or many people can
+run one account, depending on
+
+116
+00:05:15,516 --> 00:05:17,521
+the size of your account,
+depending on the kind of content
+
+117
+00:05:17,521 --> 00:05:18,103
+you're putting out.
+
+118
+00:05:18,103 --> 00:05:22,281
+I think that flight studio is
+doing a tremendous job, and the
+
+119
+00:05:22,360 --> 00:05:24,805
+thing that is important, instead
+of the number of people on
+
+120
+00:05:24,846 --> 00:05:28,091
+their staff, is that the quality
+is consistent.
+
+121
+00:05:28,091 --> 00:05:32,521
+The reason people want to watch
+their shows is because they're
+
+122
+00:05:32,560 --> 00:05:34,564
+excited, they want to hear what
+the guests have to say.
+
+123
+00:05:35,026 --> 00:05:39,483
+The clips are eye-grabbing,
+ear-grabbing, catching your
+
+124
+00:05:39,523 --> 00:05:41,406
+attention at every juncture.
+
+125
+00:05:41,406 --> 00:05:45,333
+And while that can seem like
+it's super easy to do, that
+
+126
+00:05:45,413 --> 00:05:46,615
+formula takes labor.
+
+127
+00:05:46,615 --> 00:05:50,130
+It takes time to test and
+they're really known for testing
+
+128
+00:05:50,130 --> 00:05:50,593
+media.
+
+129
+00:05:50,593 --> 00:05:54,283
+They know, hey, we're actually
+going to come at this with a
+
+130
+00:05:54,343 --> 00:05:57,451
+curious mindset and we're not
+going to come at this pretending
+
+131
+00:05:57,451 --> 00:05:57,812
+we know.
+
+132
+00:05:57,812 --> 00:06:00,507
+We're going to actually let the
+market and the data show us
+
+133
+00:06:00,526 --> 00:06:04,747
+what works, and so that can take
+people power, and I think it's
+
+134
+00:06:04,767 --> 00:06:06,764
+something where we can all say
+how many people are you keeping
+
+135
+00:06:06,803 --> 00:06:07,204
+on staff?
+
+136
+00:06:07,204 --> 00:06:07,966
+Did it a revenue?
+
+137
+00:06:07,966 --> 00:06:12,206
+And, at the same time, good
+work takes labor.
+
+138
+00:06:12,607 --> 00:06:13,250
+Sam Sethi: Yeah, it does.
+
+139
+00:06:13,250 --> 00:06:16,540
+And the secret to the eclipse
+is I heard it from Stephen
+
+140
+00:06:16,639 --> 00:06:19,848
+Bartlett which is they've got a
+panel who listened to the show
+
+141
+00:06:19,887 --> 00:06:23,704
+before it goes out and they hit
+the space bar at the thing they
+
+142
+00:06:23,764 --> 00:06:27,204
+find most interesting and then
+they look at the histogram from
+
+143
+00:06:27,244 --> 00:06:30,791
+the whole panel and the peak is
+where they put the clips out.
+
+144
+00:06:30,791 --> 00:06:32,622
+So it's really interesting how
+they do that.
+
+145
+00:06:32,963 --> 00:06:34,127
+Norma Jean Belenky: Yeah, and
+that data.
+
+146
+00:06:34,127 --> 00:06:37,084
+The time to do that research
+for each episode is labor
+
+147
+00:06:37,124 --> 00:06:37,605
+intensive.
+
+148
+00:06:37,605 --> 00:06:39,572
+He's got a team doing that and
+it pays off.
+
+149
+00:06:39,894 --> 00:06:40,475
+Sam Sethi: Yeah, it does.
+
+150
+00:06:40,475 --> 00:06:42,863
+Three million daily views now.
+
+151
+00:06:42,863 --> 00:06:44,206
+So, yeah, they're doing very
+well.
+
+152
+00:06:44,206 --> 00:06:47,923
+Now, advertising One of the
+trends that I think I'm
+
+153
+00:06:47,985 --> 00:06:51,980
+observing and maybe you can tell
+me whether I'm crazy or not is
+
+154
+00:06:52,000 --> 00:06:55,990
+I'm seeing more content going
+behind paywalls, quality content
+
+155
+00:06:55,990 --> 00:06:59,821
+going to Substack to Patreon,
+which means that there's less
+
+156
+00:06:59,901 --> 00:07:00,442
+advertising.
+
+157
+00:07:00,442 --> 00:07:04,526
+We've also seen that Spotify
+and YouTube have asked for DAI
+
+158
+00:07:04,545 --> 00:07:08,309
+to be removed out of episodes so
+they can inject their own, so
+
+159
+00:07:08,949 --> 00:07:12,673
+creators are now putting content
+up and putting it behind
+
+160
+00:07:12,713 --> 00:07:15,274
+paywalls and, as you said, joe
+Budden, I think is making a
+
+161
+00:07:15,334 --> 00:07:17,416
+million dollars a month from
+Patreon.
+
+162
+00:07:17,416 --> 00:07:28,262
+Going to struggle Is the
+average rate.
+
+163
+00:07:28,262 --> 00:07:29,584
+The CPM dropping Is what James
+Cridland sometimes has said.
+
+164
+00:07:29,584 --> 00:07:33,192
+Those people that can afford
+the subscription pay for no ads
+
+165
+00:07:33,413 --> 00:07:35,761
+and those people that can't ear
+ads.
+
+166
+00:07:35,761 --> 00:07:38,728
+So if you're listening to ads,
+it's only because you're not
+
+167
+00:07:38,889 --> 00:07:42,204
+either paying or you can't
+afford to not have ads, and
+
+168
+00:07:42,345 --> 00:07:45,791
+isn't that the people that the
+advertisers don't want to reach?
+
+169
+00:07:45,791 --> 00:07:49,007
+And isn't the people who can
+pay the people that the
+
+170
+00:07:49,067 --> 00:07:50,612
+advertisers do want to reach?
+
+171
+00:07:51,360 --> 00:07:52,785
+Norma Jean Belenky: You know, I
+think if you're McDonald's you
+
+172
+00:07:52,826 --> 00:07:58,189
+want to reach everybody, and so
+I think that there is a market
+
+173
+00:07:58,269 --> 00:07:59,973
+for every advertiser.
+
+174
+00:07:59,973 --> 00:08:03,362
+It just really depends on the
+product and the placement fit.
+
+175
+00:08:03,362 --> 00:08:09,333
+I do see trends of that split
+between subscriber and free base
+
+176
+00:08:09,333 --> 00:08:12,026
+of listeners, and I think that
+the industry is evolving in that
+
+177
+00:08:12,026 --> 00:08:12,348
+direction.
+
+178
+00:08:12,348 --> 00:08:15,386
+I was really surprised by the
+number of people who came onto
+
+179
+00:08:15,425 --> 00:08:19,601
+Podbiz and just went hard on
+subscriptions, people who you'd
+
+180
+00:08:19,641 --> 00:08:21,810
+think like talk about ads
+specifically.
+
+181
+00:08:21,810 --> 00:08:24,312
+I mean we just had Brian
+Barletta on and I was thinking
+
+182
+00:08:24,372 --> 00:08:26,923
+Brian would just go on an ads
+tangent and he really talked a
+
+183
+00:08:26,963 --> 00:08:29,762
+lot about subscriptions, and so
+I think we're seeing the direct
+
+184
+00:08:29,802 --> 00:08:33,566
+monetization models work and so
+anytime you have that kind of
+
+185
+00:08:33,625 --> 00:08:37,724
+industry disruption, there's
+gonna be a ripple effect toward
+
+186
+00:08:37,865 --> 00:08:39,129
+other monetization models.
+
+187
+00:08:39,129 --> 00:08:40,423
+Are ads going anywhere?
+
+188
+00:08:40,423 --> 00:08:41,488
+No, not at all.
+
+189
+00:08:42,259 --> 00:08:45,701
+Sam Sethi: So from your
+perspective, then, you're saying
+
+190
+00:08:45,701 --> 00:08:47,304
+that there's still a good
+balance between ad supported
+
+191
+00:08:47,326 --> 00:08:49,951
+podcasting and subscription
+supported podcasting.
+
+192
+00:08:50,221 --> 00:08:51,708
+Norma Jean Belenky: I think
+we're currently seeing a good
+
+193
+00:08:51,749 --> 00:08:52,150
+balance.
+
+194
+00:08:52,150 --> 00:08:55,703
+I think the market will
+determine what kind of balance
+
+195
+00:08:55,745 --> 00:08:57,268
+we have in the next 18 months.
+
+196
+00:08:57,268 --> 00:09:00,744
+You know, I think podcasting
+moves in cyclical phases and
+
+197
+00:09:00,864 --> 00:09:02,827
+every 18 months there seems to
+be new trends.
+
+198
+00:09:02,827 --> 00:09:05,961
+And currently the thing that
+everybody's talking about
+
+199
+00:09:06,163 --> 00:09:09,376
+besides video is subscriptions,
+because we're starting to see
+
+200
+00:09:09,437 --> 00:09:11,043
+large platforms implement them.
+
+201
+00:09:11,043 --> 00:09:14,599
+Apple podcasts really came out
+of the gate and said hey, we've
+
+202
+00:09:14,639 --> 00:09:15,682
+integrated subscriptions.
+
+203
+00:09:15,682 --> 00:09:19,691
+They had a lot of hosting
+platform partnerships enable
+
+204
+00:09:19,711 --> 00:09:21,081
+those subscriptions from the
+backend.
+
+205
+00:09:21,081 --> 00:09:24,090
+So as an independent creator,
+you could just upload an episode
+
+206
+00:09:24,090 --> 00:09:25,601
+specific for your subscription
+base.
+
+207
+00:09:25,601 --> 00:09:28,309
+Maybe that was an ad free
+episode, Maybe that was an
+
+208
+00:09:28,350 --> 00:09:31,746
+extended episode, a bonus
+episode answering questions from
+
+209
+00:09:31,746 --> 00:09:35,024
+fans or subscribers, that kind
+of thing and so Apple Podcasts
+
+210
+00:09:35,086 --> 00:09:37,558
+really made it accessible from
+the platform side with their
+
+211
+00:09:37,578 --> 00:09:39,806
+platform partners, and then that
+ripple effect is what we're
+
+212
+00:09:39,846 --> 00:09:41,049
+seeing now, I believe.
+
+213
+00:09:41,519 --> 00:09:44,126
+Sam Sethi: Now I'm going to ask
+you a couple of questions based
+
+214
+00:09:44,226 --> 00:09:48,186
+on stuff that I tend to work on
+and wonder if it's reached over
+
+215
+00:09:48,226 --> 00:09:50,232
+to Portugal and to Norma
+Jean-Balenke yet.
+
+216
+00:09:50,232 --> 00:09:54,485
+So, in terms of making money,
+one of the areas that the
+
+217
+00:09:54,525 --> 00:09:59,460
+podcast in 2.0 community looks
+at is micropayments and Bitcoin
+
+218
+00:09:59,600 --> 00:10:01,323
+based micropayments, called Sats
+.
+
+219
+00:10:01,323 --> 00:10:04,672
+Is that something that you're
+hearing from anybody?
+
+220
+00:10:04,672 --> 00:10:08,365
+Do you think that's another
+monetary stream or is it just
+
+221
+00:10:09,028 --> 00:10:09,749
+off the radar?
+
+222
+00:10:09,970 --> 00:10:11,941
+Norma Jean Belenky: I mean, it's
+definitely something that has
+
+223
+00:10:12,100 --> 00:10:15,469
+crossed my path, but it's not
+commonly mentioned, and I also
+
+224
+00:10:15,528 --> 00:10:17,845
+think these things are niche
+until they're not.
+
+225
+00:10:17,845 --> 00:10:20,519
+People ask me all the time I've
+been asked on several podcasts
+
+226
+00:10:20,578 --> 00:10:23,587
+about podcasting what my biggest
+regret is, and I have to tell
+
+227
+00:10:23,628 --> 00:10:26,884
+everybody I only allow myself to
+ever have one regret at a time.
+
+228
+00:10:26,884 --> 00:10:28,870
+So if I give up my current
+regret, I've got to have a
+
+229
+00:10:28,919 --> 00:10:31,753
+bigger one, and the one regret
+I've had for a good long chunk
+
+230
+00:10:31,793 --> 00:10:35,565
+of time is that I didn't buy
+Bitcoin in 2012.
+
+231
+00:10:35,565 --> 00:10:38,292
+So I was like fake money,
+what's that crypto?
+
+232
+00:10:38,292 --> 00:10:38,692
+Huh?
+
+233
+00:10:39,615 --> 00:10:42,222
+And I think that crypto based
+products, in terms of value for
+
+234
+00:10:42,244 --> 00:10:43,288
+value, really feed into the
+ethos of that currency.
+
+235
+00:10:43,288 --> 00:10:44,535
+And I think that crypto-based
+products, in terms of value for
+
+236
+00:10:44,556 --> 00:10:46,023
+value, really feed into the
+ethos of that currency.
+
+237
+00:10:46,023 --> 00:10:49,073
+And I think, as time goes on,
+as we're seeing
+
+238
+00:10:49,115 --> 00:10:51,645
+subscription-based models and
+value for value grow because
+
+239
+00:10:51,666 --> 00:10:53,759
+we've also had a lot of guests
+come on speaking about value for
+
+240
+00:10:53,759 --> 00:10:57,532
+value, which I know you know,
+true fans you guys are really
+
+241
+00:10:57,591 --> 00:10:59,116
+putting at the forefront.
+
+242
+00:10:59,116 --> 00:11:01,283
+I think we'll start to see that
+more and more.
+
+243
+00:11:01,283 --> 00:11:02,605
+Do I know the pace?
+
+244
+00:11:02,605 --> 00:11:06,693
+No, I think it would take a
+couple of larger creators who
+
+245
+00:11:06,754 --> 00:11:10,503
+have a fan base to specifically
+elicit that call to action, to
+
+246
+00:11:10,543 --> 00:11:12,789
+get big movement at this stage.
+
+247
+00:11:13,000 --> 00:11:16,105
+Sam Sethi: Yeah, I agree, I
+think you know I worked for
+
+248
+00:11:16,144 --> 00:11:19,280
+Netscape and I've always said it
+reminds me of when the browser
+
+249
+00:11:19,301 --> 00:11:21,928
+first came out and we tried to
+explain the concept of what a
+
+250
+00:11:21,948 --> 00:11:22,692
+URL was, and HTTP and then WWW.
+
+251
+00:11:22,692 --> 00:11:24,096
+And I remember people looking
+at me going and we tried to
+
+252
+00:11:24,115 --> 00:11:25,500
+explain the concept of what a
+URL was, and HTTP and then www.
+
+253
+00:11:25,500 --> 00:11:28,461
+And I remember people looking
+at me going you're talking
+
+254
+00:11:28,501 --> 00:11:30,807
+Swahili, sam, I have no idea
+what you're talking about.
+
+255
+00:11:30,807 --> 00:11:35,248
+And of course now it's common
+lexicon, but it's a wallet,
+
+256
+00:11:35,349 --> 00:11:37,312
+they're micropayments, they call
+sats.
+
+257
+00:11:37,312 --> 00:11:41,070
+They're not hard concepts, but
+they are till you know what they
+
+258
+00:11:41,070 --> 00:11:41,311
+mean.
+
+259
+00:11:41,879 --> 00:11:43,143
+Norma Jean Belenky: It's not
+even that they're hard concepts.
+
+260
+00:11:43,143 --> 00:11:46,191
+I think it's a behavioral
+question.
+
+261
+00:11:46,191 --> 00:11:51,863
+When is people's behavior?
+
+262
+00:11:52,424 --> 00:11:53,609
+Sam Sethi: going to change, and
+how do you change the behavior
+
+263
+00:11:53,669 --> 00:11:54,312
+of many people at the same time?
+
+264
+00:11:54,312 --> 00:11:55,736
+So I think one of the things
+that's interesting this week
+
+265
+00:11:55,756 --> 00:11:59,501
+Spotify has just increased the
+subscription in Europe again.
+
+266
+00:11:59,501 --> 00:12:02,705
+They haven't done it in the US
+yet, but they have in Europe.
+
+267
+00:12:02,705 --> 00:12:06,850
+One of the reports that came
+out from Edison Research was
+
+268
+00:12:06,889 --> 00:12:11,355
+there is about a $5 price
+elasticity where people will
+
+269
+00:12:11,416 --> 00:12:14,220
+eventually say no, that's just
+too expensive and they will drop
+
+270
+00:12:14,220 --> 00:12:14,421
+off.
+
+271
+00:12:14,421 --> 00:12:18,129
+We haven't reached that point
+yet, but I think that's the
+
+272
+00:12:18,168 --> 00:12:21,374
+tipping point where I hope and
+believe that people will then
+
+273
+00:12:21,413 --> 00:12:26,139
+look for alternative ways of
+monetizing their podcast or
+
+274
+00:12:26,200 --> 00:12:29,465
+listening to a podcast with
+monetization, as opposed to
+
+275
+00:12:29,485 --> 00:12:31,389
+paying a ongoing subscription.
+
+276
+00:12:31,389 --> 00:12:35,557
+So let's say, spotify becomes
+$30 a month, would you pay that?
+
+277
+00:12:36,424 --> 00:12:39,493
+Norma Jean Belenky: I probably
+would, to be honest, because I
+
+278
+00:12:39,513 --> 00:12:43,070
+have to look at it for my
+clients, right, so it's a
+
+279
+00:12:43,130 --> 00:12:44,075
+business expense for me.
+
+280
+00:12:44,075 --> 00:12:46,846
+I think Spotify has made
+themselves indispensable because
+
+281
+00:12:46,846 --> 00:12:51,173
+they have incorporated many
+different products into one app
+
+282
+00:12:51,315 --> 00:12:53,818
+Music, yes, podcasts, yes,
+audiobooks.
+
+283
+00:12:53,818 --> 00:12:57,480
+Now they're pushing real hard,
+and so I think you know the fact
+
+284
+00:12:57,480 --> 00:13:00,349
+that they are trying to compete
+directly with YouTube.
+
+285
+00:13:00,349 --> 00:13:02,794
+They're not competing with
+other companies within the
+
+286
+00:13:02,835 --> 00:13:04,285
+podcasting space as much.
+
+287
+00:13:04,285 --> 00:13:06,892
+Many companies within
+podcasting, whether that's on
+
+288
+00:13:06,932 --> 00:13:11,129
+the software side and on that
+platform side or more on the
+
+289
+00:13:11,169 --> 00:13:13,836
+directory side, look up to
+Spotify, and Spotify is not
+
+290
+00:13:13,895 --> 00:13:14,477
+looking at us.
+
+291
+00:13:14,477 --> 00:13:16,513
+Spotify is looking at YouTube,
+I would assume.
+
+292
+00:13:16,634 --> 00:13:19,605
+Sam Sethi: Oh yeah, yeah, they
+are so a wannabe YouTube right
+
+293
+00:13:19,645 --> 00:13:19,826
+now.
+
+294
+00:13:19,826 --> 00:13:22,370
+Shout out to the Spice Girls.
+
+295
+00:13:22,370 --> 00:13:27,184
+Now, beyond that, what do you
+then see, based on all the
+
+296
+00:13:27,225 --> 00:13:31,389
+interviews you've done, where do
+you think, in six months, 12
+
+297
+00:13:31,450 --> 00:13:32,815
+months, the monetization?
+
+298
+00:13:32,815 --> 00:13:33,596
+Where is the money?
+
+299
+00:13:33,596 --> 00:13:37,791
+Is it going to stay purely an
+ad driven market, subscription
+
+300
+00:13:37,811 --> 00:13:38,292
+driven market?
+
+301
+00:13:38,292 --> 00:13:40,605
+Are you seeing other models
+that people are talking about
+
+302
+00:13:40,647 --> 00:13:40,807
+then?
+
+303
+00:13:41,428 --> 00:13:42,331
+Norma Jean Belenky: Yeah,
+absolutely so.
+
+304
+00:13:42,331 --> 00:13:44,356
+We're seeing a lot of varied
+monetization.
+
+305
+00:13:44,356 --> 00:13:48,062
+It's interesting because ads
+number one I want to say
+
+306
+00:13:48,123 --> 00:13:50,692
+subscriptions from everybody
+that I've talked to without you
+
+307
+00:13:50,732 --> 00:13:54,587
+know any significant like
+surveys is the number two ways
+
+308
+00:13:54,628 --> 00:13:56,054
+people are talking about
+monetization.
+
+309
+00:13:56,054 --> 00:13:59,147
+Other things that are coming up
+are value for value, which is
+
+310
+00:13:59,187 --> 00:13:59,687
+really big.
+
+311
+00:13:59,687 --> 00:14:04,057
+Events Merchandise is still in
+the running, you know.
+
+312
+00:14:04,057 --> 00:14:21,476
+I think also, having additional
+value for your listeners, in
+
+313
+00:14:21,496 --> 00:14:23,317
+whatever form that comes in, is
+still important.
+
+314
+00:14:23,317 --> 00:14:27,061
+My media brand and their media
+brand is going to sell packages
+
+315
+00:14:27,100 --> 00:14:30,889
+across their socials that they
+are boosting or that they're
+
+316
+00:14:30,928 --> 00:14:34,376
+putting a lot of energy and
+intention into, and that's going
+
+317
+00:14:34,376 --> 00:14:35,910
+to come across also in their
+newsletter.
+
+318
+00:14:35,910 --> 00:14:38,583
+I mean, obviously, newsletters
+are really big, but when we're
+
+319
+00:14:38,604 --> 00:14:43,634
+talking about monetization from
+shows, it's looking like, you
+
+320
+00:14:43,654 --> 00:14:46,187
+know, apart from the big ad
+folks and the subscription folks
+
+321
+00:14:46,187 --> 00:14:48,673
+, it's looking at how can I
+package this and what are the
+
+322
+00:14:48,715 --> 00:14:52,769
+different ways, how can I get
+creative in what I'm selling and
+
+323
+00:14:52,769 --> 00:14:56,677
+how I'm providing value to the
+businesses that want my audience
+
+324
+00:14:56,677 --> 00:14:58,940
+and, as a result, can support
+my show.
+
+325
+00:14:59,225 --> 00:15:01,230
+Sam Sethi: Yeah, and I think,
+with what you're saying there,
+
+326
+00:15:01,289 --> 00:15:04,918
+it's that multimodal capability,
+how to reach your fans.
+
+327
+00:15:04,918 --> 00:15:08,475
+So I'm looking at companies
+like Substack, where I think
+
+328
+00:15:08,514 --> 00:15:09,846
+they do a really good job.
+
+329
+00:15:09,846 --> 00:15:13,732
+They give newsletters, live
+podcasting, video.
+
+330
+00:15:13,732 --> 00:15:19,669
+Domain customization I think
+this is the Achilles heel of
+
+331
+00:15:19,770 --> 00:15:25,024
+YouTube and Spotify, because if
+I build my business brand around
+
+332
+00:15:25,024 --> 00:15:28,309
+Spotify, let's say I go all in
+and I want to be a Spotify.
+
+333
+00:15:28,309 --> 00:15:33,456
+Whatever video creator or I go
+to YouTube, I can't customize
+
+334
+00:15:33,496 --> 00:15:42,947
+the platform and I certainly
+can't set a domain name that is
+
+335
+00:15:42,986 --> 00:15:43,629
+my own specific domain.
+
+336
+00:15:43,629 --> 00:15:45,316
+I liken going to Spotify and
+YouTube in the same way when you
+
+337
+00:15:45,316 --> 00:15:46,822
+had your own website or blog,
+going to Facebook and building
+
+338
+00:15:46,841 --> 00:15:47,524
+Facebook pages.
+
+339
+00:15:47,524 --> 00:15:47,644
+Right.
+
+340
+00:15:47,885 --> 00:15:48,427
+Norma Jean Belenky: Absolutely.
+
+341
+00:15:48,427 --> 00:15:50,859
+It's an external platform that
+everybody's on.
+
+342
+00:15:50,859 --> 00:15:54,690
+So I think it's this delicate
+balance of the internet that's
+
+343
+00:15:54,811 --> 00:15:59,167
+mine versus the internet where I
+can grab new people right or
+
+344
+00:15:59,206 --> 00:16:03,221
+grab attention, because not a
+lot of people are hanging out on
+
+345
+00:16:03,221 --> 00:16:05,639
+Substack looking for new
+creators to follow, but then
+
+346
+00:16:05,690 --> 00:16:08,017
+once you find somebody that you
+like on Substack, substack
+
+347
+00:16:08,076 --> 00:16:10,019
+looking for new creators to
+follow, but then once you find
+
+348
+00:16:10,059 --> 00:16:11,741
+somebody that you like on
+Substack, you're subscribed,
+
+349
+00:16:11,761 --> 00:16:12,903
+you're in, and so it's that
+model right Of algo based
+
+350
+00:16:13,183 --> 00:16:15,269
+attention versus direct
+attention.
+
+351
+00:16:15,269 --> 00:16:17,875
+This is why newsletters are so
+big and sorry.
+
+352
+00:16:17,875 --> 00:16:20,811
+Just also to mention events
+like we had Giancarlo Bizarro
+
+353
+00:16:20,910 --> 00:16:23,902
+from Crooked come on, he's their
+VP of sales.
+
+354
+00:16:23,902 --> 00:16:26,796
+They just launched CrookedCon,
+they just launched their own
+
+355
+00:16:27,801 --> 00:16:31,214
+political podcast conference,
+and so I think we're seeing
+
+356
+00:16:31,313 --> 00:16:33,763
+people build out communities and
+that's through direct
+
+357
+00:16:34,384 --> 00:16:37,953
+communication and wider
+communication on the platforms
+
+358
+00:16:38,075 --> 00:16:39,076
+where everybody hangs out.
+
+359
+00:16:39,384 --> 00:16:39,686
+Sam Sethi: I agree.
+
+360
+00:16:39,686 --> 00:16:44,716
+Now, at the London podcast show
+, you hosted a panel on AI as
+
+361
+00:16:44,796 --> 00:16:49,011
+well, so where does AI for you
+fit in, all of the things that
+
+362
+00:16:49,052 --> 00:16:50,395
+are going on within podcasting?
+
+363
+00:16:51,384 --> 00:16:53,169
+Norma Jean Belenky: Great
+question and, yes, I did lead a
+
+364
+00:16:53,210 --> 00:16:53,971
+panel on AI.
+
+365
+00:16:53,971 --> 00:16:55,937
+I lead many things on many
+things.
+
+366
+00:16:55,937 --> 00:17:01,552
+I think AI is a very
+interesting one because, as
+
+367
+00:17:01,652 --> 00:17:05,046
+human beings, we can still
+detect and kind of feel when
+
+368
+00:17:05,086 --> 00:17:05,526
+it's fake.
+
+369
+00:17:05,526 --> 00:17:07,790
+Right, you can tell when you're
+listening to something or
+
+370
+00:17:07,810 --> 00:17:08,992
+you're reading a LinkedIn post.
+
+371
+00:17:08,992 --> 00:17:10,695
+That's just a little bit too
+robotic.
+
+372
+00:17:10,695 --> 00:17:15,932
+And also, you know, not enough
+people are experimenting with
+
+373
+00:17:15,951 --> 00:17:18,625
+their AI and training it in the
+way that they should.
+
+374
+00:17:18,625 --> 00:17:21,515
+A lot of people are using it
+like you would Google, right and
+
+375
+00:17:21,515 --> 00:17:24,009
+so I think it's really
+important to evaluate your
+
+376
+00:17:24,068 --> 00:17:27,355
+relationship with the AI that
+you use, because it's also one
+
+377
+00:17:27,375 --> 00:17:34,587
+of those things where you know
+you can create something with AI
+
+378
+00:17:34,587 --> 00:17:35,348
+quickly, but does that mean
+it's good?
+
+379
+00:17:35,348 --> 00:17:36,553
+I think that that's a question
+you have to ask yourself and
+
+380
+00:17:36,573 --> 00:17:38,965
+that your audience will very
+quickly help you discern.
+
+381
+00:17:39,928 --> 00:17:42,373
+Sam Sethi: Do you think we'll
+get beyond the creepy line, as I
+
+382
+00:17:42,373 --> 00:17:44,538
+call it, where AI hosts?
+
+383
+00:17:44,538 --> 00:17:46,950
+Because right now AI is really
+good.
+
+384
+00:17:46,950 --> 00:17:49,876
+I mean, buzzsprout is our
+sponsor for Pod News Weekly
+
+385
+00:17:49,936 --> 00:17:54,788
+Review and they use AI to help
+us with transcriptions and show
+
+386
+00:17:54,828 --> 00:17:59,214
+description titles and et cetera
+, which is laborious work.
+
+387
+00:17:59,214 --> 00:18:01,529
+Once you've done the fun audio
+recording, it's that
+
+388
+00:18:01,711 --> 00:18:05,351
+post-production where you go oh,
+it'd be nice if someone can
+
+389
+00:18:05,371 --> 00:18:06,114
+help me do this part.
+
+390
+00:18:06,114 --> 00:18:07,932
+Oh, the AI can do quite a bit
+of it.
+
+391
+00:18:07,932 --> 00:18:10,833
+Great, so I see it comfortably
+fitting there.
+
+392
+00:18:10,833 --> 00:18:15,734
+But there are companies who now
+quite happily will put an AI
+
+393
+00:18:15,815 --> 00:18:16,897
+host voice.
+
+394
+00:18:16,897 --> 00:18:18,628
+Do you think that?
+
+395
+00:18:18,628 --> 00:18:21,873
+You know, would you feel
+comfortable having a parasocial
+
+396
+00:18:21,913 --> 00:18:23,036
+relationship with an AI?
+
+397
+00:18:23,036 --> 00:18:26,996
+Would you feel comfortable
+listening on a daily basis?
+
+398
+00:18:26,996 --> 00:18:28,702
+You know, could the Daily Beast
+become an AI host?
+
+399
+00:18:28,702 --> 00:18:29,603
+And would you feel comfortable
+listening on a daily basis?
+
+400
+00:18:29,603 --> 00:18:30,185
+You know, could the Daily Beast
+become an AI host, and would
+
+401
+00:18:30,205 --> 00:18:31,029
+you feel comfortable?
+
+402
+00:18:33,726 --> 00:18:35,111
+Norma Jean Belenky: I have to
+say you know there's a lot of
+
+403
+00:18:35,151 --> 00:18:36,074
+companies doing this.
+
+404
+00:18:36,074 --> 00:18:42,276
+Futuri has a product and
+feature where radio stations can
+
+405
+00:18:42,276 --> 00:18:45,951
+create an AI DJ and some of
+those DJs have become popular
+
+406
+00:18:46,132 --> 00:18:47,717
+and have, you know, regular
+listenership.
+
+407
+00:18:47,717 --> 00:18:50,469
+I think that it's a fine line.
+
+408
+00:18:50,469 --> 00:18:57,339
+I think it's important to
+explain that if the sounds like
+
+409
+00:18:57,865 --> 00:19:04,237
+a person, a person, if it's
+maybe an AI repair of your own
+
+410
+00:19:04,277 --> 00:19:06,567
+voice or you said the wrong date
+, you know, maybe like a
+
+411
+00:19:06,626 --> 00:19:10,757
+Descript, underlord situation, I
+think that's one thing.
+
+412
+00:19:10,757 --> 00:19:14,224
+But if you are creating a
+persona that is entirely
+
+413
+00:19:14,365 --> 00:19:22,836
+fabricated and portraying that
+persona as a real human beat and
+
+414
+00:19:22,836 --> 00:19:24,900
+say, hey, just FYI, this is AI.
+
+415
+00:19:25,946 --> 00:19:29,296
+I think currently, utilizing AI
+to reduce labor on things that
+
+416
+00:19:29,325 --> 00:19:32,199
+are going to cause a lot of
+burnout within our podcasting
+
+417
+00:19:32,239 --> 00:19:34,729
+community, especially for
+independent creators, is always
+
+418
+00:19:34,769 --> 00:19:39,342
+a good thing, right, that pod
+fade is real and we see the
+
+419
+00:19:39,462 --> 00:19:42,791
+average creator get to six
+episodes and jump ship and we
+
+420
+00:19:42,832 --> 00:19:44,336
+really don't want that as an
+industry.
+
+421
+00:19:44,336 --> 00:19:45,006
+Right?
+
+422
+00:19:45,006 --> 00:19:47,789
+How many great shows stop being
+made because somebody just kind
+
+423
+00:19:47,789 --> 00:19:52,277
+of got fatigue over editing,
+right, or got fatigue over
+
+424
+00:19:52,317 --> 00:19:55,185
+booking a guest or got fatigue
+over writing show notes?
+
+425
+00:19:56,167 --> 00:20:00,876
+Sam Sethi: Yeah, so with the AI
+then you know, currently has a
+
+426
+00:20:00,936 --> 00:20:01,417
+nice place.
+
+427
+00:20:01,417 --> 00:20:05,651
+Should we be labeling, like we
+do, explicit content in
+
+428
+00:20:05,750 --> 00:20:06,471
+podcasting?
+
+429
+00:20:06,471 --> 00:20:10,138
+Should we be labeling content
+that is AI generated?
+
+430
+00:20:12,809 --> 00:20:14,385
+Norma Jean Belenky: That's an
+interesting question, you know.
+
+431
+00:20:14,385 --> 00:20:19,791
+I don't know what does
+Podcasting 2.0 say about this
+
+432
+00:20:19,811 --> 00:20:20,394
+specifically?
+
+433
+00:20:21,384 --> 00:20:23,492
+Sam Sethi: Well, at the moment
+there isn't a tag for it.
+
+434
+00:20:23,492 --> 00:20:26,468
+Within True Fans, my own
+podcast app, we do have an
+
+435
+00:20:26,528 --> 00:20:31,151
+option for creators that can say
+look, this host is an AI
+
+436
+00:20:31,191 --> 00:20:35,606
+generated voice and label it and
+then in the user settings you
+
+437
+00:20:35,686 --> 00:20:39,818
+can like you can, with explicit,
+say do not show me anything
+
+438
+00:20:39,898 --> 00:20:43,335
+that's explicit or do not show
+me anything that's AI hosted.
+
+439
+00:20:43,335 --> 00:20:45,365
+So we have built those options.
+
+440
+00:20:45,365 --> 00:20:48,174
+I'm hoping that they will be
+adopted, but not yet.
+
+441
+00:20:49,546 --> 00:20:51,672
+Norma Jean Belenky: Yeah, I
+think it would be really nice to
+
+442
+00:20:51,672 --> 00:20:54,650
+have a tag that says AI, and I
+also think that the market's
+
+443
+00:20:54,690 --> 00:20:55,894
+going to determine that right.
+
+444
+00:20:55,894 --> 00:20:59,453
+I think it's going to be a free
+market moment of what are
+
+445
+00:20:59,473 --> 00:21:00,676
+people going to respond to.
+
+446
+00:21:00,676 --> 00:21:03,605
+I think we're already seeing it
+on social media, right On
+
+447
+00:21:03,645 --> 00:21:04,771
+TikTok and Instagram.
+
+448
+00:21:04,771 --> 00:21:07,042
+There's a lot of content out
+there that's completely AI
+
+449
+00:21:07,083 --> 00:21:09,189
+generated and it still goes
+viral.
+
+450
+00:21:09,189 --> 00:21:11,114
+People still really enjoy it
+and watch it.
+
+451
+00:21:11,114 --> 00:21:15,672
+You know a lot of those like
+Reddit story rereads and a lot
+
+452
+00:21:15,711 --> 00:21:19,665
+of videos, I think, on TikTok,
+where you know a creator is just
+
+453
+00:21:19,665 --> 00:21:22,376
+green screening a video in the
+background and commenting on it.
+
+454
+00:21:22,376 --> 00:21:25,608
+A lot of those now are AI and
+they're still getting views and
+
+455
+00:21:25,628 --> 00:21:31,150
+they're still, you know, being
+able to perform, and so it's an
+
+456
+00:21:31,371 --> 00:21:32,976
+interesting landscape that we're
+in.
+
+457
+00:21:32,976 --> 00:21:36,070
+Do I think we will eventually
+move toward regulation of some
+
+458
+00:21:36,111 --> 00:21:38,056
+sort, whether it's
+self-regulation or external?
+
+459
+00:21:38,056 --> 00:21:41,451
+Yes, do I know what it will
+take us to get there?
+
+460
+00:21:42,053 --> 00:21:44,955
+Sam Sethi: No, Well, look,
+there's three stories I want to
+
+461
+00:21:44,996 --> 00:21:46,704
+cover with you now just get your
+opinion.
+
+462
+00:21:46,704 --> 00:21:50,114
+So the first one is the UK
+government and to an extent, the
+
+463
+00:21:50,114 --> 00:21:51,076
+Australian government.
+
+464
+00:21:51,076 --> 00:21:55,776
+So in Australia they've now
+restricted under-16s access to
+
+465
+00:21:55,875 --> 00:21:59,531
+social media and in the UK
+they've put age verification
+
+466
+00:21:59,592 --> 00:22:03,531
+bars now on content and so
+anything that's social media
+
+467
+00:22:03,551 --> 00:22:04,976
+driven pretty much.
+
+468
+00:22:04,976 --> 00:22:10,575
+Should podcasting now become
+more regulated?
+
+469
+00:22:10,575 --> 00:22:13,611
+I mean, it's been the wild wild
+west of say what you want, do
+
+470
+00:22:13,651 --> 00:22:15,317
+what you want up until now.
+
+471
+00:22:15,317 --> 00:22:19,231
+And, yes, we have brand safety
+advocates who then, you know,
+
+472
+00:22:19,251 --> 00:22:22,484
+help brands say look, don't put
+your ad against this podcast
+
+473
+00:22:22,585 --> 00:22:23,586
+because of whatever reason.
+
+474
+00:22:23,586 --> 00:22:27,674
+But the industry itself doesn't
+self-police.
+
+475
+00:22:27,674 --> 00:22:30,906
+There's no limitation now with
+these age verifications.
+
+476
+00:22:30,906 --> 00:22:33,693
+I was thinking, you know we
+talked about ai and explicit
+
+477
+00:22:33,733 --> 00:22:35,686
+content but do we need to be
+more granular?
+
+478
+00:22:35,686 --> 00:22:39,675
+Do we need to do like tv and
+film, so this is a u rating or
+
+479
+00:22:39,695 --> 00:22:42,727
+this is an r rating, or this is
+a plus 15 or whatever?
+
+480
+00:22:42,727 --> 00:22:44,647
+Should we be more granular now?
+
+481
+00:22:46,829 --> 00:22:48,511
+Norma Jean Belenky: I think that
+that's a very complicated
+
+482
+00:22:48,551 --> 00:22:48,872
+question.
+
+483
+00:22:48,872 --> 00:22:52,395
+It sounds very straightforward,
+sam, but it's not, and I think
+
+484
+00:22:52,415 --> 00:22:55,699
+that's because podcasting well,
+podcasting is really one of the
+
+485
+00:22:55,798 --> 00:22:59,863
+last mediums that has complete
+free speech, for good or for bad
+
+486
+00:22:59,863 --> 00:23:04,047
+, right, and you know, as an
+American, I have my thoughts on
+
+487
+00:23:04,106 --> 00:23:12,051
+free speech frequently from all
+over the world that talk about
+
+488
+00:23:12,071 --> 00:23:13,173
+how in their country, they're
+not allowed to say certain
+
+489
+00:23:13,193 --> 00:23:17,061
+things, and how great is it that
+within the US, but also within
+
+490
+00:23:17,082 --> 00:23:20,595
+podcasting as a medium, free
+speech exists.
+
+491
+00:23:20,595 --> 00:23:24,663
+And so I think anytime you put
+limitations on free speech, that
+
+492
+00:23:24,663 --> 00:23:25,183
+can be.
+
+493
+00:23:25,183 --> 00:23:27,513
+It can be complicated.
+
+494
+00:23:27,513 --> 00:23:33,124
+Do I think that the consumption
+of media affects people's
+
+495
+00:23:33,163 --> 00:23:36,180
+brains, specifically young
+people who have developing
+
+496
+00:23:36,200 --> 00:23:36,461
+brains?
+
+497
+00:23:36,461 --> 00:23:39,451
+Absolutely, there's been
+numerous studies about this.
+
+498
+00:23:39,451 --> 00:23:44,298
+I believe there was also a
+report that was supposed to be
+
+499
+00:23:44,759 --> 00:23:48,090
+made classified that wasn't that
+.
+
+500
+00:23:48,090 --> 00:23:52,988
+I think TikTok, even one hour a
+day, can make you, you know,
+
+501
+00:23:53,048 --> 00:23:55,557
+more and more addicted and
+change the chemistry of your
+
+502
+00:23:55,597 --> 00:23:55,838
+brain.
+
+503
+00:23:55,970 --> 00:23:59,917
+So I think you know when we're
+talking about the actual
+
+504
+00:23:59,978 --> 00:24:00,960
+implications of it.
+
+505
+00:24:00,960 --> 00:24:04,734
+It can cause harm, and I think
+podcasting is slightly different
+
+506
+00:24:04,734 --> 00:24:07,382
+because it's audio and you know
+it is video too.
+
+507
+00:24:07,382 --> 00:24:10,538
+We can talk about that in a
+second, but you know you're not
+
+508
+00:24:10,577 --> 00:24:11,942
+directly staring at a screen.
+
+509
+00:24:11,942 --> 00:24:15,856
+But that being said, human
+beings, on a biological level,
+
+510
+00:24:15,978 --> 00:24:18,884
+were not built to consume media
+like this right.
+
+511
+00:24:18,884 --> 00:24:22,397
+We were not built to hear the
+voices of many people we will
+
+512
+00:24:22,438 --> 00:24:25,973
+never meet many, many times a
+day and to have those voices
+
+513
+00:24:26,035 --> 00:24:31,010
+kind of impede our thoughts and
+come at us at the same device or
+
+514
+00:24:31,010 --> 00:24:34,178
+through the same medium that we
+communicate with our loved ones
+
+515
+00:24:34,178 --> 00:24:34,178
+.
+
+516
+00:24:34,178 --> 00:24:36,130
+And so I think you know, when
+we're talking about the actual
+
+517
+00:24:36,309 --> 00:24:39,077
+use case of technology, that's
+one thing, and when we're
+
+518
+00:24:39,097 --> 00:24:41,490
+talking about the actual
+regulation of it, that's another
+
+519
+00:24:41,490 --> 00:24:41,490
+.
+
+520
+00:24:42,673 --> 00:24:47,000
+Sam Sethi: I only mentioned all
+of this because we know now,
+
+521
+00:24:47,121 --> 00:24:50,720
+with the advantage of hindsight,
+that social media was very
+
+522
+00:24:50,779 --> 00:24:54,073
+harmful to young people,
+especially to young women body
+
+523
+00:24:54,272 --> 00:24:57,700
+amorphism through false
+filtering of imagery,
+
+524
+00:24:58,280 --> 00:25:02,597
+self-harming and you know
+Facebook knew this, they allowed
+
+525
+00:25:02,597 --> 00:25:05,647
+it, it was good for them, they
+made money and we never
+
+526
+00:25:05,688 --> 00:25:08,974
+regulated them and they used
+lobbying to get away with it to
+
+527
+00:25:09,015 --> 00:25:11,378
+a harmful and then we eventually
+regulated it.
+
+528
+00:25:11,378 --> 00:25:14,483
+Social media can be good but it
+can have harm.
+
+529
+00:25:14,483 --> 00:25:21,516
+I think we know pornography is
+very harmful to young men.
+
+530
+00:25:21,516 --> 00:25:22,580
+In the main it is, you know,
+again, putting false
+
+531
+00:25:22,661 --> 00:25:23,846
+expectations on.
+
+532
+00:25:23,846 --> 00:25:28,814
+You know the sexual nature of
+relationships, and I think we in
+
+533
+00:25:28,814 --> 00:25:31,221
+podcasting have some of that as
+well.
+
+534
+00:25:31,309 --> 00:25:35,413
+I think we have people like
+Andrew Tate who say things that
+
+535
+00:25:35,473 --> 00:25:38,400
+I think are very misogynistic
+and you know, and I go.
+
+536
+00:25:38,400 --> 00:25:41,534
+Should they be allowed to say
+what they say?
+
+537
+00:25:41,534 --> 00:25:45,184
+I mean, I've got a couple of
+godsons who, you know, have
+
+538
+00:25:45,767 --> 00:25:48,733
+thankfully corrected their
+opinions on people like him, but
+
+539
+00:25:48,733 --> 00:25:54,830
+in their there are many young
+men who are incels, who believe
+
+540
+00:25:54,911 --> 00:25:58,619
+Andrew Tate, who take what he
+says, and there's no regulation,
+
+541
+00:25:58,619 --> 00:26:02,556
+and so I don't like regulation
+and I don't like censorship and
+
+542
+00:26:02,615 --> 00:26:05,509
+I don't like the way that the UK
+government is doing what it's
+
+543
+00:26:05,549 --> 00:26:09,575
+doing, but equally, I can see
+the other side of the coin is we
+
+544
+00:26:09,575 --> 00:26:12,637
+can't allow another Mark
+Zuckerberg, facebook,
+
+545
+00:26:12,798 --> 00:26:17,604
+unregulated social media harmful
+platform that takes a decade
+
+546
+00:26:17,644 --> 00:26:19,886
+before we all wake up to the
+harm that it's causing.
+
+547
+00:26:21,690 --> 00:26:22,211
+Norma Jean Belenky: Absolutely.
+
+548
+00:26:22,211 --> 00:26:26,877
+I mean, I have to say I'm
+probably on the inverse several
+
+549
+00:26:26,917 --> 00:26:30,364
+people explaining their
+perspective of how they came
+
+550
+00:26:30,403 --> 00:26:32,070
+from countries that did not have
+free media.
+
+551
+00:26:32,070 --> 00:26:38,903
+For me to be a little bit more
+open about speech that could
+
+552
+00:26:38,942 --> 00:26:41,613
+potentially be harmful, it's a
+very slippery slope.
+
+553
+00:26:41,613 --> 00:26:45,310
+I also think when you institute
+controls based on age, then
+
+554
+00:26:45,330 --> 00:26:47,317
+you're looking at people's ID,
+then you're looking at people's
+
+555
+00:26:47,377 --> 00:26:51,259
+data, and so in the digital
+world, it's a very fine line.
+
+556
+00:26:51,259 --> 00:26:57,335
+I also think when we're talking
+about youth, there's a parental
+
+557
+00:26:57,335 --> 00:26:58,239
+component that needs to be
+addressed as well.
+
+558
+00:26:58,259 --> 00:26:59,905
+I remember when I was a kid,
+like you, had to obviously get
+
+559
+00:26:59,987 --> 00:27:03,537
+into the movie that was rated R,
+rated PG-13 or whatever, but
+
+560
+00:27:03,596 --> 00:27:06,270
+even if the ticker taker didn't
+care, that day, a lot of kids I
+
+561
+00:27:06,330 --> 00:27:09,017
+knew their parents said no and
+they respected that, and so I
+
+562
+00:27:09,057 --> 00:27:13,515
+think it's very interesting to
+see that fine line, and I also,
+
+563
+00:27:13,776 --> 00:27:16,446
+if I had my way, of course,
+harmful speech would not be
+
+564
+00:27:16,487 --> 00:27:18,172
+accessible to people who would
+be harmed by it.
+
+565
+00:27:18,172 --> 00:27:23,242
+I also wonder about speech that
+benefits but isn't convenient,
+
+566
+00:27:23,430 --> 00:27:26,015
+maybe for organizations within
+authority.
+
+567
+00:27:26,015 --> 00:27:27,598
+It's a very fine line.
+
+568
+00:27:27,598 --> 00:27:29,884
+I do agree on the aggregate
+level.
+
+569
+00:27:29,884 --> 00:27:33,511
+I think that is probably more
+population harming than not, and
+
+570
+00:27:33,511 --> 00:27:37,114
+it would be great to institute
+more regulation, but at what
+
+571
+00:27:37,174 --> 00:27:39,467
+point does that affect anonymity
+within the medium?
+
+572
+00:27:39,848 --> 00:27:42,596
+Sam Sethi: Yeah, and also, I'd
+say, deplatforming of people who
+
+573
+00:27:42,596 --> 00:27:47,275
+don't fit the current political
+party's thinking, wherever you
+
+574
+00:27:47,295 --> 00:27:47,675
+may be.
+
+575
+00:27:47,796 --> 00:27:50,773
+Norma Jean Belenky: Yeah, yeah,
+it's a slippery slope, it's a
+
+576
+00:27:50,835 --> 00:27:51,910
+slippery slope, it's a slippery
+slope.
+
+577
+00:27:52,471 --> 00:27:54,278
+Sam Sethi: Look, I don't have an
+answer, I just you know it's an
+
+578
+00:27:54,278 --> 00:27:54,861
+interesting question.
+
+579
+00:27:55,089 --> 00:27:55,391
+Norma Jean Belenky: No, no, no.
+
+580
+00:27:55,391 --> 00:27:56,253
+It makes me nervous.
+
+581
+00:27:56,253 --> 00:27:59,693
+I mean, I also met some people
+at podcast show that I spoke
+
+582
+00:27:59,733 --> 00:28:02,686
+with that have a podcast within
+a specific ethnic community on
+
+583
+00:28:02,727 --> 00:28:05,294
+domestic violence and they have
+a lot of listenership and not a
+
+584
+00:28:05,334 --> 00:28:07,479
+lot of subscribers, and I think
+that tells a story.
+
+585
+00:28:07,479 --> 00:28:12,269
+I think podcasting is maybe one
+of the few ways that women
+
+586
+00:28:12,329 --> 00:28:15,240
+within their particular cultural
+community can access domestic
+
+587
+00:28:15,280 --> 00:28:16,224
+violence resources.
+
+588
+00:28:16,224 --> 00:28:20,096
+Nobody knows they're listening,
+they're not subscribed, and so
+
+589
+00:28:20,195 --> 00:28:22,361
+I think that that anonymity
+still has value.
+
+590
+00:28:22,361 --> 00:28:24,732
+At what cost, I don't think we
+know yet.
+
+591
+00:28:25,513 --> 00:28:27,900
+Sam Sethi: The last thing on
+this point is the young gay
+
+592
+00:28:27,920 --> 00:28:28,480
+community.
+
+593
+00:28:28,480 --> 00:28:32,480
+I've got a few gay friends my
+godson's gay and I've spoken to
+
+594
+00:28:32,549 --> 00:28:37,084
+him about this and he said when
+he could not come out as a young
+
+595
+00:28:37,084 --> 00:28:40,272
+man, when he was in his 13, 14,
+15, and he was confused
+
+596
+00:28:40,894 --> 00:28:45,826
+accessing gay content was
+important to him and being able
+
+597
+00:28:45,866 --> 00:28:49,076
+to talk to people in that
+community was important to him.
+
+598
+00:28:49,076 --> 00:28:52,792
+And I think in Australia, for
+example, by gatekeeping
+
+599
+00:28:52,854 --> 00:28:57,186
+under-16s to content and again,
+age verification and that
+
+600
+00:28:57,267 --> 00:29:00,836
+self-identification if you have
+to access that content, that
+
+601
+00:29:00,895 --> 00:29:02,137
+removes that anonymity.
+
+602
+00:29:02,137 --> 00:29:06,375
+I think these are the things
+that we will see as the side
+
+603
+00:29:06,414 --> 00:29:09,162
+effects of what governments
+think to do to regulate.
+
+604
+00:29:10,730 --> 00:29:11,895
+Norma Jean Belenky: Yeah, I mean
+I think it'll be interesting.
+
+605
+00:29:11,895 --> 00:29:13,753
+Let's see what happens when
+they institute the policy.
+
+606
+00:29:13,753 --> 00:29:18,892
+Hopefully it won't affect
+LGBTQIA youth that are very at
+
+607
+00:29:18,951 --> 00:29:21,298
+risk because of a lack of
+support.
+
+608
+00:29:21,298 --> 00:29:24,011
+And also, as a straight person,
+I've never had to come out of
+
+609
+00:29:24,031 --> 00:29:26,565
+the closet Right, and so I think
+that just being different in
+
+610
+00:29:26,645 --> 00:29:29,212
+any way in society can cause
+additional pressure, and so I
+
+611
+00:29:29,252 --> 00:29:31,958
+think it's very important for
+everybody to have resources, and
+
+612
+00:29:31,958 --> 00:29:35,545
+also we are seeing the harms,
+so it's an interesting time.
+
+613
+00:29:35,990 --> 00:29:37,559
+Sam Sethi: I've come out of a
+closet but that's only because I
+
+614
+00:29:37,559 --> 00:29:39,431
+was sleepwalking drunk and
+walked into one.
+
+615
+00:29:39,431 --> 00:29:41,115
+But anyway, that's another
+story.
+
+616
+00:29:41,115 --> 00:29:45,632
+Now, moving on the other story
+that I'd love your opinion and
+
+617
+00:29:45,672 --> 00:29:47,316
+thoughts on are Wondery.
+
+618
+00:29:47,316 --> 00:29:52,247
+Now I talk about Apple being
+slow as a snail in terms of
+
+619
+00:29:52,528 --> 00:29:54,230
+evolving with new feature and
+function.
+
+620
+00:29:54,230 --> 00:29:58,540
+And then you go to Amazon and I
+think they're rigor mortis dead
+
+621
+00:29:58,540 --> 00:29:59,262
+half the time.
+
+622
+00:29:59,262 --> 00:30:03,239
+They literally have a podcast
+platform, but Amazon Music
+
+623
+00:30:03,278 --> 00:30:04,603
+doesn't mention the word podcast
+.
+
+624
+00:30:05,269 --> 00:30:07,316
+Audible is part of Amazon, but
+most people may or may not know
+
+625
+00:30:07,336 --> 00:30:07,416
+that.
+
+626
+00:30:07,416 --> 00:30:08,681
+And then you've got Wondery,
+which is also part of Amazon,
+
+627
+00:30:08,701 --> 00:30:09,323
+and I just think, and I've that.
+
+628
+00:30:09,323 --> 00:30:12,152
+And then you've got Wondery,
+which is also part of Amazon,
+
+629
+00:30:12,251 --> 00:30:15,987
+and I just think, and I've said
+it before, it's mini-thiefdoms,
+
+630
+00:30:16,027 --> 00:30:19,777
+those corporate directors of
+their little thiefdoms who never
+
+631
+00:30:19,777 --> 00:30:20,719
+the twain shall meet.
+
+632
+00:30:20,719 --> 00:30:24,855
+Yo, I'm going to run my little
+empire, you run your empire, and
+
+633
+00:30:24,855 --> 00:30:27,319
+it's an internal, outward
+strategy.
+
+634
+00:30:27,319 --> 00:30:30,292
+We do not come across as a
+single platform.
+
+635
+00:30:30,292 --> 00:30:34,211
+So do you think now, with
+what's happened, wondery is now
+
+636
+00:30:34,231 --> 00:30:40,682
+becoming part of Audible, gen
+Sargent has been let go what are
+
+637
+00:30:40,682 --> 00:30:41,865
+Amazon doing?
+
+638
+00:30:41,865 --> 00:30:43,933
+I mean, what is their thought
+process here?
+
+639
+00:30:46,098 --> 00:30:47,962
+Norma Jean Belenky: Gosh, I'd
+love to see an internal memo.
+
+640
+00:30:49,750 --> 00:30:51,012
+Sam Sethi: I'd love to see the
+Epstein list.
+
+641
+00:30:51,012 --> 00:30:56,243
+I'll see that before I see the
+internal memo Interesting.
+
+642
+00:30:56,450 --> 00:30:58,294
+Norma Jean Belenky: You know, I
+think that Amazon specifically
+
+643
+00:30:58,354 --> 00:31:02,692
+had a very unique strategy of
+running in the red for many,
+
+644
+00:31:02,711 --> 00:31:05,560
+many years by spending a lot of
+money on growth and acquisition.
+
+645
+00:31:05,560 --> 00:31:08,604
+And when you grow that quickly
+and you acquire many companies
+
+646
+00:31:08,644 --> 00:31:12,939
+that quickly, the integration is
+going to maybe be more
+
+647
+00:31:12,979 --> 00:31:15,184
+segmented or take more time for
+the dust to settle.
+
+648
+00:31:15,184 --> 00:31:17,211
+You see a trend, you acquire
+right.
+
+649
+00:31:17,211 --> 00:31:23,162
+It's build, bury or buy, and so
+I think when you're that big a
+
+650
+00:31:23,221 --> 00:31:25,991
+company, you really have the
+means to do that.
+
+651
+00:31:25,991 --> 00:31:31,281
+So I think you know Amazon's
+audio strategy as a whole has
+
+652
+00:31:31,342 --> 00:31:32,182
+never been cohesive.
+
+653
+00:31:32,182 --> 00:31:36,397
+We're looking at that from that
+standpoint, if we, if we look
+
+654
+00:31:36,438 --> 00:31:39,712
+back on it in hindsight and when
+we look at Wondry, you know
+
+655
+00:31:39,732 --> 00:31:41,939
+that acquisition was made at a
+time of acquisitions.
+
+656
+00:31:41,939 --> 00:31:45,037
+That was a time where if they
+didn't buy Wondry, somebody else
+
+657
+00:31:45,037 --> 00:31:45,558
+probably would.
+
+658
+00:31:46,250 --> 00:31:48,238
+Sam Sethi: And they bought it
+pretty cheap, actually $300
+
+659
+00:31:48,258 --> 00:31:48,619
+million.
+
+660
+00:31:51,670 --> 00:31:52,071
+Norma Jean Belenky: Yeah,
+exactly yeah.
+
+661
+00:31:52,071 --> 00:31:54,691
+But I mean you look at what was
+going on at that time and you
+
+662
+00:31:54,730 --> 00:31:58,078
+know, I think it's very
+interesting to see, now that
+
+663
+00:31:58,119 --> 00:32:01,215
+we're in this post-acquisition
+bubble, what's happening with a
+
+664
+00:32:01,236 --> 00:32:02,138
+lot of these companies.
+
+665
+00:32:02,138 --> 00:32:04,698
+Maybe they're not seeing the
+kind of profit they want.
+
+666
+00:32:04,698 --> 00:32:07,576
+Maybe, you know, wondry isn't
+having the kind of subscriber
+
+667
+00:32:07,596 --> 00:32:12,491
+base that they wanted it to have
+and that's either through the
+
+668
+00:32:12,511 --> 00:32:15,259
+market dictating or, you know,
+lack of resources on their end.
+
+669
+00:32:15,259 --> 00:32:16,241
+We'll never know.
+
+670
+00:32:17,109 --> 00:32:20,499
+You know, obviously everybody's
+hearts go out to the 110 people
+
+671
+00:32:20,618 --> 00:32:21,961
+who are looking for work now.
+
+672
+00:32:21,961 --> 00:32:24,695
+I think that's a really
+important thing as an industry.
+
+673
+00:32:24,695 --> 00:32:25,680
+I've seen so many posts.
+
+674
+00:32:25,680 --> 00:32:27,553
+This just happened in the last
+like what?
+
+675
+00:32:27,553 --> 00:32:31,780
+36 hours, and so Ashley Carmen,
+I think, had the scoop on that
+
+676
+00:32:32,362 --> 00:32:35,335
+and I think once that came out,
+you know there's been nothing
+
+677
+00:32:35,375 --> 00:32:36,498
+but a flood of.
+
+678
+00:32:36,657 --> 00:32:37,840
+If I can help, let me know.
+
+679
+00:32:37,840 --> 00:32:42,338
+If anybody from Wondery sees
+this and, you know, can reach
+
+680
+00:32:42,519 --> 00:32:44,471
+out, you know, let me know if
+there's any way I can help.
+
+681
+00:32:44,471 --> 00:32:46,755
+I think that that's really
+important as an industry that
+
+682
+00:32:46,775 --> 00:32:49,138
+we're seeing, and so that's
+really positive and great to
+
+683
+00:32:49,200 --> 00:32:49,400
+hear.
+
+684
+00:32:49,400 --> 00:32:54,476
+I think that really good work
+takes time and labor and it's
+
+685
+00:32:54,596 --> 00:32:56,599
+not always celebrity interview.
+
+686
+00:32:56,599 --> 00:33:01,455
+You know quick to record, quick
+to come out content and it may
+
+687
+00:33:01,576 --> 00:33:04,864
+make just as much money or less
+money or more money than that
+
+688
+00:33:05,009 --> 00:33:07,696
+celebrity less expensive
+production makes.
+
+689
+00:33:07,696 --> 00:33:11,635
+And so when you're looking at
+strict ROI, you know these are
+
+690
+00:33:11,655 --> 00:33:13,756
+the kind of conversations and
+cuts as an industry we're going
+
+691
+00:33:13,776 --> 00:33:20,777
+to see from large companies who
+maybe are in podcasting for ROI.
+
+692
+00:33:21,500 --> 00:33:23,666
+Sam Sethi: I wonder whether it's
+that Stephen Colbert thing.
+
+693
+00:33:23,666 --> 00:33:26,794
+Maybe the team's got too big
+and fat because we said, you
+
+694
+00:33:26,815 --> 00:33:31,202
+know, Patreon and Substack and
+subscription-based monetization
+
+695
+00:33:31,262 --> 00:33:35,277
+is the way forward, I think, and
+Wondery Plus seems to be
+
+696
+00:33:35,497 --> 00:33:38,143
+already in that ballpark of a
+subscription-based model.
+
+697
+00:33:38,143 --> 00:33:39,653
+So I'm surprised.
+
+698
+00:33:39,673 --> 00:33:40,939
+Norma Jean Belenky: I mean yes
+and no.
+
+699
+00:33:40,939 --> 00:33:43,690
+Yes, I just have to say this
+really quick, though when you're
+
+700
+00:33:43,690 --> 00:33:45,538
+talking about Patreon and
+Substack, those are
+
+701
+00:33:45,577 --> 00:33:46,804
+creator-driven platforms.
+
+702
+00:33:46,804 --> 00:33:49,491
+Yeah, was Wondery Plus a
+creator-driven platform?
+
+703
+00:33:49,692 --> 00:33:50,413
+Sam Sethi: I don't know, but it
+was.
+
+704
+00:33:50,413 --> 00:33:53,839
+It was its own subscription
+based model, and so if you want
+
+705
+00:33:53,900 --> 00:33:55,522
+to, but, but, but.
+
+706
+00:33:55,563 --> 00:33:57,152
+Norma Jean Belenky: But the
+shows that were on Wondery
+
+707
+00:33:57,532 --> 00:33:57,773
+weren't?
+
+708
+00:33:57,773 --> 00:33:59,598
+Hey, follow me on Wondery,
+follow me on Wondery.
+
+709
+00:33:59,598 --> 00:34:01,593
+Follow the way that if you have
+a sub stack and you're an
+
+710
+00:34:01,613 --> 00:34:03,839
+independent creator, you will
+never shut up about that sub
+
+711
+00:34:03,880 --> 00:34:04,121
+stack.
+
+712
+00:34:04,121 --> 00:34:05,902
+Right, I hadn't.
+
+713
+00:34:05,902 --> 00:34:09,184
+I mean, I saw the occasional
+like oh, listen to us on Wondry
+
+714
+00:34:09,623 --> 00:34:14,346
+Plus, but I didn't see the kind
+of evangelism that those other
+
+715
+00:34:14,585 --> 00:34:16,867
+creator subscription
+monetization platforms have.
+
+716
+00:34:17,126 --> 00:34:19,007
+Sam Sethi: Yeah, and I think
+that there's a difference there.
+
+717
+00:34:19,007 --> 00:34:23,077
+I'd say, if it was you or I
+who's created our own media
+
+718
+00:34:23,117 --> 00:34:28,512
+channel on Substack, we are the
+owner, and I think Wondry, being
+
+719
+00:34:28,512 --> 00:34:33,081
+a corporate within a corporate
+within a corporate, is basically
+
+720
+00:34:33,081 --> 00:34:34,603
+not that bothered about it.
+
+721
+00:34:34,603 --> 00:34:37,298
+Oh yeah, we got the platform,
+but kind of if you want to be
+
+722
+00:34:37,338 --> 00:34:39,735
+there, and I think they wouldn't
+have pushed it as hard as if
+
+723
+00:34:39,775 --> 00:34:41,860
+you were an individual creator,
+so maybe that's it.
+
+724
+00:34:41,860 --> 00:34:42,632
+Ok.
+
+725
+00:34:42,632 --> 00:34:44,297
+Look, let's move on from
+Wondery.
+
+726
+00:34:44,297 --> 00:34:46,956
+Let's look at a couple of other
+things that I know you've got
+
+727
+00:34:46,996 --> 00:34:49,643
+some knowledge in, given your
+background.
+
+728
+00:34:49,643 --> 00:34:55,197
+Riverside just announced that
+they're going to do hosting.
+
+729
+00:34:55,197 --> 00:34:58,063
+Now, you came from a hosting
+background, so I'm hoping that
+
+730
+00:34:58,103 --> 00:35:00,594
+you have the answer and the
+insight that we're all looking
+
+731
+00:35:00,673 --> 00:35:04,603
+for, which is why are Riverside
+getting into hosting?
+
+732
+00:35:05,050 --> 00:35:05,391
+Norma Jean Belenky: Oh, I mean.
+
+733
+00:35:05,391 --> 00:35:06,675
+To me it makes total sense.
+
+734
+00:35:06,675 --> 00:35:08,159
+That's a very natural next step
+.
+
+735
+00:35:08,159 --> 00:35:12,090
+For them, hosting is a really
+fun game because once you get a
+
+736
+00:35:12,150 --> 00:35:16,465
+hosting subscriber it is very
+easy to keep them subscribed and
+
+737
+00:35:16,465 --> 00:35:17,088
+keep their money.
+
+738
+00:35:17,088 --> 00:35:20,335
+Migrating from one hosting
+platform to the next is tedious
+
+739
+00:35:20,916 --> 00:35:21,637
+and inefficient.
+
+740
+00:35:21,637 --> 00:35:23,121
+So that's number one.
+
+741
+00:35:23,621 --> 00:35:25,152
+Sam Sethi: Number two by design,
+by the way.
+
+742
+00:35:25,291 --> 00:35:27,516
+Norma Jean Belenky: Yeah, oh
+yeah.
+
+743
+00:35:27,516 --> 00:35:29,940
+Sure, of course, by design,
+nobody wants to give up a
+
+744
+00:35:29,981 --> 00:35:30,661
+subscriber.
+
+745
+00:35:30,661 --> 00:35:34,215
+I mean, pay me 120 bucks a year
+, forever, please.
+
+746
+00:35:34,215 --> 00:35:38,132
+And also when you look at their
+product I love Riverside.
+
+747
+00:35:38,132 --> 00:35:39,757
+We record pod biz on Riverside.
+
+748
+00:35:39,757 --> 00:35:41,769
+So shout out to Kendall and the
+team we love them.
+
+749
+00:35:41,769 --> 00:35:43,213
+It's a great platform.
+
+750
+00:35:43,934 --> 00:35:46,380
+I think that it's a very natural
+next step.
+
+751
+00:35:46,380 --> 00:35:49,514
+When you look at that company
+and how it's growing, you know,
+
+752
+00:35:49,916 --> 00:35:51,681
+it appears to me they've taken a
+lot of VC money.
+
+753
+00:35:51,681 --> 00:35:54,139
+They have a lot of new roles
+that they've released.
+
+754
+00:35:54,139 --> 00:35:57,400
+Usually, when a company gets a
+chunk of VC money, they're going
+
+755
+00:35:57,400 --> 00:36:00,132
+to hire, and so they're in that
+phase, and so they're going to
+
+756
+00:36:00,172 --> 00:36:04,980
+grow and they're going to keep
+growing and keep hiring until
+
+757
+00:36:05,802 --> 00:36:07,565
+they profit or run out of runway
+.
+
+758
+00:36:07,565 --> 00:36:10,297
+I think that that's how it
+works when you take VC money,
+
+759
+00:36:10,938 --> 00:36:13,494
+and so we're seeing that growth
+right now.
+
+760
+00:36:14,155 --> 00:36:19,429
+Considering how easy it is to
+record and edit a podcast and to
+
+761
+00:36:19,429 --> 00:36:21,855
+create marketing assets for
+that podcast within their
+
+762
+00:36:21,894 --> 00:36:25,592
+platform, it makes a lot of
+sense that the next natural step
+
+763
+00:36:25,592 --> 00:36:26,876
+would be hosting.
+
+764
+00:36:26,876 --> 00:36:30,126
+It's a very easy add on
+monetization, wise, right.
+
+765
+00:36:30,126 --> 00:36:32,893
+You say okay, for an extra
+couple of bucks a month, you can
+
+766
+00:36:32,893 --> 00:36:33,856
+also host with us.
+
+767
+00:36:33,856 --> 00:36:36,710
+And you're thinking, oh, I can
+just have more stuff in one
+
+768
+00:36:36,751 --> 00:36:41,840
+place, and I think all people
+are inherently lazy and so the
+
+769
+00:36:41,900 --> 00:36:43,771
+more things you can have in one
+place, the better.
+
+770
+00:36:43,771 --> 00:36:48,760
+And they have built a following
+of users for their recording
+
+771
+00:36:48,800 --> 00:36:52,137
+platform and I'm sure many of
+those users maybe it's for a new
+
+772
+00:36:52,137 --> 00:36:56,778
+show, maybe it's for new users
+will be excited about that
+
+773
+00:36:57,619 --> 00:36:57,960
+product.
+
+774
+00:36:57,960 --> 00:37:00,711
+It's a really smart move on
+their part for sure.
+
+775
+00:37:01,072 --> 00:37:02,777
+Sam Sethi: I'm sure Descript
+will follow suit.
+
+776
+00:37:02,777 --> 00:37:04,601
+So what does this mean for
+hosts?
+
+777
+00:37:04,601 --> 00:37:09,257
+I mean, I talk about the
+technology escalator where, you
+
+778
+00:37:09,277 --> 00:37:12,300
+know, hosting five, 10 years ago
+was at the bleeding edge of
+
+779
+00:37:12,362 --> 00:37:15,831
+technology, with Libsyn coming
+out first with it and now
+
+780
+00:37:16,072 --> 00:37:20,019
+RSScom's co-founder, alberto
+Botella, said hosting is just a
+
+781
+00:37:20,440 --> 00:37:23,856
+commodity, pretty much, and it's
+the services around hosting
+
+782
+00:37:23,876 --> 00:37:24,818
+that we make our money from.
+
+783
+00:37:24,818 --> 00:37:32,612
+Are we going to see?
+
+784
+00:37:32,612 --> 00:37:34,115
+Look, spotify has made hosting
+free anyway, because you have to
+
+785
+00:37:34,115 --> 00:37:36,463
+put your subscribed version of
+your podcast with Apple.
+
+786
+00:37:36,463 --> 00:37:38,469
+So they are a host by default,
+right?
+
+787
+00:37:38,469 --> 00:37:40,054
+They just don't want to say it.
+
+788
+00:37:40,054 --> 00:37:42,481
+And YouTube, in many ways, is
+doing the same.
+
+789
+00:37:42,481 --> 00:37:44,797
+So what does it mean for hosts?
+
+790
+00:37:44,797 --> 00:37:48,309
+Are they going to be able to
+compete if everyone's going to
+
+791
+00:37:48,369 --> 00:37:50,235
+eat their lunch and become a
+host?
+
+792
+00:37:55,590 --> 00:37:56,291
+Norma Jean Belenky: I think
+we're seeing this as the
+
+793
+00:37:56,311 --> 00:37:56,733
+industry develops.
+
+794
+00:37:56,733 --> 00:37:57,436
+Hosting is all about features.
+
+795
+00:37:57,436 --> 00:37:59,563
+I think Alberto is very correct
+and on the money with that.
+
+796
+00:37:59,563 --> 00:38:00,807
+He's also coming up on the show
+.
+
+797
+00:38:00,807 --> 00:38:03,635
+He'll be on the show in a
+couple of months, but it's
+
+798
+00:38:03,675 --> 00:38:06,570
+definitely something we
+absolutely, absolutely and a big
+
+799
+00:38:06,570 --> 00:38:08,293
+fan of rsscom as well.
+
+800
+00:38:08,293 --> 00:38:10,237
+Alberto and Ben are both great.
+
+801
+00:38:10,659 --> 00:38:14,032
+I do think that when people ask
+me like, oh, I'm going to start
+
+802
+00:38:14,052 --> 00:38:15,375
+a podcast, where do I go?
+
+803
+00:38:15,375 --> 00:38:19,291
+You know, my mind goes to what
+features does the hosting
+
+804
+00:38:19,311 --> 00:38:22,619
+platform have that this person
+wants, and so I think we really
+
+805
+00:38:22,739 --> 00:38:23,710
+are in the land of features.
+
+806
+00:38:23,710 --> 00:38:26,137
+Some of those really early
+hosting companies have been able
+
+807
+00:38:26,137 --> 00:38:29,577
+to establish great features and
+build in things like
+
+808
+00:38:29,617 --> 00:38:33,972
+directories, like editing, like
+AI, and so you're seeing
+
+809
+00:38:34,492 --> 00:38:37,242
+features that really enhance the
+creator experience.
+
+810
+00:38:37,242 --> 00:38:40,271
+Like you said, spotify is made
+hosting free, which is not
+
+811
+00:38:40,552 --> 00:38:41,494
+entirely free.
+
+812
+00:38:41,494 --> 00:38:45,882
+It's like free to a point,
+minimally free, free with
+
+813
+00:38:45,963 --> 00:38:49,472
+limitations, and so I think it's
+something where you know, when
+
+814
+00:38:49,512 --> 00:38:55,322
+we're talking about hosting,
+it's the value that the
+
+815
+00:38:55,342 --> 00:38:56,465
+podcaster is getting.
+
+816
+00:38:57,070 --> 00:38:57,994
+Do they have multiple shows?
+
+817
+00:38:57,994 --> 00:38:59,135
+Do they need a network plan?
+
+818
+00:38:59,135 --> 00:39:00,596
+A lot of hosts don't offer that
+.
+
+819
+00:39:00,596 --> 00:39:02,034
+What are their downloads like?
+
+820
+00:39:02,034 --> 00:39:03,313
+Do they want AI built in?
+
+821
+00:39:03,313 --> 00:39:07,291
+These are all questions, and I
+think that when you're looking
+
+822
+00:39:07,331 --> 00:39:09,393
+for a podcast host, that's what
+you're going to ask yourself.
+
+823
+00:39:09,393 --> 00:39:12,237
+If somebody told you hey, if
+you're going to make a podcast,
+
+824
+00:39:12,396 --> 00:39:13,018
+use Riverside.
+
+825
+00:39:13,018 --> 00:39:15,179
+And then you go to Riverside
+and they're like, hey, we also
+
+826
+00:39:15,199 --> 00:39:17,202
+have hosting, that's an easy
+sell for Riverside.
+
+827
+00:39:17,202 --> 00:39:18,923
+That's like shooting fish in a
+barrel.
+
+828
+00:39:18,923 --> 00:39:22,168
+It's a very smart natural step
+for them, for sure, because they
+
+829
+00:39:22,168 --> 00:39:24,409
+already have the feature of
+having an incredible recording
+
+830
+00:39:24,429 --> 00:39:24,789
+platform.
+
+831
+00:39:24,929 --> 00:39:26,411
+James Cridland: Norma Jean
+Belenke.
+
+832
+00:39:26,411 --> 00:39:29,315
+An excellent interview would
+have lasted a little bit longer.
+
+833
+00:39:29,315 --> 00:39:32,697
+We used a slightly different
+recording platform to record
+
+834
+00:39:32,717 --> 00:39:34,860
+that and it managed to lose the
+last 10 minutes.
+
+835
+00:39:34,860 --> 00:39:37,461
+Ah well, there you go, norma
+Jean.
+
+836
+00:39:37,461 --> 00:39:40,726
+Thank you so much for taking
+part in that, and Sam as well.
+
+837
+00:39:40,726 --> 00:39:41,987
+That's it for this week.
+
+838
+00:39:41,987 --> 00:39:43,873
+You can support the show by
+streaming sats.
+
+839
+00:39:43,873 --> 00:39:46,461
+You can give us feedback using
+the Buzzsprout fan mail link in
+
+840
+00:39:46,530 --> 00:39:47,092
+our show notes.
+
+841
+00:39:47,092 --> 00:39:50,425
+You can send us a super comment
+or become a power supporter,
+
+842
+00:39:50,465 --> 00:39:54,737
+like the 21 people have already
+at weeklypodnewsnet.
+
+843
+00:39:54,737 --> 00:39:59,670
+Our music's from TM Studios and
+we're hosted and sponsored by
+
+844
+00:39:59,731 --> 00:40:00,313
+Buzzsprout.
+
+845
+00:40:00,313 --> 00:40:04,164
+Start podcasting, keep
+podcasting, get updated every
+
+846
+00:40:04,204 --> 00:40:04,425
+day.
+
+847
+00:40:04,425 --> 00:40:08,034
+Subscribe to our newsletter at
+podnewsnet.
+
+848
+00:40:08,775 --> 00:40:12,242
+Tell your friends and grow the
+show and support us, and support
+
+849
+00:40:12,242 --> 00:40:12,463
+us.
+
+850
+00:40:12,463 --> 00:40:13,733
+The Pod News Weekly.
+
+851
+00:40:13,733 --> 00:40:15,557
+Review will return next week.
+
+852
+00:40:15,557 --> 00:40:16,702
+Keep listening.

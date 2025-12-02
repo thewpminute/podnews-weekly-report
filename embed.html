@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podnews Weekly Report 2025 - Embed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f9fafb;
+        }
+        .chart-container {
+            background: white;
+            border-radius: 0.75rem;
+            padding: 1rem;
+            box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+        }
+        @media (max-width: 640px) {
+            .chart-container { padding: 0.75rem; }
+            #chart-area { height: 350px !important; }
+        }
+        .attribution {
+            font-size: 0.7rem;
+            color: #9ca3af;
+            text-align: right;
+            margin-top: 0.5rem;
+        }
+        .attribution a {
+            color: #7c3aed;
+            text-decoration: none;
+        }
+        .attribution a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="chart-container" id="chart-wrapper">
+        <div class="flex items-center justify-between mb-3">
+            <h2 id="chart-title" class="text-base font-bold text-gray-800"></h2>
+            <span id="chart-subtitle" class="text-xs text-gray-500"></span>
+        </div>
+        <div id="chart-area" style="height: 500px;">
+            <canvas id="embedChart"></canvas>
+        </div>
+        <div class="attribution">
+            Data from <a href="https://weekly.podnews.net" target="_blank" rel="noopener">Podnews Weekly</a> |
+            Presented by <a href="https://thepodcastsetup.com" target="_blank" rel="noopener">The Podcast Setup</a> |
+            <a href="index.html" target="_blank" rel="noopener">View Full Report</a>
+        </div>
+    </div>
+
+    <script>
+        let reportData = null;
+
+        // Chart configurations
+        const chartConfigs = {
+            hosting: {
+                title: 'Top Podcast Hosting',
+                subtitle: 'Mentions in Podnews Weekly 2025',
+                type: 'bar',
+                color: 'rgb(139, 92, 246)'
+            },
+            apps: {
+                title: 'Top Podcast Apps',
+                subtitle: 'Mentions in Podnews Weekly 2025',
+                type: 'bar',
+                color: 'rgb(59, 130, 246)'
+            },
+            brands: {
+                title: 'All Brands & Platforms',
+                subtitle: 'Mentions in Podnews Weekly 2025',
+                type: 'bar',
+                color: 'rgb(34, 197, 94)'
+            },
+            people: {
+                title: 'Most Mentioned People',
+                subtitle: 'Mentions in Podnews Weekly 2025',
+                type: 'bar',
+                color: 'rgb(249, 115, 22)'
+            },
+            'hosting-trends': {
+                title: 'Podcast Hosting Trends',
+                subtitle: 'Weekly mentions over time',
+                type: 'line'
+            },
+            'apps-trends': {
+                title: 'Podcast Apps Trends',
+                subtitle: 'Weekly mentions over time',
+                type: 'line'
+            },
+            'brands-trends': {
+                title: 'Brands & Platforms Trends',
+                subtitle: 'Weekly mentions over time',
+                type: 'line'
+            },
+            'people-trends': {
+                title: 'People Mentioned Trends',
+                subtitle: 'Weekly mentions over time',
+                type: 'line'
+            }
+        };
+
+        const colorPalette = [
+            'rgb(139, 92, 246)', 'rgb(59, 130, 246)', 'rgb(34, 197, 94)',
+            'rgb(239, 68, 68)', 'rgb(249, 115, 22)', 'rgb(236, 72, 153)',
+            'rgb(20, 184, 166)', 'rgb(234, 179, 8)', 'rgb(99, 102, 241)',
+            'rgb(168, 85, 247)', 'rgb(14, 165, 233)', 'rgb(244, 63, 94)',
+            'rgb(132, 204, 22)', 'rgb(6, 182, 212)', 'rgb(245, 158, 11)'
+        ];
+
+        async function loadData() {
+            try {
+                const response = await fetch('podnews_2025_report.json');
+                reportData = await response.json();
+                renderChart();
+            } catch (error) {
+                console.error('Error loading data:', error);
+                document.getElementById('chart-area').innerHTML =
+                    '<div class="text-center py-8 text-red-600">Error loading chart data</div>';
+            }
+        }
+
+        function getChartType() {
+            const params = new URLSearchParams(window.location.search);
+            return params.get('chart') || 'hosting';
+        }
+
+        function renderChart() {
+            const chartType = getChartType();
+            const config = chartConfigs[chartType];
+
+            if (!config) {
+                document.getElementById('chart-area').innerHTML =
+                    '<div class="text-center py-8 text-gray-600">Invalid chart type</div>';
+                return;
+            }
+
+            document.getElementById('chart-title').textContent = config.title;
+            document.getElementById('chart-subtitle').textContent = config.subtitle;
+
+            if (config.type === 'bar') {
+                renderBarChart(chartType, config);
+            } else {
+                renderTrendChart(chartType, config);
+            }
+        }
+
+        function renderBarChart(chartType, config) {
+            let data = [];
+            let limit = 12;
+
+            switch(chartType) {
+                case 'hosting':
+                    data = reportData.top_hosting_companies.slice(0, limit);
+                    break;
+                case 'apps':
+                    data = reportData.top_podcast_apps.slice(0, limit);
+                    break;
+                case 'brands':
+                    data = reportData.top_brands
+                        .filter(b => !['james cridland', 'sam sethi'].includes(b.name.toLowerCase()))
+                        .slice(0, 15);
+                    break;
+                case 'people':
+                    data = reportData.top_people
+                        .filter(p => !['James Cridland', 'Sam Sethi'].includes(p.name))
+                        .slice(0, 15);
+                    break;
+            }
+
+            const labels = data.map(d => {
+                const name = d.name.charAt(0).toUpperCase() + d.name.slice(1);
+                return name.length > 20 ? name.substring(0, 18) + '...' : name;
+            });
+            const values = data.map(d => d.mentions);
+
+            new Chart(document.getElementById('embedChart'), {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: values,
+                        backgroundColor: config.color,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${ctx.raw.toLocaleString()} mentions`
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            ticks: { font: { size: 10 } }
+                        },
+                        y: {
+                            ticks: { font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderTrendChart(chartType, config) {
+            const category = chartType.replace('-trends', '');
+            const trends = reportData.weekly_entity_trends;
+
+            if (!trends || !trends[category]) {
+                document.getElementById('chart-area').innerHTML =
+                    '<div class="text-center py-8 text-gray-600">Trend data not available</div>';
+                return;
+            }
+
+            const categoryData = trends[category];
+            const topEntities = trends.top_entities[category].slice(0, 10);
+
+            // Get all weeks and sort
+            const weeks = Object.keys(categoryData).sort();
+            const labels = weeks.map(w => {
+                const parts = w.split('-W');
+                return parts.length === 2 ? `W${parts[1]}` : w;
+            });
+
+            // Create datasets for top 10 entities
+            const datasets = topEntities.map((entity, index) => ({
+                label: entity,
+                data: weeks.map(week => categoryData[week]?.[entity] || 0),
+                borderColor: colorPalette[index % colorPalette.length],
+                backgroundColor: 'transparent',
+                borderWidth: 2,
+                fill: false,
+                tension: 0.3,
+                pointRadius: 2,
+                pointHoverRadius: 4
+            }));
+
+            new Chart(document.getElementById('embedChart'), {
+                type: 'line',
+                data: { labels, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false
+                    },
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                usePointStyle: true,
+                                padding: 10,
+                                font: { size: 9 }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw} mentions`
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: { font: { size: 10 } }
+                        },
+                        x: {
+                            ticks: {
+                                font: { size: 9 },
+                                maxRotation: 45
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Initialize
+        loadData();
+    </script>
+</body>
+</html>

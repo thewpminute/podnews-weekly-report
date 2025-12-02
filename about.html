@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Podnews Weekly Report 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #a855f7 100%);
+        }
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            padding: 1.5rem;
+        }
+        @media (max-width: 640px) {
+            .card { padding: 1rem; }
+        }
+        .toc-link {
+            color: #6b7280;
+            transition: color 0.2s;
+        }
+        .toc-link:hover {
+            color: #7c3aed;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="gradient-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute inset-0" style="background: url(&quot;data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;);"></div>
+        </div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8 md:py-10 relative z-10">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+                <a href="index.html">
+                    <img src="https://storage.buzzsprout.com/h0w7hpcbjj7237mrrbhi6dshp83v?.jpg"
+                         alt="Podnews Weekly"
+                         class="w-20 h-20 md:w-24 md:h-24 rounded-2xl shadow-2xl flex-shrink-0 ring-4 ring-white/20 hover:ring-white/40 transition-all">
+                </a>
+                <div class="space-y-2">
+                    <nav class="flex items-center justify-center sm:justify-start gap-2 text-sm">
+                        <a href="index.html" class="text-white/80 hover:text-white transition-colors font-medium">Dashboard</a>
+                        <svg class="w-4 h-4 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                        <span class="text-white font-semibold">About</span>
+                    </nav>
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight">
+                        About This Report
+                    </h1>
+                    <p class="text-base md:text-lg text-purple-100 font-medium">An AI Research Experiment Presented by <a href="https://thepodcastsetup.com" target="_blank" rel="noopener noreferrer" class="text-white hover:text-purple-100 underline underline-offset-2 transition-colors">The Podcast Setup</a> <span class="text-purple-300">|</span> Listen to <a href="https://weekly.podnews.net" target="_blank" rel="noopener noreferrer" class="text-white hover:text-purple-100 underline underline-offset-2 transition-colors">Podnews Weekly</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative bottom wave -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full h-8 md:h-12">
+                <path d="M0 60V20C240 50 480 0 720 20C960 40 1200 10 1440 30V60H0Z" fill="#f9fafb"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto w-full px-4 sm:px-6 py-8 flex-grow">
+
+        <!-- AI Disclaimer -->
+        <div class="card mb-6 bg-gradient-to-br from-orange-50 to-amber-50 border-2 border-amber-200" id="ai-disclaimer">
+            <div class="flex gap-3">
+                <div class="flex-shrink-0 text-2xl">&#9888;&#65039;</div>
+                <div>
+                    <h2 class="text-xl font-bold text-amber-800 mb-2">AI-Assisted Analysis Disclaimer</h2>
+                    <p class="text-amber-700 text-sm mb-3">
+                        This entire project was built using <a href="https://claude.ai/claude-code" target="_blank" class="font-semibold hover:underline">Claude Code</a>
+                        by Anthropic. The Python analysis scripts, HTML dashboard, and all data processing were developed with AI assistance.
+                    </p>
+                    <p class="text-amber-700 text-sm mb-3">
+                        <strong>This is not an exact representation of keyword tracking.</strong> The analysis uses simple substring matching
+                        and Named Entity Recognition which can produce both false positives (matching unintended content) and false negatives
+                        (missing relevant mentions). Context, sentiment, and semantic meaning are not analyzed.
+                    </p>
+                    <p class="text-amber-700 text-sm">
+                        The data should be considered <strong>indicative of trends</strong> rather than precise measurements.
+                        Always verify important findings by checking the source citations and listening to the original episodes.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Table of Contents -->
+        <div class="card mb-6">
+            <h2 class="text-lg font-bold text-gray-800 mb-3">On This Page</h2>
+            <nav class="grid sm:grid-cols-2 gap-2 text-sm">
+                <a href="#what-is-this" class="toc-link">What is this?</a>
+                <a href="#how-it-works" class="toc-link">How It Works</a>
+                <a href="#podcasting-2-tags" class="toc-link">Podcasting 2.0 Tags</a>
+                <a href="#charts-explained" class="toc-link">Charts Explained</a>
+                <a href="#weekly-trends" class="toc-link">Weekly Trends</a>
+                <a href="#citations" class="toc-link">How Citations Work</a>
+                <a href="#categories" class="toc-link">Categories Tracked</a>
+                <a href="#industry-database" class="toc-link">Industry Database</a>
+                <a href="#keywords" class="toc-link">Keyword Lists</a>
+                <a href="#all-names" class="toc-link">All Detected Names</a>
+                <a href="#methodology" class="toc-link">Methodology & Limitations</a>
+                <a href="#exclusions" class="toc-link">Exclusions & Filtering</a>
+                <a href="#ai-disclaimer" class="toc-link">AI Disclaimer</a>
+                <a href="#technical" class="toc-link">Technical Details</a>
+            </nav>
+        </div>
+
+        <!-- Introduction -->
+        <div class="card mb-6" id="what-is-this">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">What is this?</h2>
+            <p class="text-gray-600 leading-relaxed mb-4">
+                The Podnews Weekly Report 2025 is an automated analysis of every episode of the
+                <a href="https://weekly.podnews.net" target="_blank" class="text-purple-600 hover:text-purple-800 font-medium">Podnews Weekly</a>
+                podcast from January 2025 onwards. It provides data-driven insights into the most discussed topics, companies,
+                people, and trends in the podcast industry throughout the year.
+            </p>
+            <p class="text-gray-600 leading-relaxed mb-4">
+                Podnews Weekly is hosted by <strong>James Cridland</strong> (Podnews Editor) and <strong>Sam Sethi</strong> (Podcast Business Journal).
+                Each week they discuss the latest news, trends, and developments in the podcasting industry.
+            </p>
+            <p class="text-gray-600 leading-relaxed">
+                This project was created by <a href="https://thepodcastsetup.com" target="_blank" class="text-purple-600 hover:text-purple-800 font-medium">The Podcast Setup Newsletter</a>
+                as a research tool for the podcasting community. It is not affiliated with or endorsed by Podnews Weekly.
+            </p>
+        </div>
+
+        <!-- How It Works -->
+        <div class="card mb-6" id="how-it-works">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">How It Works</h2>
+            <div class="space-y-6">
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">1</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Transcript Download</h3>
+                        <p class="text-gray-600 text-sm">
+                            Transcripts are automatically downloaded from the Podnews Weekly RSS feed at
+                            <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rss.buzzsprout.com/1538779.rss</code>.
+                            The podcast provides SRT (SubRip) subtitle files for each episode through the Podcasting 2.0
+                            <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">podcast:transcript</code> tag.
+                            These files include timestamps for each spoken segment.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">2</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Text Parsing</h3>
+                        <p class="text-gray-600 text-sm">
+                            Each SRT file is parsed to extract individual segments with their timestamps.
+                            The text is normalized to lowercase for keyword matching. Episode metadata (date, title)
+                            is extracted from filenames and matched to RSS feed entries to get episode URLs.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">3</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Keyword Analysis</h3>
+                        <p class="text-gray-600 text-sm">
+                            A Python script scans each transcript segment for mentions of predefined keywords.
+                            This includes brands, platforms, hosting companies, podcast apps, notable people,
+                            and topic-specific terms for Podcasting 2.0, money/investment, video podcasting, and AI.
+                            Each match increments a counter for that term.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">4</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Citation Logging</h3>
+                        <p class="text-gray-600 text-sm">
+                            Every keyword match is logged with its episode name, date, timestamp, and surrounding context
+                            (up to 200 characters). This creates a detailed audit trail showing exactly where and when
+                            each term was mentioned.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">5</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">JSON Export</h3>
+                        <p class="text-gray-600 text-sm">
+                            All data is compiled into a single JSON file (<code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">podnews_2025_report.json</code>)
+                            containing aggregated counts, citations, monthly trends, and episode metadata.
+                            This file powers the entire dashboard.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">6</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Weekly Trend Calculation</h3>
+                        <p class="text-gray-600 text-sm">
+                            For the top 15 entities in each category (hosting, apps, brands, people), the system
+                            calculates weekly mention counts. Each episode is assigned to an ISO week (e.g., 2025-W05)
+                            based on its publication date. This enables timeline visualization showing how mentions
+                            of specific entities rise and fall over time.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">7</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-800 mb-1">Visualization</h3>
+                        <p class="text-gray-600 text-sm">
+                            The JSON data is loaded by a static HTML page and rendered using Chart.js.
+                            All charts are interactive - clicking a bar or data point navigates to the
+                            citations page showing the source evidence. The weekly trends page allows
+                            toggling individual entities on/off to compare specific trends.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Podcasting 2.0 Tags -->
+        <div class="card mb-6" id="podcasting-2-tags">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Podcasting 2.0 Tags in Action</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                This report leverages several <a href="https://github.com/Podcastindex-org/podcast-namespace" target="_blank" class="text-purple-600 hover:underline">Podcasting 2.0 RSS namespace</a> tags
+                to enhance the episode listings with rich metadata. Podnews Weekly implements these open standards, allowing us to display more than just episode titles.
+            </p>
+
+            <div class="space-y-4">
+                <div class="bg-purple-50 rounded-xl p-4">
+                    <h3 class="font-semibold text-purple-800 mb-2 flex items-center gap-2">
+                        <code class="bg-purple-200 px-2 py-0.5 rounded text-xs">podcast:transcript</code>
+                        Transcripts
+                    </h3>
+                    <p class="text-purple-700/90 text-sm">
+                        The foundation of this entire report. Each episode provides SRT transcript files via the
+                        <code class="bg-purple-100 px-1 rounded text-xs">podcast:transcript</code> tag. We download these
+                        transcripts and analyze them for keyword mentions, enabling citation tracking with exact timestamps.
+                    </p>
+                </div>
+
+                <div class="bg-blue-50 rounded-xl p-4">
+                    <h3 class="font-semibold text-blue-800 mb-2 flex items-center gap-2">
+                        <code class="bg-blue-200 px-2 py-0.5 rounded text-xs">podcast:person</code>
+                        Guest Avatars
+                    </h3>
+                    <p class="text-blue-700/90 text-sm mb-2">
+                        Episode guest information is pulled from the <code class="bg-blue-100 px-1 rounded text-xs">podcast:person</code> tag.
+                        This tag includes the person's name, role (host/guest), profile image, and link to their website or social profile.
+                    </p>
+                    <p class="text-blue-700/90 text-sm">
+                        In the episode list, you'll see guest avatars displayed as small square images with their first name below.
+                        Only guests are shown (not hosts, as James and Sam appear in every episode).
+                    </p>
+                </div>
+
+                <div class="bg-green-50 rounded-xl p-4">
+                    <h3 class="font-semibold text-green-800 mb-2 flex items-center gap-2">
+                        <code class="bg-green-200 px-2 py-0.5 rounded text-xs">podcast:chapters</code>
+                        Chapter Artwork
+                    </h3>
+                    <p class="text-green-700/90 text-sm mb-2">
+                        The <code class="bg-green-100 px-1 rounded text-xs">podcast:chapters</code> tag provides a URL to a JSON file
+                        containing chapter markers with timestamps, titles, URLs, and optional artwork for each chapter.
+                    </p>
+                    <p class="text-green-700/90 text-sm">
+                        We fetch this chapter data and display chapter artwork thumbnails in the episode list. Each image represents
+                        a different segment of the show - interviews, news topics, tech updates, etc. Hover over any chapter image
+                        to see its title. Episodes with no chapter artwork won't show the "Chapters:" label.
+                    </p>
+                </div>
+
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-amber-800 mb-2">Why This Matters</h3>
+                    <p class="text-amber-700/90 text-sm">
+                        These Podcasting 2.0 tags demonstrate the power of open podcast standards. Because Podnews Weekly
+                        implements these tags in their RSS feed, we can build richer experiences without any special API access.
+                        Any podcast that implements these standards can benefit from similar enhanced displays in supporting apps.
+                        Learn more at <a href="https://podcastindex.org" target="_blank" class="font-medium hover:underline">podcastindex.org</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Charts Explained -->
+        <div class="card mb-6" id="charts-explained">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Charts Explained</h2>
+            <div class="space-y-6">
+
+                <div class="border-l-4 border-purple-500 pl-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">Topic Trends Over Time</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        A line chart showing how often four major topics are discussed each month:
+                        Radio & Audio, Video Podcasting, Money & Investment, and Podcasting 2.0.
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                        <strong>How it's calculated:</strong> For each month, we count the total number of times
+                        any keyword from each topic category appears across all episodes in that month.
+                        This shows actual mention frequency, not just whether a topic was discussed.
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-indigo-500 pl-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">Top Podcast Hosting Companies</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        A horizontal bar chart of the most mentioned podcast hosting platforms.
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                        <strong>How it's calculated:</strong> Each time a hosting company name appears in any
+                        transcript segment, it counts as one mention. Companies are ranked by total mentions.
+                        Click any bar to see every instance where that company was discussed.
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-blue-500 pl-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">Top Podcast Apps</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        A horizontal bar chart of the most mentioned podcast listening applications.
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                        <strong>How it's calculated:</strong> Same as hosting companies - each mention of an
+                        app name counts once. Includes both mainstream apps (Spotify, Apple Podcasts) and
+                        Podcasting 2.0 apps (Fountain, Podverse).
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-green-500 pl-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">All Brands & Platforms</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        A comprehensive chart of all mentioned brands, platforms, and companies in the podcast industry.
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                        <strong>How it's calculated:</strong> Tracks a broader list of industry names including
+                        platforms, networks, tools, and services. Some overlap exists with hosting and apps charts
+                        since those are subsets of this broader category.
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-orange-500 pl-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">Most Mentioned People</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        People discussed on the show, automatically detected using AI.
+                    </p>
+                    <p class="text-gray-600 text-sm mb-2">
+                        <strong>How it's calculated:</strong> Uses spaCy's Named Entity Recognition (NER) to
+                        automatically detect person names in transcripts. This means any person mentioned gets tracked,
+                        not just a predefined list. Company/brand names are filtered out to avoid false positives.
+                        The hosts (James Cridland and Sam Sethi) are excluded from detection.
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                        <strong>Why top 50?</strong> NER detects over 1,500 unique names across all episodes,
+                        but many are one-time mentions or less relevant. We display the top 50 most frequently
+                        mentioned people to focus on the key figures driving podcast industry discussions.
+                    </p>
+                </div>
+
+                <div class="border-l-4 border-pink-500 pl-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">Topic Deep Dives</h3>
+                    <p class="text-gray-600 text-sm mb-2">
+                        Four separate bar charts showing the most frequently used terms within each topic category.
+                    </p>
+                    <p class="text-gray-600 text-sm">
+                        <strong>How it's calculated:</strong> Within each topic (Podcasting 2.0, Money, Video, AI),
+                        individual keywords are ranked by frequency. This reveals which specific terms dominate
+                        each conversation - for example, whether "YouTube" or "clips" drives video discussions.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Weekly Trends -->
+        <div class="card mb-6" id="weekly-trends">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Weekly Trends</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                The Weekly Trends page provides a timeline view showing how mentions of specific entities change over time.
+                Access it by clicking the <span class="inline-flex items-center gap-1 text-purple-600"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/></svg> Trends</span>
+                link next to any of the four main charts (Hosting, Apps, Brands, People).
+            </p>
+
+            <div class="space-y-4">
+                <div class="bg-gray-50 rounded-xl p-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">How Weekly Trends Work</h3>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex gap-2">
+                            <span class="text-purple-600">&#9679;</span>
+                            <span><strong>Weekly Granularity:</strong> Data is aggregated by ISO week (e.g., 2025-W05 for the 5th week of 2025). Each data point represents the total mentions for that week.</span>
+                        </li>
+                        <li class="flex gap-2">
+                            <span class="text-purple-600">&#9679;</span>
+                            <span><strong>Top 15 Entities:</strong> For each category, we track the 15 most-mentioned entities across all episodes. Less frequent entities are not included to keep the charts readable.</span>
+                        </li>
+                        <li class="flex gap-2">
+                            <span class="text-purple-600">&#9679;</span>
+                            <span><strong>Interactive Legend:</strong> Click any entity name in the legend panel to toggle its visibility on/off. Use "All" and "None" buttons to quickly show or hide all entities.</span>
+                        </li>
+                        <li class="flex gap-2">
+                            <span class="text-purple-600">&#9679;</span>
+                            <span><strong>Category Tabs:</strong> Switch between Hosting, Apps, Brands, and People using the tabs at the top. Each category has its own set of tracked entities.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-purple-50 rounded-xl p-4">
+                    <h3 class="font-semibold text-purple-800 mb-2">Use Cases</h3>
+                    <ul class="text-purple-700/90 text-sm space-y-1">
+                        <li>&#8226; Track when a company or person became a hot topic in podcasting discussions</li>
+                        <li>&#8226; Compare competing platforms (e.g., Spotify vs Apple) over time</li>
+                        <li>&#8226; Identify seasonal patterns or news-driven spikes in mentions</li>
+                        <li>&#8226; See which hosting platforms are gaining or losing mindshare</li>
+                        <li>&#8226; Spot emerging trends before they become mainstream</li>
+                    </ul>
+                </div>
+
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-amber-800 mb-2">Interpretation Notes</h3>
+                    <p class="text-amber-700/90 text-sm">
+                        Weeks with no episode releases will show zero mentions for all entities. A sudden spike may indicate
+                        a major news event, acquisition, or controversy. Remember that more mentions don't necessarily mean
+                        positive coverage - always check the citations for context.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- How Citations Work -->
+        <div class="card mb-6" id="citations">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">How Citations Work</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                Every data point in this report is backed by citations - direct references to the source material.
+                This ensures transparency and allows you to verify any claim or explore topics in depth.
+            </p>
+
+            <div class="bg-gray-50 rounded-xl p-4 mb-4">
+                <h3 class="font-semibold text-gray-800 mb-2">What's in a Citation?</h3>
+                <ul class="text-gray-600 text-sm space-y-2">
+                    <li class="flex gap-2">
+                        <span class="text-purple-600">&#9679;</span>
+                        <span><strong>Episode Title:</strong> The name of the podcast episode</span>
+                    </li>
+                    <li class="flex gap-2">
+                        <span class="text-purple-600">&#9679;</span>
+                        <span><strong>Date:</strong> When the episode was published</span>
+                    </li>
+                    <li class="flex gap-2">
+                        <span class="text-purple-600">&#9679;</span>
+                        <span><strong>Timestamp:</strong> The exact time (HH:MM:SS) when the term was mentioned</span>
+                    </li>
+                    <li class="flex gap-2">
+                        <span class="text-purple-600">&#9679;</span>
+                        <span><strong>Context:</strong> The surrounding text (up to 200 characters) showing what was said</span>
+                    </li>
+                    <li class="flex gap-2">
+                        <span class="text-purple-600">&#9679;</span>
+                        <span><strong>Episode Link:</strong> A direct link to listen to the episode on Buzzsprout</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bg-gray-50 rounded-xl p-4">
+                <h3 class="font-semibold text-gray-800 mb-2">How to Access Citations</h3>
+                <ol class="text-gray-600 text-sm space-y-2">
+                    <li><strong>1.</strong> Click any bar in any chart on the dashboard</li>
+                    <li><strong>2.</strong> You'll be taken to a citations page showing all mentions</li>
+                    <li><strong>3.</strong> Citations are paginated (25 per page) for easier browsing</li>
+                    <li><strong>4.</strong> Click the external link icon to open the episode</li>
+                    <li><strong>5.</strong> Click the timestamp to copy it to your clipboard</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Categories Tracked -->
+        <div class="card mb-6" id="categories">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Categories Tracked</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-purple-800 mb-2">Podcasting 2.0</h3>
+                    <p class="text-sm text-purple-700/80">
+                        The next generation of podcasting built on open standards. Includes Value for Value,
+                        boostagrams, streaming sats, Lightning payments, RSS namespace features (chapters,
+                        transcripts, live), and Podcasting 2.0 apps like Fountain and Podverse.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-emerald-50 to-emerald-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-emerald-800 mb-2">Money & Investment</h3>
+                    <p class="text-sm text-emerald-700/80">
+                        Financial discussions in podcasting. Includes funding rounds, acquisitions, revenue,
+                        CPM rates, sponsorships, advertising spend, valuations, and industry economics.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-rose-50 to-rose-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-rose-800 mb-2">Video Podcasting</h3>
+                    <p class="text-sm text-rose-700/80">
+                        The visual side of podcasting. Includes YouTube, video-first strategies, clips,
+                        shorts, reels, TikTok, and discussions about whether podcasts should have video.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-sky-50 to-sky-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-sky-800 mb-2">Radio & Audio</h3>
+                    <p class="text-sm text-sky-700/80">
+                        Traditional radio and audio-first discussions. Includes BBC, NPR, SiriusXM,
+                        iHeartRadio, terrestrial radio, commercial radio, talk radio, and the broader
+                        audio landscape that intersects with podcasting.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Industry Database Categories -->
+        <div class="card mb-6" id="industry-database">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Industry Database</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                The Industry Database section uses a hybrid approach: automatic Named Entity Recognition (NER) to detect organizations,
+                plus curated keyword lists for specific categories.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div class="bg-gradient-to-br from-amber-50 to-amber-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-amber-800 mb-2">Industry Organizations</h3>
+                    <p class="text-sm text-amber-700/80">
+                        Key industry bodies and research firms: IAB, Edison Research, Podcast Academy,
+                        Sounds Profitable, Nielsen, Podtrac, Chartable, and major media companies.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-cyan-50 to-cyan-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-cyan-800 mb-2">Networks & Shows</h3>
+                    <p class="text-sm text-cyan-700/80">
+                        Major podcast networks and notable shows discussed: Wondery, The Ringer,
+                        Barstool, Crooked Media, plus frequently mentioned shows like Joe Rogan Experience,
+                        Call Her Daddy, and industry podcasts.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-violet-50 to-violet-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-violet-800 mb-2">Technologies & Standards</h3>
+                    <p class="text-sm text-violet-700/80">
+                        Technical standards and tools: RSS feeds, GUID, podcast namespace tags,
+                        ActivityPub, Mastodon, Bitcoin/Lightning, transcription tools (Descript, Whisper),
+                        and streaming protocols.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-lime-50 to-lime-100/50 rounded-xl p-4">
+                    <h3 class="font-semibold text-lime-800 mb-2">Industry Events</h3>
+                    <p class="text-sm text-lime-700/80">
+                        Conferences and events: Podcast Movement, Evolutions, Podfest, The Podcast Show,
+                        Radio Days Europe, SXSW, and other industry gatherings.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Keyword Lists -->
+        <div class="card mb-6" id="keywords">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Keyword Lists</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                The analysis uses predefined keyword lists. Here are the terms tracked in each category:
+            </p>
+
+            <details class="mb-3">
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    Podcasting 2.0 Terms (29 keywords)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 font-mono">
+                    podcasting 2.0, podcast 2.0, podcast index, value for value, value4value, v4v,
+                    boostagram, boost, streaming sats, satoshis, lightning, rss namespace,
+                    podcast:transcript, podcast:chapters, podcast:value, podcast:live, podcast:social,
+                    adam curry, dave jones, podcastindex.org, new podcast apps, fountain, podverse,
+                    castamatic, curiocaster, podfriend, hypercatcher, podcasting 3.0, podcast 3.0, godcaster
+                </div>
+            </details>
+
+            <details class="mb-3">
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    Money & Investment Terms (31 keywords)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 font-mono">
+                    million, billion, investment, funding, revenue, acquisition, acquired, buyout,
+                    valuation, ipo, profit, profitable, earnings, ad revenue, ad spend, cpm, sponsor,
+                    sponsorship, monetization, monetize, subscription, premium, paywall, partner program,
+                    payout, payment, deal, market value, market size, industry worth, advertising, ad market
+                </div>
+            </details>
+
+            <details class="mb-3">
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    Video Podcasting Terms (17 keywords)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 font-mono">
+                    video podcast, video podcasting, youtube, video-first, video first, video clip,
+                    clips, shorts, reels, tiktok, visual, watch, viewing, vodcast, vlog, video rss, hls video, video in rss
+                </div>
+            </details>
+
+            <details class="mb-3">
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    Radio & Audio Terms (30 keywords)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 font-mono">
+                    radio, broadcast, broadcaster, broadcasting, fm radio, am radio, fm station, am station,
+                    terrestrial radio, bbc, npr, public radio, commercial radio, radio station, radio show,
+                    radio host, on-air, airwaves, audio-only, audio first, spoken word, talk radio, news radio,
+                    sports radio, sirius, siriusxm, iheartradio, tunein, syndication, syndicated
+                </div>
+            </details>
+
+            <details class="mb-3">
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    Hosting Companies (70+ keywords, sourced from <a href="https://livewire.io" target="_blank" class="text-purple-600 hover:underline">Livewire.io</a>)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 font-mono">
+                    spotify for creators, spreaker, buzzsprout, podbean, simplecast, megaphone, rss.com,
+                    transistor, libsyn, captivate, acast, omny studio, podigee, soundcloud, redcircle,
+                    ivoox, audioboom, blubrry, substack, ausha, castos, art19, squarespace, riverside,
+                    triton digital, prx, soundstack, pinecast, podcastle, alitu, fireside, zencastr,
+                    podhome, fusebox, flightcast, anchor, and many more...
+                </div>
+            </details>
+
+            <details class="mb-3">
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    Podcast Apps (26 keywords)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-xs text-gray-600 font-mono">
+                    spotify, apple podcasts, youtube, pocket casts, overcast, castro, podcast addict,
+                    google podcasts, amazon music, audible, stitcher, pandora, deezer, podimo, iheartradio,
+                    fountain, podverse, castamatic, curiocaster, podfriend, hypercatcher, goodpods,
+                    player fm, castbox, podcast republic, podchaser
+                </div>
+            </details>
+
+            <details>
+                <summary class="cursor-pointer font-medium text-gray-800 hover:text-purple-600">
+                    People Detection (AI-powered, 1,500+ names detected)
+                </summary>
+                <div class="mt-2 p-3 bg-gray-50 rounded-lg text-sm text-gray-600">
+                    <p class="mb-2">People are detected automatically using <strong>spaCy Named Entity Recognition</strong> (NER),
+                    not a predefined list. This allows the system to discover any person mentioned in the transcripts.</p>
+                    <p class="mb-2">The NER model detects <strong>over 1,500 unique names</strong> across all episodes.
+                    We store the <strong>top 50</strong> most frequently mentioned people in the report, as many names
+                    are one-time mentions or less significant to podcast industry discussions.</p>
+                    <p>The following are <em>excluded</em> to avoid false positives: podcast hosts (James Cridland, Sam Sethi),
+                    company/brand names (Spotify, Libsyn, Riverside, etc.), social networks (Mastodon, Bluesky),
+                    and common standalone first names.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- All Detected Names -->
+        <div class="card mb-6" id="all-names">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">All Detected Names</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                For complete transparency, here is the full list of every person name detected by our NER system.
+                Names are sorted by mention count. Click "Load Names" to fetch the data.
+            </p>
+            <button onclick="loadAllNames()" id="load-names-btn"
+                    class="mb-4 px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors text-sm font-medium">
+                Load All Names
+            </button>
+            <div id="names-loading" class="hidden text-gray-500 text-sm mb-4">Loading names...</div>
+            <div id="names-stats" class="hidden mb-4 p-3 bg-purple-50 rounded-lg text-sm">
+                <span class="font-semibold text-purple-800" id="names-count"></span>
+            </div>
+            <div id="names-container" class="hidden">
+                <div class="mb-3 flex gap-2">
+                    <input type="text" id="names-search" placeholder="Search names..."
+                           class="flex-1 px-3 py-2 border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    <select id="names-filter" class="px-3 py-2 border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <option value="all">All names</option>
+                        <option value="10">10+ mentions</option>
+                        <option value="5">5+ mentions</option>
+                        <option value="2">2+ mentions</option>
+                        <option value="1">1 mention only</option>
+                    </select>
+                </div>
+                <div id="names-list" class="max-h-96 overflow-y-auto border rounded-lg bg-gray-50"></div>
+                <div id="names-showing" class="mt-2 text-xs text-gray-500"></div>
+            </div>
+        </div>
+
+        <!-- Methodology Notes -->
+        <div class="card mb-6" id="methodology">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Methodology & Limitations</h2>
+
+            <div class="space-y-4">
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-amber-800 mb-2">Important Caveats</h3>
+                    <ul class="text-amber-700/90 text-sm space-y-1">
+                        <li>&#8226; This is automated keyword matching, not semantic understanding</li>
+                        <li>&#8226; Context and sentiment are not analyzed - a negative mention counts the same as positive</li>
+                        <li>&#8226; Only predefined keywords are tracked - new terms may be missed</li>
+                        <li>&#8226; Transcript accuracy depends on the source (auto-generated transcripts may have errors)</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Mention Counting</h3>
+                    <p class="text-gray-600 text-sm">
+                        Each time a keyword appears in a transcript segment, it counts as one mention.
+                        A single episode can have hundreds of mentions of the same term. This reflects
+                        how often something is discussed, not just whether it was mentioned.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Case Sensitivity</h3>
+                    <p class="text-gray-600 text-sm">
+                        All matching is case-insensitive. "Spotify", "SPOTIFY", and "spotify" all count
+                        as mentions of Spotify.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Substring Matching</h3>
+                    <p class="text-gray-600 text-sm">
+                        Keywords are matched as substrings. This means "apple" will match in "apple podcasts"
+                        and "pineapple". We've tried to minimize false positives by using specific terms,
+                        but some noise may exist.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Person Detection & Filtering</h3>
+                    <p class="text-gray-600 text-sm">
+                        People are detected using spaCy's NER model, which identifies person names in text.
+                        Over 1,500 unique names are detected, but we display only the top 50 most mentioned.
+                        James Cridland and Sam Sethi are excluded since they speak in every episode.
+                        Company names that NER sometimes misclassifies as people (like "Libsyn" or "Riverside"),
+                        social networks, and standalone first names are also filtered out.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold text-gray-800 mb-2">Monthly Aggregation</h3>
+                    <p class="text-gray-600 text-sm">
+                        The trends chart aggregates data by calendar month. Months with more episodes
+                        will naturally have higher counts. The number of episodes per month can vary
+                        based on the podcast's release schedule.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exclusions & Filtering -->
+        <div class="card mb-6" id="exclusions">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Exclusions & Filtering</h2>
+            <p class="text-gray-600 text-sm mb-4">
+                To reduce noise and improve the quality of results, certain terms are intentionally excluded from the pre-built charts
+                (Top People, Top Brands, etc.). <strong>Note:</strong> The Search Trends and Transcript Search features search the raw
+                transcript data directly and do NOT apply these exclusions.
+            </p>
+
+            <div class="space-y-6">
+                <div class="bg-purple-50 border border-purple-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-purple-800 mb-2">Excluded from "Most Mentioned People"</h3>
+                    <p class="text-purple-700/80 text-sm mb-3">
+                        The hosts are excluded since they speak in every episode and would dominate the charts:
+                    </p>
+                    <ul class="text-purple-700/90 text-sm space-y-1 ml-4">
+                        <li>&#8226; <strong>James Cridland</strong> - Podnews Editor, co-host</li>
+                        <li>&#8226; <strong>Sam Sethi</strong> - Podcast Business Journal, co-host</li>
+                    </ul>
+                    <p class="text-purple-700/80 text-sm mt-3">
+                        Additionally, company/brand names that NER sometimes misclassifies as people are filtered out
+                        (e.g., "Spotify", "Libsyn", "Riverside"), along with common conversational words ("thanks", "hello", etc.).
+                    </p>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-blue-800 mb-2">Excluded from Organization Detection</h3>
+                    <p class="text-blue-700/80 text-sm mb-3">
+                        The following are excluded from automatic organization detection to prevent false positives:
+                    </p>
+                    <ul class="text-blue-700/90 text-sm space-y-1 ml-4">
+                        <li>&#8226; <strong>The show itself:</strong> Podnews, Podnews Weekly, Podnews Daily</li>
+                        <li>&#8226; <strong>Major platforms:</strong> Spotify, Apple, YouTube, Amazon, Google, Facebook, TikTok, Netflix, Meta, Twitter, Instagram (tracked in dedicated categories instead)</li>
+                        <li>&#8226; <strong>Generic tech terms:</strong> RSS, API, SEO, URL, HTML, CSS, JSON, XML, iOS, Android</li>
+                        <li>&#8226; <strong>Too short/ambiguous:</strong> UK, US, EU, AI</li>
+                    </ul>
+                </div>
+
+                <div class="bg-green-50 border border-green-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-green-800 mb-2">Filtering Rules for Names</h3>
+                    <p class="text-green-700/80 text-sm mb-3">
+                        Names detected by NER are filtered using these rules to reduce false positives:
+                    </p>
+                    <ul class="text-green-700/90 text-sm space-y-1 ml-4">
+                        <li>&#8226; Names shorter than 3 characters are excluded</li>
+                        <li>&#8226; All-lowercase names are excluded (usually not real names)</li>
+                        <li>&#8226; Names containing numbers are excluded</li>
+                        <li>&#8226; Names ending with company suffixes like "cast", "pod", "fm", "audio", "media" are excluded</li>
+                        <li>&#8226; Names containing place indicators (e.g., "Ohio", "London") are excluded</li>
+                        <li>&#8226; Names with more than 4 words are excluded (likely not a real name)</li>
+                        <li>&#8226; Standalone first names under 10 characters are excluded (too ambiguous)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
+                    <h3 class="font-semibold text-amber-800 mb-2">Name Consolidation</h3>
+                    <p class="text-amber-700/80 text-sm mb-3">
+                        Some organizations have multiple name variations that are consolidated for accurate counting:
+                    </p>
+                    <ul class="text-amber-700/90 text-sm space-y-1 ml-4">
+                        <li>&#8226; "iab", "interactive advertising bureau" &#8594; <strong>IAB</strong></li>
+                        <li>&#8226; "npr", "national public radio" &#8594; <strong>NPR</strong></li>
+                        <li>&#8226; "iheart", "iheartmedia", "iheartradio" &#8594; <strong>iHeart</strong></li>
+                        <li>&#8226; "siriusxm", "sirius xm" &#8594; <strong>SiriusXM</strong></li>
+                        <li>&#8226; "pod news", "pod news weekly review" &#8594; <strong>Podnews Weekly</strong></li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-100 border border-gray-300 rounded-xl p-4">
+                    <h3 class="font-semibold text-gray-800 mb-2">Search Trends vs. Pre-built Charts</h3>
+                    <p class="text-gray-600 text-sm">
+                        The <strong>Search Trends</strong> feature (on the main dashboard) and <strong>Transcript Search</strong>
+                        query the raw transcript database directly. They do NOT apply any of the exclusions above. This means you
+                        can search for "James Cridland" or "Sam Sethi" and see their mentions over time, even though they're
+                        excluded from the pre-built "Most Mentioned People" chart.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technical Stack -->
+        <div class="card mb-6" id="technical">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Technical Details</h2>
+
+            <div class="mb-6">
+                <h3 class="font-semibold text-gray-800 mb-3">Technology Stack</h3>
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <a href="https://www.python.org/" target="_blank" class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                        <span class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 font-bold text-sm">Py</span>
+                        <div>
+                            <span class="font-medium text-gray-800">Python 3</span>
+                            <p class="text-xs text-gray-500">Data processing & analysis</p>
+                        </div>
+                    </a>
+                    <a href="https://spacy.io/" target="_blank" class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                        <span class="w-10 h-10 bg-cyan-100 rounded-lg flex items-center justify-center text-cyan-600 font-bold text-sm">spaCy</span>
+                        <div>
+                            <span class="font-medium text-gray-800">spaCy NER</span>
+                            <p class="text-xs text-gray-500">Named Entity Recognition for people & orgs</p>
+                        </div>
+                    </a>
+                    <a href="https://www.chartjs.org/" target="_blank" class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                        <span class="w-10 h-10 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 font-bold text-sm">CJS</span>
+                        <div>
+                            <span class="font-medium text-gray-800">Chart.js</span>
+                            <p class="text-xs text-gray-500">Interactive data visualization</p>
+                        </div>
+                    </a>
+                    <a href="https://tailwindcss.com/" target="_blank" class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                        <span class="w-10 h-10 bg-sky-100 rounded-lg flex items-center justify-center text-sky-600 font-bold text-sm">TW</span>
+                        <div>
+                            <span class="font-medium text-gray-800">Tailwind CSS</span>
+                            <p class="text-xs text-gray-500">Styling & responsive design</p>
+                        </div>
+                    </a>
+                    <a href="https://claude.ai/claude-code" target="_blank" class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                        <span class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 font-bold text-sm">CC</span>
+                        <div>
+                            <span class="font-medium text-gray-800">Claude Code</span>
+                            <p class="text-xs text-gray-500">AI-assisted development</p>
+                        </div>
+                    </a>
+                    <a href="https://livewire.io/" target="_blank" class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                        <span class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center text-green-600 font-bold text-sm">LW</span>
+                        <div>
+                            <span class="font-medium text-gray-800">Livewire.io</span>
+                            <p class="text-xs text-gray-500">Hosting company data source</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h3 class="font-semibold text-gray-800 mb-2">Files</h3>
+                <ul class="text-gray-600 text-sm space-y-1 font-mono">
+                    <li><span class="text-purple-600">index.html</span> - Main dashboard</li>
+                    <li><span class="text-purple-600">trends.html</span> - Weekly entity trends timeline</li>
+                    <li><span class="text-purple-600">citations.html</span> - Citation detail pages</li>
+                    <li><span class="text-purple-600">about.html</span> - This documentation</li>
+                    <li><span class="text-purple-600">podnews_2025_report.json</span> - Summary data (fast load)</li>
+                    <li><span class="text-purple-600">podnews_2025_report_search.json</span> - Search/citations data (lazy load)</li>
+                    <li><span class="text-purple-600">analyze_transcripts.py</span> - Analysis script</li>
+                    <li><span class="text-purple-600">download_transcripts.py</span> - Transcript downloader</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-semibold text-gray-800 mb-2">Data Size & Performance</h3>
+                <p class="text-gray-600 text-sm mb-2">
+                    Data is split into two JSON files for optimal loading performance:
+                </p>
+                <ul class="text-gray-600 text-sm space-y-1 ml-4">
+                    <li>&#8226; <strong>Summary file (~0.2MB):</strong> Contains aggregated counts, trends, and metadata. Loads immediately on page load.</li>
+                    <li>&#8226; <strong>Search file (~23MB):</strong> Contains full citations and transcripts. Lazy-loaded only when you use transcript search.</li>
+                </ul>
+                <p class="text-gray-600 text-sm mt-2">
+                    This split architecture ensures the dashboard loads instantly while still providing full search capabilities when needed.
+                </p>
+            </div>
+        </div>
+
+        <!-- Back Button -->
+        <div class="mt-8">
+            <a href="index.html" class="inline-flex items-center text-purple-600 hover:text-purple-800 font-medium transition-colors">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                </svg>
+                Back to Dashboard
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <img src="https://storage.buzzsprout.com/h0w7hpcbjj7237mrrbhi6dshp83v?.jpg"
+                         alt="Podnews Weekly"
+                         class="w-10 h-10 rounded-lg">
+                    <div>
+                        <p class="text-white font-medium">Podnews Weekly Report 2025</p>
+                        <p class="text-sm">An AI Research Experiment by <a href="https://thepodcastsetup.com" target="_blank" rel="noopener" class="text-purple-400 hover:text-purple-300">The Podcast Setup</a></p>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-sm">
+                    <div class="flex items-center gap-6">
+                        <a href="index.html" class="hover:text-white transition-colors">Dashboard</a>
+                        <a href="https://weekly.podnews.net" target="_blank" rel="noopener" class="hover:text-white transition-colors">Listen to Podnews Weekly</a>
+                    </div>
+                    <span class="text-gray-500 text-xs">Not affiliated with Podnews Weekly, James Cridland, or Sam Sethi</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let allPeople = [];
+
+        async function loadAllNames() {
+            const btn = document.getElementById('load-names-btn');
+            const loading = document.getElementById('names-loading');
+            const container = document.getElementById('names-container');
+            const stats = document.getElementById('names-stats');
+
+            btn.classList.add('hidden');
+            loading.classList.remove('hidden');
+
+            try {
+                const response = await fetch('podnews_2025_report.json');
+                const data = await response.json();
+                allPeople = data.all_people || [];
+
+                loading.classList.add('hidden');
+                container.classList.remove('hidden');
+                stats.classList.remove('hidden');
+
+                document.getElementById('names-count').textContent =
+                    `${allPeople.length.toLocaleString()} unique names detected across ${data.metadata.total_episodes} episodes`;
+
+                renderNames();
+
+                // Add event listeners
+                document.getElementById('names-search').addEventListener('input', renderNames);
+                document.getElementById('names-filter').addEventListener('change', renderNames);
+
+            } catch (error) {
+                loading.textContent = 'Error loading data: ' + error.message;
+                loading.classList.add('text-red-500');
+            }
+        }
+
+        function renderNames() {
+            const search = document.getElementById('names-search').value.toLowerCase();
+            const filter = document.getElementById('names-filter').value;
+
+            let filtered = allPeople;
+
+            // Apply search
+            if (search) {
+                filtered = filtered.filter(p => p.name.toLowerCase().includes(search));
+            }
+
+            // Apply filter
+            if (filter === '10') {
+                filtered = filtered.filter(p => p.mentions >= 10);
+            } else if (filter === '5') {
+                filtered = filtered.filter(p => p.mentions >= 5);
+            } else if (filter === '2') {
+                filtered = filtered.filter(p => p.mentions >= 2);
+            } else if (filter === '1') {
+                filtered = filtered.filter(p => p.mentions === 1);
+            }
+
+            const list = document.getElementById('names-list');
+            const showing = document.getElementById('names-showing');
+
+            if (filtered.length === 0) {
+                list.innerHTML = '<div class="p-4 text-center text-gray-500">No names match your criteria</div>';
+                showing.textContent = '';
+                return;
+            }
+
+            showing.textContent = `Showing ${filtered.length.toLocaleString()} of ${allPeople.length.toLocaleString()} names`;
+
+            // Render as a grid
+            list.innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1 p-2">
+                    ${filtered.map(p => `
+                        <div class="flex justify-between items-center px-3 py-1.5 hover:bg-white rounded text-sm">
+                            <span class="text-gray-800 truncate">${p.name}</span>
+                            <span class="text-gray-500 text-xs ml-2 flex-shrink-0">${p.mentions}</span>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

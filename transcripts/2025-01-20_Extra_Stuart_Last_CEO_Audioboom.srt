@@ -1,0 +1,1474 @@
+  1
+00:00:00,119 --> 00:00:01,524
+Speaker 1: You're with the Pod
+News Weekly Review.
+
+2
+00:00:01,524 --> 00:00:02,346
+I'm James Cridland.
+
+3
+00:00:02,346 --> 00:00:05,062
+The full show is already in
+your feed, but this year we're
+
+4
+00:00:05,123 --> 00:00:08,257
+adding the full interviews in
+this feed too, every Monday, and
+
+5
+00:00:08,257 --> 00:00:09,522
+we're sponsored by Buzzsprout.
+
+6
+00:00:09,522 --> 00:00:12,387
+Start podcasting, keep
+podcasting.
+
+7
+00:00:12,387 --> 00:00:16,123
+Today, joining us from, I think
+, New York somewhere, the CEO of
+
+8
+00:00:16,123 --> 00:00:17,949
+Audioboom, Stuart Last.
+
+9
+00:00:17,949 --> 00:00:19,000
+Hello, Stuart, Hi.
+
+10
+00:00:19,019 --> 00:00:19,300
+Speaker 2: James.
+
+11
+00:00:19,300 --> 00:00:20,301
+Yeah, new York City.
+
+12
+00:00:20,301 --> 00:00:24,006
+Well, brooklyn, actually just
+outside of the Manhattan Centre.
+
+13
+00:00:24,006 --> 00:00:25,228
+But Brooklyn, new York, yeah.
+
+14
+00:00:25,307 --> 00:00:26,109
+Speaker 1: Well, there we are.
+
+15
+00:00:26,109 --> 00:00:29,012
+You're somebody that'll be at
+On Air Fest, I'm sure.
+
+16
+00:00:29,012 --> 00:00:32,256
+It's literally two blocks from
+my house, so I have no excuses.
+
+17
+00:00:32,256 --> 00:00:39,264
+There you go.
+
+18
+00:00:39,264 --> 00:00:40,366
+You've got no excuses
+whatsoever.
+
+19
+00:00:40,366 --> 00:00:42,472
+So you will have had this
+conversation many times over the
+
+20
+00:00:42,472 --> 00:00:44,780
+holiday period, when somebody
+sidles up to you and says so I
+
+21
+00:00:44,799 --> 00:00:45,941
+hear you work at something
+called Audioboom.
+
+22
+00:00:45,960 --> 00:00:48,284
+Speaker 2: What is Audioboom,
+stuart, you know after 10 years
+
+23
+00:00:49,006 --> 00:00:51,630
+of doing this, I hopefully all
+of my family know exactly what
+
+24
+00:00:51,670 --> 00:00:53,914
+it is, but they, you know they
+still get confused.
+
+25
+00:00:53,914 --> 00:00:54,935
+They still think it's radio.
+
+26
+00:00:54,935 --> 00:00:57,526
+You know it takes a long time.
+
+27
+00:00:57,625 --> 00:01:01,979
+Obviously, audioboom is a
+podcast platform that powers
+
+28
+00:01:02,100 --> 00:01:03,487
+podcasting for creators.
+
+29
+00:01:03,487 --> 00:01:06,923
+So we partner with independent
+podcast creators and our
+
+30
+00:01:06,962 --> 00:01:09,209
+platform, our technology
+platform, distributes their
+
+31
+00:01:09,248 --> 00:01:12,445
+content, markets their content,
+monetizes their content, does
+
+32
+00:01:12,665 --> 00:01:16,438
+everything that they need uh
+from us so that they can focus
+
+33
+00:01:16,698 --> 00:01:20,206
+on being creative and creating
+great content, and we can do the
+
+34
+00:01:20,206 --> 00:01:21,188
+other pieces for them.
+
+35
+00:01:21,188 --> 00:01:25,256
+And we do that kind of pretty
+massive scale over 100 million
+
+36
+00:01:25,417 --> 00:01:29,768
+downloads a month and 8000
+different podcasters use us.
+
+37
+00:01:29,768 --> 00:01:33,320
+And the thing that I'm most
+proud of is the fact that we've
+
+38
+00:01:33,501 --> 00:01:37,329
+we've made more than $250
+million for independent podcast
+
+39
+00:01:37,349 --> 00:01:41,483
+creators over the last seven
+years, and that's really the.
+
+40
+00:01:41,483 --> 00:01:45,587
+You know, the mission of our
+business is to support
+
+41
+00:01:45,709 --> 00:01:49,813
+podcasters, the companies that
+they are creating, the 8,000
+
+42
+00:01:49,834 --> 00:01:51,775
+plus individuals that we work
+with.
+
+43
+00:01:51,775 --> 00:01:54,605
+We are able to deliver value
+for them, make this more than
+
+44
+00:01:54,625 --> 00:01:59,621
+just a hobby, allow them to
+really focus on podcasting, and
+
+45
+00:01:59,682 --> 00:02:00,465
+we do that very well.
+
+46
+00:02:00,760 --> 00:02:03,307
+Speaker 1: Now talking about
+numbers, you've published a
+
+47
+00:02:03,367 --> 00:02:06,582
+trading update really fast off
+the block for the calendar year
+
+48
+00:02:06,602 --> 00:02:07,665
+2024.
+
+49
+00:02:07,665 --> 00:02:09,629
+That was really fast.
+
+50
+00:02:09,629 --> 00:02:11,274
+You must have some excellent
+accountants.
+
+51
+00:02:11,274 --> 00:02:14,747
+What was in your trading update
+?
+
+52
+00:02:14,747 --> 00:02:16,651
+Because it all looks pretty
+good news to me.
+
+53
+00:02:17,100 --> 00:02:19,110
+Speaker 2: We do have excellent
+accountants just two of them.
+
+54
+00:02:19,633 --> 00:02:20,758
+We're a two-person financing.
+
+55
+00:02:20,758 --> 00:02:22,182
+We're a very small team at
+Audioboom.
+
+56
+00:02:22,182 --> 00:02:27,282
+We have around 37, 38 of us and
+it's a really great, great team
+
+57
+00:02:27,282 --> 00:02:30,831
+and our finance team always
+close the books pretty quickly
+
+58
+00:02:30,872 --> 00:02:33,787
+and so you'll always see from
+Audioboom, you know we're the
+
+59
+00:02:33,847 --> 00:02:37,062
+first ones to be releasing data,
+I think the first ones to put
+
+60
+00:02:37,141 --> 00:02:40,568
+out our results, and now you
+know we do that pretty quickly
+
+61
+00:02:40,649 --> 00:02:41,670
+at the end of the year.
+
+62
+00:02:41,670 --> 00:02:44,597
+2024 was a fantastic year for
+us.
+
+63
+00:02:44,597 --> 00:02:45,519
+You know.
+
+64
+00:02:45,519 --> 00:02:49,026
+Good revenue growth 13% revenue
+growth.
+
+65
+00:02:49,026 --> 00:02:54,019
+We delivered $73.4 million of
+revenue and we were profitable
+
+66
+00:02:54,060 --> 00:02:54,219
+again.
+
+67
+00:02:54,340 --> 00:02:58,669
+So during the ad market
+recession of 2022, into 23, we
+
+68
+00:02:58,710 --> 00:02:59,350
+went backwards.
+
+69
+00:02:59,350 --> 00:03:03,026
+We went back into loss making
+territory as a business, but I'm
+
+70
+00:03:03,026 --> 00:03:04,710
+really pleased that we've come
+out of that.
+
+71
+00:03:04,710 --> 00:03:07,691
+We're profitable again and just
+being profitable allows us to
+
+72
+00:03:07,771 --> 00:03:10,286
+support more and more people in
+the podcasting space.
+
+73
+00:03:10,286 --> 00:03:12,908
+So really good sign, I think,
+for us.
+
+74
+00:03:12,908 --> 00:03:16,843
+But when we're putting these
+numbers out, I think what I'm
+
+75
+00:03:16,883 --> 00:03:20,192
+really aware of is, hopefully,
+the trends that we are seeing
+
+76
+00:03:20,300 --> 00:03:24,381
+the return in health, the
+podcast advertising market, us
+
+77
+00:03:24,442 --> 00:03:28,764
+also pushing through the Apple
+iOS change that removed a lot of
+
+78
+00:03:28,764 --> 00:03:29,908
+our inventory last year.
+
+79
+00:03:29,908 --> 00:03:33,888
+Hopefully those same trends are
+being seen by other people and
+
+80
+00:03:34,149 --> 00:03:38,317
+other networks and companies are
+seeing things trending upwards
+
+81
+00:03:38,397 --> 00:03:41,879
+as well, because I think that we
+are very much of opinion here
+
+82
+00:03:42,020 --> 00:03:45,699
+that we're in the early days of
+podcasting still and the more
+
+83
+00:03:45,718 --> 00:03:47,844
+that we can share in this
+success that the better it is
+
+84
+00:03:47,884 --> 00:03:51,442
+for all of us yeah, indeed,
+total revenue for the year up 13
+
+85
+00:03:51,442 --> 00:03:53,766
+to 73 million.
+
+86
+00:03:53,847 --> 00:03:56,431
+Speaker 1: When I was looking at
+acast's accounts, they seem to
+
+87
+00:03:56,491 --> 00:04:00,064
+suggest that the us was doing
+fantastically for them and that
+
+88
+00:04:00,264 --> 00:04:03,068
+europe was a bit more sluggish
+for them.
+
+89
+00:04:03,068 --> 00:04:07,161
+Is that what you're seeing too,
+or are you seeing a different
+
+90
+00:04:07,181 --> 00:04:07,461
+story?
+
+91
+00:04:07,782 --> 00:04:11,569
+Speaker 2: I think you know the
+US led the way on the way down.
+
+92
+00:04:11,569 --> 00:04:15,784
+So they were hit first by the
+you know global events and
+
+93
+00:04:17,269 --> 00:04:20,617
+macroeconomics and macroeconomic
+headwinds.
+
+94
+00:04:20,617 --> 00:04:23,663
+So the US was hit first and the
+UK was healthier for a while.
+
+95
+00:04:23,663 --> 00:04:26,911
+The then followed into that,
+but the us has returned quicker
+
+96
+00:04:27,091 --> 00:04:28,896
+than than than the uk.
+
+97
+00:04:28,896 --> 00:04:31,201
+So I think there's just a
+probably a six to twelve month
+
+98
+00:04:31,242 --> 00:04:35,310
+lag time, with uk podcasting
+falling behind uh us.
+
+99
+00:04:35,310 --> 00:04:39,423
+So I'm hopeful um that you know
+, over the next 12 months our uk
+
+100
+00:04:39,423 --> 00:04:45,153
+business um will will kind of
+trend uh in a positive direction
+
+101
+00:04:45,153 --> 00:04:47,766
+as well, and we're already
+seeing that.
+
+102
+00:04:47,766 --> 00:04:51,502
+We're seeing a lot of brand
+interest in the UK and
+
+103
+00:04:51,583 --> 00:04:55,545
+commitments from our advertising
+partners at a higher level than
+
+104
+00:04:55,545 --> 00:04:56,108
+last year.
+
+105
+00:04:56,108 --> 00:05:00,264
+So I think we're starting to
+see those shoots of the UK
+
+106
+00:05:00,305 --> 00:05:01,247
+market improving too?
+
+107
+00:05:01,641 --> 00:05:04,221
+Speaker 1: Are the BBC still
+talking about putting ads in
+
+108
+00:05:04,281 --> 00:05:06,949
+their podcasts within the UK?
+
+109
+00:05:06,949 --> 00:05:09,045
+Has that gone away yet, or is
+that still a thing?
+
+110
+00:05:10,007 --> 00:05:12,781
+Speaker 2: You know I haven't
+heard much about it for probably
+
+111
+00:05:12,781 --> 00:05:17,509
+six or so months and I, like
+many other, I guess, competitor
+
+112
+00:05:18,331 --> 00:05:19,314
+podcast networks.
+
+113
+00:05:19,314 --> 00:05:23,007
+You know we did raise our
+concerns about that.
+
+114
+00:05:23,007 --> 00:05:26,673
+I don't believe we've had much
+of a response on that just yet.
+
+115
+00:05:26,673 --> 00:05:30,730
+Potentially it's gone away, but
+we shall keep monitoring that.
+
+116
+00:05:30,879 --> 00:05:33,930
+Speaker 1: Yeah, I'm sure it's
+still on the burner from them.
+
+117
+00:05:33,930 --> 00:05:35,425
+They just move quite slowly.
+
+118
+00:05:35,425 --> 00:05:39,865
+Having worked there, you've
+been quite busy signing new
+
+119
+00:05:39,927 --> 00:05:42,492
+content partnerships as well, I
+notice and renewing existing
+
+120
+00:05:42,593 --> 00:05:42,752
+ones.
+
+121
+00:05:42,752 --> 00:05:46,925
+But I did notice in your
+trading update that you say that
+
+122
+00:05:46,925 --> 00:05:49,867
+you have managed to reduce your
+minimum guarantee obligations
+
+123
+00:05:50,069 --> 00:05:53,557
+quite considerably, and that
+seems to be an industry trend, I
+
+124
+00:05:53,557 --> 00:05:54,079
+think is it.
+
+125
+00:05:54,410 --> 00:05:57,213
+Speaker 2: Yeah, you know, I
+think that if we rewind again
+
+126
+00:05:57,252 --> 00:06:00,536
+back to you know, those years
+coming out of COVID and
+
+127
+00:06:00,656 --> 00:06:06,201
+podcasting booming us, like six
+or seven other competitive
+
+128
+00:06:06,281 --> 00:06:11,064
+networks are pitching to work
+with the biggest podcasters in
+
+129
+00:06:11,084 --> 00:06:14,608
+the space, those with large
+audiences, those with podcasts
+
+130
+00:06:14,629 --> 00:06:16,870
+that really kind of, you know,
+fit our networks well, and
+
+131
+00:06:17,372 --> 00:06:20,620
+generally, in those negotiations
+through the Hollywood talent
+
+132
+00:06:20,720 --> 00:06:23,454
+agents, you know, those
+opportunities to work with those
+
+133
+00:06:23,454 --> 00:06:27,588
+big podcasters are coming
+through UTA, wme, caa and other
+
+134
+00:06:27,649 --> 00:06:28,290
+talent agents.
+
+135
+00:06:28,290 --> 00:06:32,283
+We're asked to, you know, put
+together a proposal for those
+
+136
+00:06:32,403 --> 00:06:33,286
+large podcasters.
+
+137
+00:06:33,286 --> 00:06:36,980
+One element of that proposal is
+usually a minimum guarantee.
+
+138
+00:06:36,980 --> 00:06:41,117
+So, you know, that protects the
+talent and this is, you know,
+
+139
+00:06:41,158 --> 00:06:45,997
+obviously a talent business and
+the value comes from the creator
+
+140
+00:06:45,997 --> 00:06:47,723
+, from, from the talent.
+
+141
+00:06:47,723 --> 00:06:51,213
+We will put together a minimum
+guarantee that, you know, we
+
+142
+00:06:51,254 --> 00:06:54,482
+believe we can obviously deliver
+against in terms of advertising
+
+143
+00:06:54,482 --> 00:06:58,555
+sales, but it allows the
+podcast creator to work with
+
+144
+00:06:58,636 --> 00:07:01,365
+that reassurance that they will
+be paid for the work that
+
+145
+00:07:01,887 --> 00:07:02,310
+they're doing.
+
+146
+00:07:02,711 --> 00:07:06,137
+Now, in that bubble, that that
+positive period for podcasting,
+
+147
+00:07:06,817 --> 00:07:10,550
+those minimum guarantees moved
+up very quickly.
+
+148
+00:07:10,550 --> 00:07:14,653
+It was very, very it was a very
+, very competitive, competitive
+
+149
+00:07:14,673 --> 00:07:14,812
+time.
+
+150
+00:07:14,812 --> 00:07:20,656
+Us, like other networks, chased
+into risky areas and put higher
+
+151
+00:07:20,656 --> 00:07:23,819
+minimum guarantees in place
+than otherwise we would have
+
+152
+00:07:23,838 --> 00:07:24,959
+been comfortable with.
+
+153
+00:07:24,959 --> 00:07:27,302
+But at the time we were
+obviously seeing ad revenue
+
+154
+00:07:27,382 --> 00:07:30,704
+growing all the time and we were
+seeing podcasting heading
+
+155
+00:07:30,723 --> 00:07:32,404
+forward very, very quickly, very
+, very quickly.
+
+156
+00:07:32,404 --> 00:07:35,427
+Now, the moment you put down
+those you know higher risk
+
+157
+00:07:35,507 --> 00:07:45,654
+minimum guarantees and the ad
+market turns, as it did in 22.
+
+158
+00:07:45,654 --> 00:07:46,980
+And in 23, we then have a
+situation where the ad revenue
+
+159
+00:07:47,000 --> 00:07:48,206
+that we are selling for those
+podcasts isn't enough to cover
+
+160
+00:07:48,226 --> 00:07:48,689
+that minimum guarantee.
+
+161
+00:07:48,689 --> 00:07:52,944
+So then we true up that minimum
+guarantee and we effectively
+
+162
+00:07:52,983 --> 00:07:57,197
+are paying out of out of pocket
+to fund that podcast rather than
+
+163
+00:07:57,197 --> 00:07:58,661
+it coming from the advertising
+revenue.
+
+164
+00:07:58,750 --> 00:08:00,074
+Now you know Audioboom.
+
+165
+00:08:00,074 --> 00:08:01,800
+I think I'm so proud of this.
+
+166
+00:08:01,800 --> 00:08:04,860
+We paid every single minimum
+guarantee to create this.
+
+167
+00:08:04,860 --> 00:08:09,682
+We honored all of our contract
+obligations through that time
+
+168
+00:08:10,911 --> 00:08:13,538
+and that has helped us keep very
+good relationships with our
+
+169
+00:08:13,557 --> 00:08:15,422
+podcasters, with those talent
+agents.
+
+170
+00:08:15,422 --> 00:08:18,317
+And now we're coming out of the
+other side and we are hitting
+
+171
+00:08:18,377 --> 00:08:19,821
+those minimum guarantees
+regularly.
+
+172
+00:08:19,821 --> 00:08:23,295
+You know that's not such a
+problem and obviously what we
+
+173
+00:08:23,355 --> 00:08:27,209
+are looking to do, like many
+others, is still provide those
+
+174
+00:08:27,269 --> 00:08:31,139
+minimum guarantees to talent and
+to podcasters, but in a more
+
+175
+00:08:31,238 --> 00:08:34,513
+equitable way, something that's
+safer for us but still reassures
+
+176
+00:08:34,513 --> 00:08:37,778
+the talent that they will get
+paid for their work and for what
+
+177
+00:08:37,778 --> 00:08:41,230
+they're worth, but it means
+that it doesn't put you know our
+
+178
+00:08:41,230 --> 00:08:44,139
+company under any undue risk.
+
+179
+00:08:44,139 --> 00:08:47,349
+So I think we're all working to
+find that more balanced level
+
+180
+00:08:47,509 --> 00:08:50,336
+than a few years ago and that
+has to be good for the you know,
+
+181
+00:08:50,336 --> 00:08:53,423
+medium term and long term of
+podcasting.
+
+182
+00:08:53,470 --> 00:08:56,014
+Speaker 1: Now I guess I have to
+mention Casefile, the biggest
+
+183
+00:08:56,054 --> 00:08:59,642
+show here in Australia, which
+was an audio boom show and is
+
+184
+00:08:59,682 --> 00:09:00,464
+now no longer.
+
+185
+00:09:00,464 --> 00:09:06,259
+Is your strategy in terms of
+content partnerships to ensure
+
+186
+00:09:06,279 --> 00:09:10,453
+that you've got a wide, you know
+catalogue full of depth, rather
+
+187
+00:09:10,453 --> 00:09:15,082
+than having a few Casefiles
+what?
+
+188
+00:09:15,082 --> 00:09:16,325
+What's your strategy there?
+
+189
+00:09:16,666 --> 00:09:20,212
+Speaker 2: yeah, no, I think
+that um one strategy unless
+
+190
+00:09:20,253 --> 00:09:23,721
+around the actual uh content and
+the verticals that this this
+
+191
+00:09:23,780 --> 00:09:28,035
+content sits with, our strategy
+is very much uh about ensuring
+
+192
+00:09:28,056 --> 00:09:33,065
+that we don't have one uh
+massive show within our group
+
+193
+00:09:33,269 --> 00:09:36,139
+that hurts us if it, if it does
+ever leave us right.
+
+194
+00:09:36,139 --> 00:09:39,259
+Because, as I said, this is a
+kind of competitive space thing.
+
+195
+00:09:39,259 --> 00:09:40,664
+Uh, podcasts move around.
+
+196
+00:09:40,664 --> 00:09:42,871
+They're offered better deals
+from from other networks.
+
+197
+00:09:42,871 --> 00:09:46,541
+Uh, we need to kind of ensure
+that nothing in there becomes uh
+
+198
+00:09:46,541 --> 00:09:48,052
+, becomes too big and hurts us.
+
+199
+00:09:48,052 --> 00:09:50,677
+Uh, if if it was uh ever to
+move.
+
+200
+00:09:50,677 --> 00:09:53,311
+So I mean, what we do have in
+our network is, if you look at
+
+201
+00:09:53,772 --> 00:09:58,053
+our top shows, we have a bunch
+of shows that do a fantastic job
+
+202
+00:09:58,053 --> 00:10:02,028
+at delivering somewhere between
+100 000 downloads per episode
+
+203
+00:10:02,128 --> 00:10:04,033
+and 2 million downloads per
+episode.
+
+204
+00:10:04,033 --> 00:10:08,741
+So that's the kind of the core
+that that we work in um, shows
+
+205
+00:10:08,822 --> 00:10:10,312
+that that are at that kind of
+level.
+
+206
+00:10:10,312 --> 00:10:13,278
+We're not talking and we're not
+really working with the um.
+
+207
+00:10:13,278 --> 00:10:16,259
+You know the, the smartlaces
+and call her daddies those
+
+208
+00:10:16,298 --> 00:10:18,289
+hundred million dollar plus
+shows.
+
+209
+00:10:18,389 --> 00:10:21,099
+That's not our world, but what
+we do is very much operate in
+
+210
+00:10:21,119 --> 00:10:21,780
+that midfield.
+
+211
+00:10:21,780 --> 00:10:25,475
+I think for a while we were
+unsure as to whether podcasting,
+
+212
+00:10:25,475 --> 00:10:30,403
+like other creator industries,
+would have a strong business
+
+213
+00:10:30,703 --> 00:10:31,644
+within the midfield.
+
+214
+00:10:31,644 --> 00:10:35,759
+But that's become clear that
+that does exist and and that's
+
+215
+00:10:35,799 --> 00:10:36,380
+where we operate.
+
+216
+00:10:36,380 --> 00:10:38,897
+And you'll see that if you look
+at the triton podcast ranker or
+
+217
+00:10:38,897 --> 00:10:42,033
+the edison podcast ranker,
+audio boom is, you know, fourth,
+
+218
+00:10:42,033 --> 00:10:45,422
+sometimes fifth, but usually
+fourth largest publisher in
+
+219
+00:10:45,461 --> 00:10:46,511
+those those rankers.
+
+220
+00:10:46,511 --> 00:10:51,681
+You know there is um, iheart
+and serious, xm and and wandery
+
+221
+00:10:51,721 --> 00:10:55,390
+and spotify above us, but we're
+there firmly in fourth place as
+
+222
+00:10:55,410 --> 00:11:00,413
+the leader in that next size of
+podcast.
+
+223
+00:11:00,669 --> 00:11:03,679
+Speaker 1: We've just done a
+number of Prediction shows and
+
+224
+00:11:03,720 --> 00:11:07,412
+I'm wondering what your
+predictions are for 2025.
+
+225
+00:11:07,412 --> 00:11:08,796
+Where will the industry go?
+
+226
+00:11:08,796 --> 00:11:10,078
+Are we in for another?
+
+227
+00:11:10,078 --> 00:11:13,827
+I mean, firstly, will we hit
+the two billion figure in the US
+
+228
+00:11:13,827 --> 00:11:13,827
+?
+
+229
+00:11:13,827 --> 00:11:19,706
+Finally, but also secondly,
+where do you see the big trends
+
+230
+00:11:19,765 --> 00:11:21,208
+of the industry happening for
+this year?
+
+231
+00:11:22,115 --> 00:11:24,679
+Speaker 2: I think in terms of
+business, you know we're getting
+
+232
+00:11:24,679 --> 00:11:27,643
+back on the right track and you
+can see that in the audio boom
+
+233
+00:11:27,683 --> 00:11:31,428
+results from last year and then
+what we've said today about our
+
+234
+00:11:31,448 --> 00:11:33,311
+2025 plans so far.
+
+235
+00:11:33,311 --> 00:11:37,066
+So one thing that we put out in
+our trading update was the fact
+
+236
+00:11:37,066 --> 00:11:41,197
+that we have $54 million of
+revenue kind of already on the
+
+237
+00:11:41,238 --> 00:11:43,702
+books today through the upfront
+process.
+
+238
+00:11:43,702 --> 00:11:47,510
+You know, selling large chunks
+of advertising to key customers
+
+239
+00:11:48,352 --> 00:11:52,360
+in that October and November
+time period, upfront for the
+
+240
+00:11:52,441 --> 00:11:53,703
+entire year.
+
+241
+00:11:53,703 --> 00:11:57,517
+But I think not just that $54
+million number is showing the
+
+242
+00:11:57,576 --> 00:12:01,285
+health of what's coming this
+year, it's actually the pricing
+
+243
+00:12:01,546 --> 00:12:02,148
+that's in there.
+
+244
+00:12:02,168 --> 00:12:06,942
+So Audioboom didn't shift out to
+fully dynamically inserted ads
+
+245
+00:12:07,763 --> 00:12:12,190
+or faked in live reads or
+whatever the best way to
+
+246
+00:12:12,230 --> 00:12:12,889
+describe that is.
+
+247
+00:12:13,196 --> 00:12:16,691
+We stuck with that fully baked
+in, woven into the fabric of the
+
+248
+00:12:16,691 --> 00:12:16,952
+show.
+
+249
+00:12:16,952 --> 00:12:19,460
+Live reads we were able to
+continue selling those at a high
+
+250
+00:12:19,460 --> 00:12:22,346
+price point, those converted
+for advertisers, because it's
+
+251
+00:12:22,446 --> 00:12:23,148
+the best way to do.
+
+252
+00:12:23,148 --> 00:12:31,220
+It is the best way to do it and
+and that worked really well for
+
+253
+00:12:31,220 --> 00:12:33,163
+us and has allowed us over this
+time period to work with video
+
+254
+00:12:33,182 --> 00:12:34,105
+podcasters very, very highly.
+
+255
+00:12:34,105 --> 00:12:38,080
+So podcasts that may only have,
+you know, 25% of the
+
+256
+00:12:38,100 --> 00:12:42,394
+consumption on RSS feed and 75%
+of their consumption on on video
+
+257
+00:12:42,394 --> 00:12:42,774
+on YouTube.
+
+258
+00:12:42,774 --> 00:12:45,919
+We can monetize because we're
+baking those ads into the
+
+259
+00:12:45,940 --> 00:12:49,125
+content of the show, so we can
+monetize the entire million
+
+260
+00:12:49,586 --> 00:12:50,467
+audience that it has.
+
+261
+00:12:50,467 --> 00:12:55,475
+For example, as we navigate,
+video being a bigger part of
+
+262
+00:12:55,716 --> 00:12:58,664
+podcast consumption this year,
+as an industry, I think we're
+
+263
+00:12:58,684 --> 00:13:01,738
+going to see more and more
+networks coming back to that
+
+264
+00:13:02,158 --> 00:13:06,264
+baked in live read model because
+that will allow them to access
+
+265
+00:13:06,304 --> 00:13:12,557
+video and again is proven to a
+big part of the advertising
+
+266
+00:13:12,596 --> 00:13:15,745
+industry that it works and that
+will help this advertising
+
+267
+00:13:15,784 --> 00:13:18,639
+market improve and get strong
+again that's interesting.
+
+268
+00:13:18,658 --> 00:13:21,544
+Speaker 1: So much less
+programmatic ads, much less dai,
+
+269
+00:13:21,544 --> 00:13:22,988
+much more baked in.
+
+270
+00:13:22,988 --> 00:13:27,009
+You know, host red um, host red
+ads and things.
+
+271
+00:13:27,009 --> 00:13:29,456
+Do you think that advertisers
+understand the benefit of that?
+
+272
+00:13:29,697 --> 00:13:32,825
+Speaker 2: I think the uh, that
+there's a large group group that
+
+273
+00:13:32,825 --> 00:13:33,105
+does.
+
+274
+00:13:33,285 --> 00:13:37,162
+I think that the ones that that
+do not ask, the ones that also
+
+275
+00:13:37,283 --> 00:13:40,479
+need a lot of education about
+what podcasting is, um, we've
+
+276
+00:13:40,499 --> 00:13:42,225
+put a whole you know, I say a
+whole team.
+
+277
+00:13:42,225 --> 00:13:43,892
+It's it's it's three people.
+
+278
+00:13:43,892 --> 00:13:44,554
+We're a small company.
+
+279
+00:13:44,554 --> 00:13:47,982
+We put a team in place over the
+last year year to go out and to
+
+280
+00:13:47,982 --> 00:13:50,668
+attract those brand awareness
+advertisers.
+
+281
+00:13:50,668 --> 00:13:53,504
+We do a great job with the
+direct response advertisers,
+
+282
+00:13:53,635 --> 00:13:56,066
+those ones that have built their
+businesses around podcasting
+
+283
+00:13:56,105 --> 00:13:58,500
+over the last 10 years and have
+been responsible for supporting
+
+284
+00:13:58,539 --> 00:13:59,604
+podcasting so well.
+
+285
+00:13:59,604 --> 00:14:03,099
+But we've been focused on
+getting out into those major
+
+286
+00:14:03,298 --> 00:14:06,383
+agency holding companies,
+educating them on podcasting,
+
+287
+00:14:06,475 --> 00:14:11,360
+making sure that we are in their
+plans for any large campaigns
+
+288
+00:14:11,380 --> 00:14:12,826
+they have, and that's worked
+really well.
+
+289
+00:14:12,826 --> 00:14:19,623
+We now work with 12 of the top
+15 major agencies in the US.
+
+290
+00:14:19,623 --> 00:14:25,261
+So they still need a lot of
+educating within their world,
+
+291
+00:14:25,976 --> 00:14:27,551
+but I think more and more
+they're starting to understand
+
+292
+00:14:27,461 --> 00:14:28,049
+the benefits of podcasting
+within their world.
+
+293
+00:14:28,049 --> 00:14:28,722
+But I think more and more
+they're starting to understand
+
+294
+00:14:28,633 --> 00:14:30,629
+the benefits of podcasting for
+their brands.
+
+295
+00:14:31,095 --> 00:14:32,635
+Speaker 1: Well, for more
+information on Audioboom, you
+
+296
+00:14:32,655 --> 00:14:36,035
+can go to audioboomcom, which is
+the flashy, lovely website with
+
+297
+00:14:36,035 --> 00:14:38,740
+lots of information on it, or,
+if you just want the numbers,
+
+298
+00:14:39,075 --> 00:14:43,615
+audioboomplccom will dive you
+into the numbers, which is a
+
+299
+00:14:43,676 --> 00:14:46,519
+slightly less exciting website,
+but doubtless much more exciting
+
+300
+00:14:46,519 --> 00:14:47,902
+, if you like numbers.
+
+301
+00:14:48,884 --> 00:14:51,768
+Stuart, thank you so much for
+your time.
+
+302
+00:14:51,768 --> 00:14:56,061
+It's wonderful to hear that
+Audioboom is doing so well.
+
+303
+00:14:56,061 --> 00:15:00,129
+As you know, I was an advisor
+for your company back in 2009.
+
+304
+00:15:00,129 --> 00:15:04,442
+No equity, sadly, but
+nevertheless it's nice to see
+
+305
+00:15:04,864 --> 00:15:07,389
+your company doing incredibly
+well.
+
+306
+00:15:07,389 --> 00:15:08,676
+So thank you for your time
+today.
+
+307
+00:15:08,817 --> 00:15:10,860
+Speaker 2: Thanks for having me,
+James, and I appreciate the
+
+308
+00:15:10,879 --> 00:15:11,341
+kind words.
+
+309
+00:15:11,341 --> 00:15:11,541
+Thank.

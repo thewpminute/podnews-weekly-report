@@ -1,0 +1,9598 @@
+  1
+00:00:00,100 --> 00:00:02,108
+Gautam Raj Anand: The Pod News
+Weekly Review uses chapters.
+
+2
+00:00:02,108 --> 00:00:05,328
+Use a modern podcast app to
+skip through the stories if
+
+3
+00:00:05,347 --> 00:00:08,186
+you're a lightweight, or listen
+all the way through like an OG.
+
+4
+00:00:08,186 --> 00:00:09,021
+It's.
+
+5
+00:00:09,282 --> 00:00:12,371
+James Cridland: Friday, the 25th
+of April 2025.
+
+6
+00:00:12,660 --> 00:00:14,887
+Announcer: The last word in
+podcasting news.
+
+7
+00:00:14,887 --> 00:00:20,050
+This is the Pod News Weekly
+Review with James Cridland and
+
+8
+00:00:20,190 --> 00:00:20,832
+Sam Sethi.
+
+9
+00:00:21,100 --> 00:00:23,341
+Sam Sethi: I'm James Cridland,
+the editor of Pod News, and I'm
+
+10
+00:00:23,382 --> 00:00:25,294
+Sam Sethi, the CEO of True Crime
+.
+
+11
+00:00:26,681 --> 00:00:29,388
+Stefano Fallaha: So True Crime
+is actually Sawal Iftarit, so
+
+12
+00:00:29,408 --> 00:00:31,233
+it's the number one podcast in
+the UCC.
+
+13
+00:00:31,233 --> 00:00:34,969
+But it's not only true crime,
+it's also a mix of cultural or
+
+14
+00:00:35,048 --> 00:00:35,831
+personal journals.
+
+15
+00:00:36,039 --> 00:00:39,709
+James Cridland: Stefano Falaha
+from Podio on podcasting in the
+
+16
+00:00:39,908 --> 00:00:40,591
+Arab states.
+
+17
+00:00:40,932 --> 00:00:50,404
+Gautam Raj Anand: Plus Ever
+since YouTube came into the
+
+18
+00:00:50,423 --> 00:00:54,206
+market and they think about
+podcasts as a synonymous word
+
+19
+00:00:54,225 --> 00:00:54,826
+with interviews.
+
+20
+00:00:54,826 --> 00:00:55,026
+Plus.
+
+21
+00:00:55,125 --> 00:00:57,927
+James Cridland: Gautam Rajanand
+from Hubhopper on Indian
+
+22
+00:00:57,968 --> 00:01:02,250
+podcasting after YouTube and the
+two billion podcast industry,
+
+23
+00:01:02,549 --> 00:01:05,650
+odyssey behaving badly and
+micropayments from X.
+
+24
+00:01:05,650 --> 00:01:08,712
+This podcast is sponsored by
+Buzzsprout With the tools,
+
+25
+00:01:08,753 --> 00:01:12,353
+support and community to ensure
+you keep podcasting, start
+
+26
+00:01:12,373 --> 00:01:15,376
+podcasting, keep podcasting with
+buzzsproutcom.
+
+27
+00:01:15,376 --> 00:01:19,718
+From your daily newsletter, the
+Pod News Weekly Review.
+
+28
+00:01:20,117 --> 00:01:21,537
+Sam Sethi: James, let's kick the
+show off then.
+
+29
+00:01:21,537 --> 00:01:23,061
+Right, do I go?
+
+30
+00:01:23,061 --> 00:01:24,225
+Boom or do I go?
+
+31
+00:01:24,225 --> 00:01:25,108
+Oh my God.
+
+32
+00:01:25,108 --> 00:01:30,030
+Finally, I don't know which way
+I feel, but podcasting is now a
+
+33
+00:01:30,030 --> 00:01:32,878
+$2 billion ad industry in the
+USA.
+
+34
+00:01:32,878 --> 00:01:33,780
+Tell me more, james.
+
+35
+00:01:34,000 --> 00:01:34,381
+James Cridland: It is.
+
+36
+00:01:34,381 --> 00:01:37,849
+Yes, we have finally broken $2
+billion.
+
+37
+00:01:37,849 --> 00:01:41,581
+I have to say it was a bit of a
+surprise to me, given that last
+
+38
+00:01:41,581 --> 00:01:44,442
+year wasn't a fantastic year
+for many people.
+
+39
+00:01:44,442 --> 00:01:49,385
+Quite a surprise to see a
+significant growth for podcast
+
+40
+00:01:49,465 --> 00:01:50,626
+ad revenue in the US.
+
+41
+00:01:50,626 --> 00:01:56,691
+It broke $2 billion and in fact
+has earned $2.4 billion.
+
+42
+00:01:56,691 --> 00:02:01,894
+According to the IAB and
+PricewaterhouseCoopers, who have
+
+43
+00:02:01,894 --> 00:02:05,918
+put together the Internet Ad
+Revenue Report, in total
+
+44
+00:02:13,560 --> 00:02:15,826
+internet advertising revenue hit
+$258 billion in 2024.
+
+45
+00:02:15,826 --> 00:02:17,352
+So you know, podcasting is
+still less than a 1% medium, but
+
+46
+00:02:17,352 --> 00:02:18,736
+still nevertheless pretty good
+news, I think.
+
+47
+00:02:19,340 --> 00:02:22,469
+Sam Sethi: Yeah, it's great news
+, but how do they measure it?
+
+48
+00:02:23,521 --> 00:02:25,616
+James Cridland: It's quite an
+interesting way of doing it.
+
+49
+00:02:25,616 --> 00:02:30,311
+They actually talk to a ton of
+people, a ton of ad agencies and
+
+50
+00:02:30,311 --> 00:02:36,064
+people who are actually buying
+podcast advertising, and asking
+
+51
+00:02:36,085 --> 00:02:37,187
+them for their numbers.
+
+52
+00:02:37,187 --> 00:02:41,401
+So it's something that they've
+done for some time, it's not
+
+53
+00:02:41,600 --> 00:02:42,082
+unusual.
+
+54
+00:02:42,082 --> 00:02:45,510
+There are a couple of other
+companies who do the same sort
+
+55
+00:02:45,631 --> 00:02:48,885
+of thing, because obviously, at
+the end of the day, everybody
+
+56
+00:02:48,945 --> 00:02:50,951
+wants to know what everybody
+else is doing anyway.
+
+57
+00:02:50,951 --> 00:02:55,247
+So, yeah, but that's basically
+how they've put the numbers.
+
+58
+00:02:55,247 --> 00:02:58,563
+Now the question, I suppose,
+from my point of view, is what's
+
+59
+00:02:58,563 --> 00:02:59,306
+a podcast?
+
+60
+00:02:59,306 --> 00:03:03,722
+Because obviously that will
+make a difference in terms of
+
+61
+00:03:04,402 --> 00:03:06,526
+what this means for these
+numbers, given that you know
+
+62
+00:03:06,587 --> 00:03:09,753
+YouTube may well be a proportion
+of that.
+
+63
+00:03:09,753 --> 00:03:12,963
+You know how much you know.
+
+64
+00:03:12,963 --> 00:03:16,932
+Can we claim YouTube, our
+podcasts in here and et cetera,
+
+65
+00:03:16,973 --> 00:03:17,373
+et cetera.
+
+66
+00:03:17,373 --> 00:03:22,588
+But still, I mean, it's still
+nice to see that we've bashed
+
+67
+00:03:22,709 --> 00:03:26,663
+through the $2 billion ceiling,
+which we've been trying to do
+
+68
+00:03:26,743 --> 00:03:27,788
+for a number of years now.
+
+69
+00:03:28,240 --> 00:03:31,691
+Sam Sethi: Is there a European
+or worldwide report?
+
+70
+00:03:31,691 --> 00:03:34,729
+I mean, do they extend the
+numbers beyond just the USA?
+
+71
+00:03:36,021 --> 00:03:39,516
+James Cridland: There are some
+reports that I have seen from
+
+72
+00:03:39,717 --> 00:03:42,407
+other countries, but it's a
+little bit more difficult to get
+
+73
+00:03:42,407 --> 00:03:45,543
+that information, you know, on
+a comparable basis.
+
+74
+00:03:45,543 --> 00:03:49,670
+So, yeah, I mean it would be
+lovely, wouldn't it, to see what
+
+75
+00:03:49,670 --> 00:03:51,054
+the global figures are as well.
+
+76
+00:03:51,054 --> 00:04:00,871
+Is anyone predicting three
+billion, particularly for this
+
+77
+00:04:00,931 --> 00:04:01,091
+year?
+
+78
+00:04:01,091 --> 00:04:06,195
+Because who knows what's going
+to happen, given the economy
+
+79
+00:04:06,257 --> 00:04:06,661
+right now?
+
+80
+00:04:06,661 --> 00:04:09,228
+Who knows whether or not
+everybody is going to go
+
+81
+00:04:09,448 --> 00:04:13,026
+gangbusters later on in the year
+or if everybody's going to just
+
+82
+00:04:13,026 --> 00:04:14,991
+pull back and not do any of
+that stuff?
+
+83
+00:04:15,419 --> 00:04:19,288
+Sam Sethi: Would any of this be
+also a boom based on the back of
+
+84
+00:04:19,288 --> 00:04:20,992
+a presidential election?
+
+85
+00:04:21,879 --> 00:04:23,507
+James Cridland: Well, quite a
+lot of.
+
+86
+00:04:23,507 --> 00:04:26,841
+You see, the difficulty with a
+presidential election is
+
+87
+00:04:27,040 --> 00:04:31,053
+actually quite a lot of people
+pull their money, pull their ad
+
+88
+00:04:31,093 --> 00:04:34,221
+money, until the election has
+actually happened, and so, of
+
+89
+00:04:34,262 --> 00:04:40,353
+course, the election only
+happens in mid-November, so that
+
+90
+00:04:40,353 --> 00:04:43,725
+doesn't necessarily mean a ton
+more cash.
+
+91
+00:04:43,725 --> 00:04:47,312
+Now, what it means for radio
+broadcasters is it does mean a
+
+92
+00:04:47,353 --> 00:04:50,867
+ton more cash because radio
+broadcasters normally get quite
+
+93
+00:04:50,908 --> 00:04:54,666
+a lot of political advertising,
+not really seeing that for
+
+94
+00:04:54,728 --> 00:04:55,350
+podcasting.
+
+95
+00:04:55,350 --> 00:05:00,704
+So yeah, so I'm not sure, to be
+honest, I'm not sure that the
+
+96
+00:05:00,785 --> 00:05:03,480
+presidential election actually
+helped these numbers.
+
+97
+00:05:03,480 --> 00:05:05,221
+I'm not sure that the
+presidential election actually
+
+98
+00:05:05,242 --> 00:05:05,822
+helped these numbers.
+
+99
+00:05:05,822 --> 00:05:09,747
+I mean, certainly what we've
+seen is that people really
+
+100
+00:05:09,788 --> 00:05:19,622
+didn't want to pay until after
+they knew who was getting in and
+
+101
+00:05:19,622 --> 00:05:21,826
+then they can make their plans
+and everything else.
+
+102
+00:05:21,826 --> 00:05:26,392
+And that's certainly what my
+business saw was not very much
+
+103
+00:05:26,452 --> 00:05:30,083
+spending towards the end of the
+year and then all of a sudden,
+
+104
+00:05:30,884 --> 00:05:35,173
+december, january, february
+quite a lot of money in the
+
+105
+00:05:35,213 --> 00:05:35,574
+market.
+
+106
+00:05:35,574 --> 00:05:39,531
+So yeah, so who knows what
+happens this year?
+
+107
+00:05:40,240 --> 00:05:41,826
+Sam Sethi: Okay, well, we'll
+watch this space now.
+
+108
+00:05:41,826 --> 00:05:46,567
+Moving on, the Spotify Partner
+Program was available in
+
+109
+00:05:46,749 --> 00:05:49,954
+Australia, canada, the United
+Kingdom and the USA.
+
+110
+00:05:49,954 --> 00:05:53,290
+It's now grown to nine new
+countries.
+
+111
+00:05:53,290 --> 00:05:57,177
+I thought when I sent you an
+email, james, that I was being
+
+112
+00:05:57,218 --> 00:05:57,699
+really clever.
+
+113
+00:05:57,699 --> 00:06:01,485
+I found something, only for you
+to send me a link going no
+
+114
+00:06:01,725 --> 00:06:07,661
+covered that March 27th I was
+like, oh, okay to send me a link
+
+115
+00:06:07,661 --> 00:06:08,726
+going no covered that March
+27th.
+
+116
+00:06:08,747 --> 00:06:09,952
+I was like, oh okay, but it is
+still a case that on April, the
+
+117
+00:06:09,973 --> 00:06:11,319
+29th, they will be rolling out
+the programme in Europe.
+
+118
+00:06:12,259 --> 00:06:16,288
+James Cridland: Yes, and this is
+good news for two sets of
+
+119
+00:06:16,348 --> 00:06:17,430
+people actually.
+
+120
+00:06:17,430 --> 00:06:20,882
+Firstly, it's good news for
+video creators in Germany,
+
+121
+00:06:20,982 --> 00:06:23,805
+austria, switzerland, france,
+netherlands, belgium, luxembourg
+
+122
+00:06:23,805 --> 00:06:24,507
+and Ireland.
+
+123
+00:06:24,507 --> 00:06:28,711
+All of those places can apply
+for the Spotify Partner
+
+124
+00:06:28,732 --> 00:06:32,742
+Programme and money from their
+podcasts, whether that's in
+
+125
+00:06:32,963 --> 00:06:34,185
+audio or in video.
+
+126
+00:06:34,185 --> 00:06:35,689
+So all of that is good news.
+
+127
+00:06:35,689 --> 00:06:40,685
+But also it's good news
+actually for those of us who are
+
+128
+00:06:40,685 --> 00:06:45,230
+in other countries Australia or
+Canada or the UK or the US
+
+129
+00:06:45,791 --> 00:06:51,685
+because until now, you don't
+earn money from people in
+
+130
+00:06:52,225 --> 00:06:55,853
+countries where the Spotify
+Partner Programme isn't
+
+131
+00:06:55,954 --> 00:06:56,353
+available.
+
+132
+00:06:56,353 --> 00:07:01,449
+So all of a sudden, you will
+get more cash coming in from the
+
+133
+00:07:01,449 --> 00:07:04,634
+Spotify premium users in those
+countries as well.
+
+134
+00:07:04,735 --> 00:07:09,124
+So I think I calculated 43% more
+people.
+
+135
+00:07:09,124 --> 00:07:12,632
+Now, obviously, different shows
+are more popular in different
+
+136
+00:07:12,651 --> 00:07:17,548
+places, but that's a big, that's
+a big exciting, you know push,
+
+137
+00:07:18,369 --> 00:07:22,908
+I think, for potentially earning
+cash with the Spotify Partner
+
+138
+00:07:22,949 --> 00:07:23,329
+Program.
+
+139
+00:07:23,329 --> 00:07:26,201
+Of course, there's a lot of
+discussion about that right now.
+
+140
+00:07:26,201 --> 00:07:30,228
+We had Maja Brohovnik on the
+show last week and she was
+
+141
+00:07:30,288 --> 00:07:32,052
+talking about exactly that.
+
+142
+00:07:32,052 --> 00:07:36,672
+But yeah, it's good news, I
+think, for quite a lot of people
+
+143
+00:07:36,672 --> 00:07:36,672
+.
+
+144
+00:07:38,199 --> 00:07:42,228
+Sam Sethi: Now, moving on, james
+X, formerly known as Twitter,
+
+145
+00:07:42,550 --> 00:07:43,593
+made an announcement.
+
+146
+00:07:43,593 --> 00:07:47,581
+Now, this is not directly
+related to podcasting, but I
+
+147
+00:07:47,641 --> 00:07:50,908
+thought it was worth you and I
+discussing it, because they are
+
+148
+00:07:51,108 --> 00:07:53,942
+adding wallet support and
+micropayments.
+
+149
+00:07:53,942 --> 00:07:58,391
+Now, I've long said that when I
+was at Netscape, it was not
+
+150
+00:07:58,492 --> 00:08:01,845
+Netscape that made the web, but
+it was Microsoft, and most
+
+151
+00:08:01,884 --> 00:08:02,685
+people were surprised.
+
+152
+00:08:02,685 --> 00:08:07,040
+Yes, netscape was a scrappy
+startup with the browser, but
+
+153
+00:08:07,141 --> 00:08:10,423
+actually Microsoft, putting it
+into the operating system and
+
+154
+00:08:10,444 --> 00:08:13,363
+making it one-click access for
+the mainstream, was what made
+
+155
+00:08:13,403 --> 00:08:14,187
+the web take off.
+
+156
+00:08:14,187 --> 00:08:18,362
+And I've long said that one
+company larger than you know,
+
+157
+00:08:18,382 --> 00:08:23,663
+the podcasting 2.0 apps, if they
+adopt the wallet mechanism and
+
+158
+00:08:23,742 --> 00:08:27,641
+also support micropayments and
+take it to the mainstream, will
+
+159
+00:08:27,721 --> 00:08:31,773
+help us all in the podcasting
+world, and I think, sadly, it's
+
+160
+00:08:32,073 --> 00:08:34,240
+x and not another company.
+
+161
+00:08:34,941 --> 00:08:38,168
+But again, uh, this is the
+announcement from linda
+
+162
+00:08:38,288 --> 00:08:41,941
+iaccarino, the so-called ceo,
+and again, nobody knows is she
+
+163
+00:08:41,961 --> 00:08:44,307
+the ceo of xai or X?
+
+164
+00:08:44,307 --> 00:08:49,125
+Anyway, that's another question
+, but this is exciting news.
+
+165
+00:08:49,125 --> 00:08:52,773
+I haven't got any more details
+other than Visa are behind it
+
+166
+00:08:53,379 --> 00:08:55,966
+and they are going to allow you
+to connect to your debit card
+
+167
+00:08:56,447 --> 00:08:58,052
+and it is peer-to-peer payments.
+
+168
+00:08:58,052 --> 00:08:59,701
+So any thoughts?
+
+169
+00:09:01,101 --> 00:09:01,682
+James Cridland: Yeah, I mean.
+
+170
+00:09:01,682 --> 00:09:04,465
+I suppose the question is, does
+this?
+
+171
+00:09:04,465 --> 00:09:08,568
+I don't see the word
+micropayment in her announcement
+
+172
+00:09:08,568 --> 00:09:08,568
+.
+
+173
+00:09:08,568 --> 00:09:15,375
+So, yes, there are ways of
+paying, ways of paying people
+
+174
+00:09:15,455 --> 00:09:17,596
+through the X money account,
+whatever that is.
+
+175
+00:09:17,596 --> 00:09:29,203
+See anything around
+micropayments, because I mean,
+
+176
+00:09:29,225 --> 00:09:30,586
+yes, that would be brilliant if
+there was ways of making
+
+177
+00:09:30,606 --> 00:09:32,831
+micropayments to other people,
+then that significantly helps
+
+178
+00:09:33,253 --> 00:09:36,205
+and, by the way, there is an
+open API for it.
+
+179
+00:09:36,205 --> 00:09:37,849
+That significantly helps.
+
+180
+00:09:37,849 --> 00:09:42,100
+Where we are in the podcasting
+world, I don't see that quite
+
+181
+00:09:42,241 --> 00:09:46,644
+yet and I guess from Visa's
+point of view, well, where's
+
+182
+00:09:46,684 --> 00:09:47,644
+Visa going to make the money?
+
+183
+00:09:47,644 --> 00:09:51,488
+Visa's going to make the money
+from people loading their
+
+184
+00:09:51,707 --> 00:09:52,969
+wallets, I suppose.
+
+185
+00:09:52,969 --> 00:09:58,432
+Are Visa expecting to make
+money from each individual
+
+186
+00:09:58,472 --> 00:09:59,092
+transaction?
+
+187
+00:09:59,133 --> 00:10:01,695
+Because if they are, then
+clearly that's not going to work
+
+188
+00:10:01,695 --> 00:10:03,015
+from a micropayment point of
+view.
+
+189
+00:10:03,135 --> 00:10:05,337
+Sam Sethi: I'm suspecting that
+it's the same way that I use
+
+190
+00:10:05,378 --> 00:10:12,601
+Stripe, where you do a transfer
+of fiat currency into SATs, so
+
+191
+00:10:12,642 --> 00:10:16,307
+you load up your wallet and then
+from your wallet, you make
+
+192
+00:10:16,366 --> 00:10:20,500
+those transactions and then you
+can withdraw from your wallet or
+
+193
+00:10:20,500 --> 00:10:22,528
+you can top up your wallet
+again via Visa.
+
+194
+00:10:23,120 --> 00:10:24,826
+James Cridland: I think they're
+the backbone not the
+
+195
+00:10:25,046 --> 00:10:26,330
+transactional element.
+
+196
+00:10:26,330 --> 00:10:28,547
+Yeah, so that's Stripe with a K
+, of course.
+
+197
+00:10:29,840 --> 00:10:30,823
+Sam Sethi: No Stripe with a P.
+
+198
+00:10:31,927 --> 00:10:32,369
+James Cridland: Stripe with a P.
+
+199
+00:10:33,360 --> 00:10:34,244
+Sam Sethi: Yes, not with a K.
+
+200
+00:10:34,244 --> 00:10:38,947
+Are you sure I'm using Stripe
+with a?
+
+201
+00:10:38,947 --> 00:10:43,648
+P as my backbone, not Stripe
+with a K as a wallet.
+
+202
+00:10:44,110 --> 00:10:46,748
+James Cridland: Yes, oh, I
+didn't realise that Stripe did
+
+203
+00:10:47,100 --> 00:10:47,581
+Bitcoin.
+
+204
+00:10:47,581 --> 00:10:49,005
+Have I been?
+
+205
+00:10:49,005 --> 00:10:50,750
+Have I been fast asleep with
+that one?
+
+206
+00:10:50,750 --> 00:10:52,716
+How bizarre.
+
+207
+00:10:52,716 --> 00:10:54,941
+I have never spotted that
+before.
+
+208
+00:10:54,941 --> 00:10:56,123
+Well, there we are.
+
+209
+00:10:56,123 --> 00:10:58,326
+You learn a new thing every day
+.
+
+210
+00:10:58,326 --> 00:11:04,865
+Well, there you go, so, yeah,
+well, yeah, so if if that's the
+
+211
+00:11:04,905 --> 00:11:06,291
+case, then great.
+
+212
+00:11:06,291 --> 00:11:08,187
+Of course they won't be using
+Bitcoin or anything.
+
+213
+00:11:08,187 --> 00:11:12,240
+They'll be using X money,
+whatever X money is, doge, doge
+
+214
+00:11:12,302 --> 00:11:12,643
+coin.
+
+215
+00:11:12,722 --> 00:11:14,389
+I think is what I worry about.
+
+216
+00:11:14,389 --> 00:11:19,635
+Well, yes, exactly yes, it'll
+be some weird thing that they
+
+217
+00:11:19,676 --> 00:11:21,706
+end up using, but no,
+interesting.
+
+218
+00:11:21,706 --> 00:11:27,484
+I mean, obviously, a lot of
+things need to need to line up
+
+219
+00:11:28,465 --> 00:11:30,306
+in order for this to work for
+all of us.
+
+220
+00:11:30,306 --> 00:11:32,248
+We need an open API.
+
+221
+00:11:32,248 --> 00:11:36,990
+X needs to make money somehow
+out of this, I suppose, and you
+
+222
+00:11:37,010 --> 00:11:37,631
+know, etc.
+
+223
+00:11:37,631 --> 00:11:38,032
+Etc.
+
+224
+00:11:38,032 --> 00:11:38,552
+Etc.
+
+225
+00:11:38,552 --> 00:11:42,775
+But you know, it's interesting
+to end up seeing that you also
+
+226
+00:11:42,836 --> 00:11:45,258
+mentioned that x have launched a
+merch store.
+
+227
+00:11:45,258 --> 00:11:50,172
+Yeah and um, that merch store,
+which is called x drop 2 for
+
+228
+00:11:50,211 --> 00:11:55,167
+some reason, um, that will allow
+users to buy merch using micro
+
+229
+00:11:55,187 --> 00:11:58,479
+payments from their wallet they
+will allow them to use their
+
+230
+00:11:58,538 --> 00:11:59,620
+wallet to make the payments.
+
+231
+00:11:59,761 --> 00:12:02,046
+Sam Sethi: So I am assuming
+they're micro.
+
+232
+00:12:02,046 --> 00:12:06,592
+Okay, we haven't got the detail
+yet, but I'm assuming that it's
+
+233
+00:12:06,592 --> 00:12:07,274
+micro payments.
+
+234
+00:12:07,274 --> 00:12:11,794
+Otherwise it would be just a
+Visa card and that would be just
+
+235
+00:12:11,794 --> 00:12:12,339
+nothing exciting on you.
+
+236
+00:12:13,182 --> 00:12:15,241
+James Cridland: Yes, indeed,
+indeed, Although of course,
+
+237
+00:12:15,361 --> 00:12:17,490
+that's what Apple and Google
+have both done.
+
+238
+00:12:17,490 --> 00:12:22,370
+They've both essentially just
+put their name in front of a
+
+239
+00:12:22,409 --> 00:12:23,994
+Visa or a MasterCard.
+
+240
+00:12:23,994 --> 00:12:31,063
+But yeah, interesting to see
+what happens there with the ever
+
+241
+00:12:31,063 --> 00:12:31,544
+reliable Elon.
+
+242
+00:12:31,565 --> 00:12:31,764
+Sam Sethi: Musk.
+
+243
+00:12:31,764 --> 00:12:36,453
+Now moving on, you had a story
+this week I'm just going to call
+
+244
+00:12:36,453 --> 00:12:37,842
+it Odyssey behaving badly.
+
+245
+00:12:37,842 --> 00:12:38,465
+Tell me more.
+
+246
+00:12:39,166 --> 00:12:40,951
+James Cridland: Yes, although
+the suggestion of anything
+
+247
+00:12:40,990 --> 00:12:41,893
+improper is absurd.
+
+248
+00:12:41,893 --> 00:12:54,402
+Suggestion of anything improper
+is absurd.
+
+249
+00:12:54,402 --> 00:12:55,724
+So once upon a time there was a
+company called Podcorn, and
+
+250
+00:12:55,744 --> 00:13:00,110
+Podcorn was a way of earning
+money from your podcast.
+
+251
+00:13:00,110 --> 00:13:02,274
+You tied it into Podcorn.
+
+252
+00:13:02,274 --> 00:13:06,789
+Podcorn measured how popular
+your podcast was and Podcorn
+
+253
+00:13:06,950 --> 00:13:08,033
+also sold.
+
+254
+00:13:08,033 --> 00:13:13,668
+I think they sold host reads on
+your podcast if it was big
+
+255
+00:13:13,708 --> 00:13:13,928
+enough.
+
+256
+00:13:13,928 --> 00:13:16,894
+So that's what Podcorn would do
+.
+
+257
+00:13:17,960 --> 00:13:22,687
+Podcorn is now called Odyssey
+Creator Lab, but back in the
+
+258
+00:13:22,748 --> 00:13:25,692
+days when it was still called
+Podcorn, a number of podcast
+
+259
+00:13:25,712 --> 00:13:31,369
+hosting companies did
+partnerships with Podcorn to
+
+260
+00:13:31,408 --> 00:13:33,293
+basically say here are all of
+our users.
+
+261
+00:13:33,293 --> 00:13:36,244
+All of our users want to make
+money from their podcast.
+
+262
+00:13:36,244 --> 00:13:42,442
+So here's a quick button that
+will enable them to take part in
+
+263
+00:13:42,442 --> 00:13:45,471
+Podcorn, which of makes a ton
+of sense.
+
+264
+00:13:45,471 --> 00:13:50,129
+The difficulty now is that
+Odyssey's Creator Lab has
+
+265
+00:13:50,190 --> 00:13:51,393
+launched, which is Podcorn.
+
+266
+00:13:51,393 --> 00:13:54,347
+But what Odyssey have also done
+is they've launched a free
+
+267
+00:13:54,408 --> 00:13:55,551
+podcast hosting company.
+
+268
+00:13:55,551 --> 00:13:57,926
+So hooray for them.
+
+269
+00:13:57,926 --> 00:14:02,047
+But of course, one of the first
+things they did is they
+
+270
+00:14:02,607 --> 00:14:08,679
+marketed through email to all of
+their customers Hello, we are
+
+271
+00:14:08,840 --> 00:14:12,191
+now called Odyssey Creator Lab
+and you should be hosting with
+
+272
+00:14:12,250 --> 00:14:12,993
+us as well now.
+
+273
+00:14:12,993 --> 00:14:17,929
+So basically, if you're one of
+the large podcast companies who
+
+274
+00:14:17,990 --> 00:14:19,655
+did a deal with Podcorn.
+
+275
+00:14:19,655 --> 00:14:22,706
+What you've basically done is
+you've handed all of your
+
+276
+00:14:22,787 --> 00:14:27,500
+customers' email addresses and
+everything else to Odyssey, who
+
+277
+00:14:27,802 --> 00:14:32,793
+are now promoting their own free
+podcast platform.
+
+278
+00:14:33,000 --> 00:14:37,051
+So a bit of an oops from all
+concerned.
+
+279
+00:14:37,051 --> 00:14:41,311
+Really, I think it's pretty bad
+behaviour on Odyssey's part.
+
+280
+00:14:41,311 --> 00:14:48,020
+Odyssey clearly don't see
+anything wrong on Odyssey's part
+
+281
+00:14:48,020 --> 00:14:48,020
+.
+
+282
+00:14:48,020 --> 00:14:48,903
+Odyssey clearly don't see
+anything wrong.
+
+283
+00:14:48,903 --> 00:14:51,889
+Odyssey's spokesperson told me
+some guff about being excited to
+
+284
+00:14:51,889 --> 00:14:52,991
+be expanding our offerings.
+
+285
+00:14:52,991 --> 00:14:53,880
+Blah, blah, blah, blah blah.
+
+286
+00:14:53,880 --> 00:14:56,448
+The suggestion of anything
+improper is absurd.
+
+287
+00:14:56,448 --> 00:15:01,164
+Well, I think if you are all of
+a sudden mailing all of the
+
+288
+00:15:01,264 --> 00:15:04,456
+customers that you were given
+from podcast hosting companies
+
+289
+00:15:04,857 --> 00:15:07,686
+and saying, all right, screw
+those podcast hosting companies,
+
+290
+00:15:07,686 --> 00:15:13,144
+come and join ours, we're free,
+is a bit improper, to be honest
+
+291
+00:15:13,144 --> 00:15:13,144
+.
+
+292
+00:15:13,144 --> 00:15:16,611
+But that's where they have
+ended up being.
+
+293
+00:15:16,611 --> 00:15:20,186
+But I do know a number of
+different hosting companies who
+
+294
+00:15:20,365 --> 00:15:24,936
+are quite annoyed at it, shall
+we say who are quite annoyed at
+
+295
+00:15:24,956 --> 00:15:25,417
+it, shall we say.
+
+296
+00:15:26,019 --> 00:15:27,644
+Sam Sethi: Yeah well, kelly
+Turner is the president and
+
+297
+00:15:27,664 --> 00:15:30,033
+chief executive officer for
+Odyssey.
+
+298
+00:15:30,033 --> 00:15:32,466
+Maybe I should ping her and see
+if she'd want to come on the
+
+299
+00:15:32,486 --> 00:15:32,768
+show.
+
+300
+00:15:33,288 --> 00:15:35,504
+James Cridland: Yeah, I mean
+maybe, although I would be
+
+301
+00:15:35,563 --> 00:15:37,990
+surprised if she knew what
+Odyssey Creator Lab was.
+
+302
+00:15:37,990 --> 00:15:41,509
+I think she's way, way, way up
+in the stratosphere.
+
+303
+00:15:41,509 --> 00:15:43,947
+Oh really, in terms of that
+sort of thing, yes, I would have
+
+304
+00:15:43,947 --> 00:15:45,605
+thought so, oh okay, sorry.
+
+305
+00:15:46,480 --> 00:15:50,710
+Yes, but yeah, I mean, you know,
+who knows whether or not
+
+306
+00:15:50,850 --> 00:15:54,283
+Odyssey particularly cares, but
+it does look, to me at least, as
+
+307
+00:15:54,283 --> 00:15:58,953
+if they've been stiffing the
+podcast hosting companies who
+
+308
+00:15:59,480 --> 00:16:01,144
+gave them a ton of customers.
+
+309
+00:16:01,144 --> 00:16:04,491
+So it's a weird one actually
+Podcorn, because you might
+
+310
+00:16:04,511 --> 00:16:07,509
+remember that we've occasionally
+carried stories basically
+
+311
+00:16:07,529 --> 00:16:08,595
+saying are they still going?
+
+312
+00:16:08,595 --> 00:16:10,282
+Are they still actually
+existing?
+
+313
+00:16:10,282 --> 00:16:16,116
+Because it was very, very quiet
+from them for quite some time
+
+314
+00:16:16,157 --> 00:16:19,066
+and that probably explains why
+because they were busy
+
+315
+00:16:19,386 --> 00:16:20,529
+rebranding themselves.
+
+316
+00:16:21,019 --> 00:16:23,729
+Sam Sethi: Well, they also had
+massive layoffs as well, so that
+
+317
+00:16:23,729 --> 00:16:26,162
+was the other thing that we
+sort of highlighted.
+
+318
+00:16:26,743 --> 00:16:27,644
+James Cridland: Anyway, there's.
+
+319
+00:16:27,644 --> 00:16:28,748
+Odyssey for you.
+
+320
+00:16:29,349 --> 00:16:33,104
+There's Odyssey for you and, by
+the way, now that Odyssey is out
+
+321
+00:16:33,104 --> 00:16:36,471
+of bankruptcy and I'm not
+saying that Cumulus is going
+
+322
+00:16:36,532 --> 00:16:39,946
+into bankruptcy but one of the
+things that has just been
+
+323
+00:16:39,985 --> 00:16:44,304
+announced is that Cumulus Media
+is coming off Nasdaq because it
+
+324
+00:16:44,365 --> 00:16:47,302
+can't keep its shares to above
+$1.
+
+325
+00:16:47,302 --> 00:16:49,447
+And so Cumulus has basically
+gone.
+
+326
+00:16:49,447 --> 00:16:50,227
+Yeah, you know what?
+
+327
+00:16:50,227 --> 00:16:55,024
+Rather than investing time,
+effort and cost into keeping on
+
+328
+00:16:55,284 --> 00:16:57,288
+the NASDAQ, we're just coming
+off.
+
+329
+00:16:57,288 --> 00:17:00,822
+So that's what's happening for
+Cumulus, which, of course, is a
+
+330
+00:17:01,123 --> 00:17:02,625
+competitor to Odyssey.
+
+331
+00:17:02,625 --> 00:17:05,011
+So it's all going on in the US,
+isn't it?
+
+332
+00:17:06,420 --> 00:17:08,105
+Sam Sethi: Now whizzing around
+the world and talking about the
+
+333
+00:17:08,205 --> 00:17:08,405
+US.
+
+334
+00:17:08,405 --> 00:17:09,650
+At least, that's what it's
+called.
+
+335
+00:17:09,650 --> 00:17:15,494
+This week, the Netflix earnings
+call had talks about video
+
+336
+00:17:15,556 --> 00:17:16,397
+podcasts, James.
+
+337
+00:17:16,397 --> 00:17:17,441
+What were they talking about?
+
+338
+00:17:18,021 --> 00:17:19,484
+James Cridland: Yes, but only a
+little bit.
+
+339
+00:17:19,484 --> 00:17:21,008
+This is the clip.
+
+340
+00:17:21,008 --> 00:17:22,892
+The next question is from Matt.
+
+341
+00:17:22,952 --> 00:17:24,980
+Sam Sethi: Thornton of FBN
+Securities.
+
+342
+00:17:24,980 --> 00:17:28,704
+Do you think video podcasts
+could perform well as a?
+
+343
+00:17:28,724 --> 00:17:29,806
+James Cridland: category on
+Netflix.
+
+344
+00:17:30,185 --> 00:17:31,926
+Ted Sarandos: So we're
+constantly looking at all
+
+345
+00:17:31,946 --> 00:17:34,990
+different types of content and
+content creators.
+
+346
+00:17:34,990 --> 00:17:38,153
+The lines between podcast and
+talk shows are getting pretty
+
+347
+00:17:38,192 --> 00:17:38,532
+blurry.
+
+348
+00:17:38,532 --> 00:17:41,174
+We want to work with kind of
+great creators across all kinds
+
+349
+00:17:41,214 --> 00:17:45,961
+of media that consumers love,
+and podcasts, to your point,
+
+350
+00:17:45,980 --> 00:17:47,905
+have become a lot more video
+forward and today we actually
+
+351
+00:17:47,945 --> 00:17:50,621
+produce a lot of podcasts
+ourselves, part of our kind of
+
+352
+00:17:50,641 --> 00:17:52,023
+publicity and publishing efforts
+.
+
+353
+00:17:52,023 --> 00:17:55,172
+So some are really show
+specific, like Squid Game and
+
+354
+00:17:55,200 --> 00:17:55,701
+Diplomat.
+
+355
+00:17:55,701 --> 00:17:57,305
+Some are genre focused.
+
+356
+00:17:57,305 --> 00:17:58,667
+Some are talent focused.
+
+357
+00:17:58,667 --> 00:18:01,803
+We have a great one called you
+Can't Make this Up all about
+
+358
+00:18:01,863 --> 00:18:04,410
+Netflix docs and they live
+everywhere.
+
+359
+00:18:04,410 --> 00:18:07,907
+Podcasts live today, but as the
+popularity of video podcasts
+
+360
+00:18:07,928 --> 00:18:10,204
+grow, I suspect you'll see some
+of them find their way to
+
+361
+00:18:10,224 --> 00:18:10,605
+Netflix.
+
+362
+00:18:11,750 --> 00:18:12,330
+James Cridland: Well, there we
+are.
+
+363
+00:18:12,330 --> 00:18:16,590
+That's about as much as we know
+about Netflix's plan for
+
+364
+00:18:16,631 --> 00:18:17,231
+podcasts.
+
+365
+00:18:17,231 --> 00:18:22,912
+My suspicion, I have to say, is
+there's two sort of sides of it
+
+366
+00:18:22,912 --> 00:18:22,912
+.
+
+367
+00:18:22,912 --> 00:18:26,885
+One side is, netflix is making
+podcasts and they want the world
+
+368
+00:18:26,885 --> 00:18:29,300
+to know about the fact that
+they're making podcasts, which
+
+369
+00:18:29,340 --> 00:18:32,000
+is why they sponsored Evolutions
+, which is why they're a sponsor
+
+370
+00:18:32,000 --> 00:18:33,747
+at the podcast show in London.
+
+371
+00:18:33,747 --> 00:18:37,826
+And on the other side, netflix
+would quite like some cheap
+
+372
+00:18:37,967 --> 00:18:38,829
+video programming.
+
+373
+00:18:38,829 --> 00:18:40,204
+And who's got that?
+
+374
+00:18:40,204 --> 00:18:42,387
+Well, it's the video podcasters
+.
+
+375
+00:18:42,387 --> 00:18:49,759
+So, you could argue, would it
+make sense for Netflix just to
+
+376
+00:18:49,799 --> 00:18:54,009
+make it really easy to submit a
+video show onto Netflix as well?
+
+377
+00:18:54,009 --> 00:18:54,951
+Well, why not?
+
+378
+00:18:54,951 --> 00:18:57,665
+I mean, it's free content for
+them, in the same way that
+
+379
+00:18:57,705 --> 00:19:00,051
+YouTube gets all of this free
+content as well.
+
+380
+00:19:00,051 --> 00:19:02,321
+So perhaps it's a plan, I don't
+know.
+
+381
+00:19:03,021 --> 00:19:05,625
+Sam Sethi: Well, given that some
+of the reports that we've had
+
+382
+00:19:05,644 --> 00:19:09,107
+from Edison research about how
+people are using YouTube on
+
+383
+00:19:09,188 --> 00:19:13,632
+large TV screens as a means of
+consumption, it would make sense
+
+384
+00:19:13,632 --> 00:19:17,214
+for Netflix to do the same, to
+get the similar content so that
+
+385
+00:19:17,255 --> 00:19:19,317
+they can keep the platform app
+sticky.
+
+386
+00:19:19,317 --> 00:19:22,807
+You're watching a film, you
+switch over to a TV show.
+
+387
+00:19:22,807 --> 00:19:24,425
+Oh look, I'm bored of both of
+those.
+
+388
+00:19:24,425 --> 00:19:26,428
+Oh, I'll just watch a video
+podcast.
+
+389
+00:19:27,700 --> 00:19:30,106
+James Cridland: Yes, and that
+may well be the case, may well
+
+390
+00:19:30,126 --> 00:19:31,832
+be what they've got planned.
+
+391
+00:19:31,832 --> 00:19:34,729
+So, yes, so that is going on in
+the US.
+
+392
+00:19:34,729 --> 00:19:37,189
+Also going on in the US, our
+sponsor Buzzsprout.
+
+393
+00:19:39,299 --> 00:19:39,920
+Sam Sethi: Go on, james.
+
+394
+00:19:39,920 --> 00:19:40,820
+Are you saying Go on?
+
+395
+00:19:40,820 --> 00:19:43,782
+No, I was going to say I don't
+use it Subreddit.
+
+396
+00:19:43,782 --> 00:19:46,884
+So I was going to say what the
+hell is a subreddit?
+
+397
+00:19:46,884 --> 00:19:48,165
+Because I don't go on Reddit.
+
+398
+00:19:48,826 --> 00:19:49,666
+James Cridland: Oh, you don't go
+on Reddit.
+
+399
+00:19:49,666 --> 00:19:51,948
+A subreddit is just a forum.
+
+400
+00:19:51,948 --> 00:19:53,669
+On Reddit it's just a group.
+
+401
+00:19:53,669 --> 00:19:57,971
+But yes, there is one there for
+Buzzsprout.
+
+402
+00:19:57,971 --> 00:20:03,154
+I have tried to be in a few of
+the podcasting subreddits in
+
+403
+00:20:04,316 --> 00:20:05,155
+Reddit itself.
+
+404
+00:20:05,155 --> 00:20:07,137
+It's an interesting place.
+
+405
+00:20:07,137 --> 00:20:12,854
+The moderators have some
+interesting ideas.
+
+406
+00:20:12,854 --> 00:20:18,846
+But knowing the success of the
+Buzzsprout Facebook group, I
+
+407
+00:20:18,866 --> 00:20:21,075
+suspect that this might be quite
+good for anybody that wants to
+
+408
+00:20:21,637 --> 00:20:22,220
+post on there.
+
+409
+00:20:22,220 --> 00:20:26,451
+You don't have to be a
+Buzzsprout customer to post in
+
+410
+00:20:26,490 --> 00:20:29,865
+there, so it's worthwhile taking
+a peek at.
+
+411
+00:20:29,865 --> 00:20:33,973
+You'll find it just by
+searching for Buzzsprout in
+
+412
+00:20:34,034 --> 00:20:34,374
+Reddit.
+
+413
+00:20:35,820 --> 00:20:38,409
+Sam Sethi: Whizzing back here to
+the UK, your favourite people,
+
+414
+00:20:38,469 --> 00:20:38,869
+the BBC.
+
+415
+00:20:38,869 --> 00:20:42,467
+They're partnered with a global
+audio marketplace.
+
+416
+00:20:42,467 --> 00:20:45,452
+Audacia, audacia, is that how
+you say it?
+
+417
+00:20:45,920 --> 00:20:48,422
+James Cridland: Yeah, it's
+Audacia, I believe, although I
+
+418
+00:20:48,461 --> 00:20:49,586
+was a bit confused.
+
+419
+00:20:49,586 --> 00:20:54,130
+Kim from Audacia or Audacia?
+
+420
+00:20:54,130 --> 00:20:57,696
+It's very difficult to know
+quite whether it's Audacia or
+
+421
+00:20:57,837 --> 00:20:58,279
+Audacia.
+
+422
+00:20:58,279 --> 00:21:00,047
+Anyway, they are.
+
+423
+00:21:00,047 --> 00:21:08,140
+They've been both based in
+Singapore and in Australia and
+
+424
+00:21:08,160 --> 00:21:09,223
+they are looking after BBC
+podcasts in Asia.
+
+425
+00:21:09,223 --> 00:21:11,933
+So places like Singapore,
+malaysia, indonesia, the
+
+426
+00:21:11,973 --> 00:21:14,481
+Philippines, thailand, south
+Korea and Vietnam.
+
+427
+00:21:14,481 --> 00:21:19,329
+So that's quite a nice get for
+Audacia.
+
+428
+00:21:19,329 --> 00:21:21,994
+So congratulations to them, I
+guess.
+
+429
+00:21:23,240 --> 00:21:23,983
+Sam Sethi: Now this one.
+
+430
+00:21:23,983 --> 00:21:24,865
+I don't understand Evan.
+
+431
+00:21:24,865 --> 00:21:27,821
+Evan Davis, a BBC radio
+presenter, has been asked by the
+
+432
+00:21:27,821 --> 00:21:31,112
+BBC to stop hosting the Happy
+Heat Pump podcast.
+
+433
+00:21:31,112 --> 00:21:34,069
+It seems very innocuous to stop
+him doing that.
+
+434
+00:21:34,883 --> 00:21:35,779
+James Cridland: It does, doesn't
+it?
+
+435
+00:21:35,779 --> 00:21:39,603
+It's the Happy Heat Pump
+podcast, but there is a good
+
+436
+00:21:39,663 --> 00:21:41,990
+reason for that, and here's Evan
+Davis.
+
+437
+00:21:42,361 --> 00:21:43,565
+Sam Sethi: I'm a BBC employee.
+
+438
+00:21:43,565 --> 00:21:44,970
+I take their shilling.
+
+439
+00:21:46,180 --> 00:21:46,782
+James Cridland: They dictate the
+rules.
+
+440
+00:21:47,164 --> 00:21:49,153
+Sam Sethi: They know they have
+to try and keep their presenters
+
+441
+00:21:49,153 --> 00:21:51,181
+out of areas of public
+controversy and they have
+
+442
+00:21:51,221 --> 00:21:54,409
+decided Heat pumps can be
+controversial.
+
+443
+00:21:54,429 --> 00:21:56,740
+James Cridland: So they've asked
+me not to be involved.
+
+444
+00:21:56,740 --> 00:22:00,084
+Yes, heat pumps are apparently
+controversial, right?
+
+445
+00:22:00,084 --> 00:22:05,528
+So, yes, that's probably the
+thing I mean.
+
+446
+00:22:05,528 --> 00:22:13,477
+To be fair, firstly, he's a
+flagship presenter of the news.
+
+447
+00:22:13,477 --> 00:22:16,865
+So Evan Davis is one of those
+people that you have to be
+
+448
+00:22:16,965 --> 00:22:18,008
+pretty careful.
+
+449
+00:22:18,008 --> 00:22:22,943
+What he's getting involved in
+he presents at PM, which is the
+
+450
+00:22:22,983 --> 00:22:25,910
+big afternoon news show on BBC
+Radio 4.
+
+451
+00:22:25,910 --> 00:22:30,788
+So you've got that really
+needing to be as impartial as
+
+452
+00:22:30,828 --> 00:22:31,672
+you possibly can.
+
+453
+00:22:31,672 --> 00:22:37,525
+He's doing this Happy Heat Pump
+podcast with a co-host who is a
+
+454
+00:22:37,525 --> 00:22:41,430
+lobby group employee for heat
+pumps.
+
+455
+00:22:41,430 --> 00:22:43,492
+So that's yeah.
+
+456
+00:22:43,492 --> 00:22:44,875
+So that's a thing.
+
+457
+00:22:46,779 --> 00:22:49,006
+It turns out that the UK
+government is requiring
+
+458
+00:22:49,247 --> 00:22:54,519
+new-build homes in the UK to fit
+technology like heat pumps, but
+
+459
+00:22:54,519 --> 00:22:57,442
+other technology options are
+available, and so obviously
+
+460
+00:22:57,461 --> 00:23:01,968
+you've got this lobby group
+person saying it's heat pumps or
+
+461
+00:23:01,968 --> 00:23:03,922
+nothing, and heat pumps are
+brilliant.
+
+462
+00:23:03,922 --> 00:23:09,849
+And the podcast I listened to
+you know an episode or two and
+
+463
+00:23:10,410 --> 00:23:14,055
+you know this guy who's
+amazingly called Bean Beanland,
+
+464
+00:23:21,559 --> 00:23:22,704
+bean Beanland, who is the
+curiously named Director of
+
+465
+00:23:22,724 --> 00:23:23,990
+Growth and External Affairs for
+the Heat Pump Federation.
+
+466
+00:23:23,990 --> 00:23:28,023
+He does say some, you know,
+criticism of the government and
+
+467
+00:23:28,044 --> 00:23:31,231
+all that kind of stuff, and Evan
+Davis doesn't really push back
+
+468
+00:23:31,311 --> 00:23:32,362
+very, very much.
+
+469
+00:23:32,362 --> 00:23:36,210
+So, yeah, I think it's one of
+those difficult things.
+
+470
+00:23:36,210 --> 00:23:41,346
+But unfortunately that means
+that Evan has been told that he
+
+471
+00:23:41,708 --> 00:23:47,080
+can't really continue doing this
+particular show, has been told
+
+472
+00:23:47,101 --> 00:23:48,423
+that he can't really continue
+doing this particular show.
+
+473
+00:23:48,463 --> 00:23:50,347
+Cue lots of excited people all
+saying it's BBC censorship gone
+
+474
+00:23:50,367 --> 00:23:50,428
+mad.
+
+475
+00:23:50,428 --> 00:23:54,240
+And all of that because, you
+know, heat pumps are for some
+
+476
+00:23:54,300 --> 00:23:56,702
+reason really controversial in
+the UK.
+
+477
+00:23:56,702 --> 00:24:02,948
+Can't think why, but that's
+basically where that's happened.
+
+478
+00:24:02,948 --> 00:24:09,673
+It should be pointed out that
+Evan Davis earns £290,000 to
+
+479
+00:24:09,713 --> 00:24:12,215
+present that show, pm, on Radio
+4.
+
+480
+00:24:12,215 --> 00:24:14,498
+That's US$390,000.
+
+481
+00:24:14,498 --> 00:24:28,443
+Den, which is the UK equivalent
+of Shark Tank.
+
+482
+00:24:28,443 --> 00:24:29,207
+So he's on quite a nice watch.
+
+483
+00:24:29,207 --> 00:24:30,451
+He doesn't necessarily need it
+for the money, but perhaps he
+
+484
+00:24:30,471 --> 00:24:32,820
+did it because it was quite a
+fun thing to be involved in.
+
+485
+00:24:32,820 --> 00:24:34,984
+But he's been told to stop.
+
+486
+00:24:36,188 --> 00:24:39,201
+Sam Sethi: I highly recommend,
+if you can find it, listen to
+
+487
+00:24:39,240 --> 00:24:43,791
+Gary Lineker's exit interview
+with Amal Rajan about why he's
+
+488
+00:24:43,832 --> 00:24:44,252
+leaving the BBC.
+
+489
+00:24:44,252 --> 00:24:49,183
+Exit interview with Amal Rajan
+about why he's leaving the BBC.
+
+490
+00:24:49,183 --> 00:24:50,448
+The impartiality element is
+dealt with very nicely by Gary
+
+491
+00:24:50,468 --> 00:24:50,749
+Lineker there.
+
+492
+00:24:50,769 --> 00:24:53,336
+James Cridland: Yes, well,
+there's the impartiality side,
+
+493
+00:24:53,440 --> 00:24:58,388
+but there's also the creative,
+and I think Evan Davis used an
+
+494
+00:24:58,449 --> 00:25:00,291
+interesting phrase.
+
+495
+00:25:00,291 --> 00:25:05,648
+He said you know that they've
+been, you know the BBC have been
+
+496
+00:25:05,648 --> 00:25:07,361
+very helpful and blah, blah,
+blah.
+
+497
+00:25:07,361 --> 00:25:12,391
+And he says they're very unkeen
+to stop me doing things that I
+
+498
+00:25:12,511 --> 00:25:13,614
+find rewarding.
+
+499
+00:25:13,614 --> 00:25:17,315
+And I think actually, yeah, you
+know there is a certain amount
+
+500
+00:25:17,355 --> 00:25:20,363
+if you're a creative person, you
+want to do rewarding things,
+
+501
+00:25:20,864 --> 00:25:24,790
+and he found this funny little
+podcast to be quite a rewarding
+
+502
+00:25:24,871 --> 00:25:30,224
+thing to do, but of course, that
+all of a sudden gets into
+
+503
+00:25:30,465 --> 00:25:33,892
+trouble with you know, all
+manner of exciting issues.
+
+504
+00:25:33,892 --> 00:25:38,709
+So, yeah, so you can kind of
+see his point really, but yeah,
+
+505
+00:25:39,290 --> 00:25:40,954
+it's an interesting place.
+
+506
+00:25:41,276 --> 00:25:46,021
+Sam Sethi: Interesting place
+Moving on Middle East and Africa
+
+507
+00:25:46,021 --> 00:25:46,021
+.
+
+508
+00:25:46,021 --> 00:25:50,243
+Podio is a Dubai-based company
+that recently announced the
+
+509
+00:25:50,284 --> 00:25:52,806
+completion of 5.4 million of
+funding.
+
+510
+00:25:52,806 --> 00:25:53,925
+Congratulations to them.
+
+511
+00:25:53,925 --> 00:25:58,949
+Their CEO, Stefano, talks about
+their plans to invest in their
+
+512
+00:25:58,989 --> 00:26:02,951
+global expansion and grow their
+AI capabilities, and I was
+
+513
+00:26:03,050 --> 00:26:05,873
+interested to find out more
+about what they were going to do
+
+514
+00:26:05,873 --> 00:26:05,873
+.
+
+515
+00:26:05,873 --> 00:26:11,236
+He also discusses two exciting
+new announcements, James, so I
+
+516
+00:26:11,276 --> 00:26:12,256
+thought let's kick off.
+
+517
+00:26:12,256 --> 00:26:16,198
+I started off by asking Stefano
+who or what is Podio?
+
+518
+00:26:23,299 --> 00:26:23,401
+Stefano Fallaha: Podio.
+
+519
+00:26:23,401 --> 00:26:24,869
+We started a couple of years
+back with the aim of amplifying
+
+520
+00:26:24,890 --> 00:26:26,178
+the region's voices, because we
+always felt that the Middle East
+
+521
+00:26:26,178 --> 00:26:29,711
+and North Africa region, and
+specifically the Arabic culture,
+
+522
+00:26:29,711 --> 00:26:33,501
+is always lacked in terms of
+global visibility on a global
+
+523
+00:26:33,521 --> 00:26:37,190
+media scale, and so we always
+wanted to sort of crack that
+
+524
+00:26:37,269 --> 00:26:40,763
+medium and help people with
+stories get their stories out
+
+525
+00:26:40,784 --> 00:26:40,963
+there.
+
+526
+00:26:40,963 --> 00:26:44,951
+And podcasting, as we both know
+, it is one of the most powerful
+
+527
+00:26:44,951 --> 00:26:47,886
+ways to get our stories and our
+voices heard.
+
+528
+00:26:47,886 --> 00:26:52,300
+And so we started by looking at
+the different challenges in the
+
+529
+00:26:52,300 --> 00:26:52,721
+market.
+
+530
+00:26:52,721 --> 00:26:56,009
+Obviously, first challenge was
+supply, which is the content
+
+531
+00:26:56,029 --> 00:27:01,229
+creator part dived into what can
+we do to help creators sort of
+
+532
+00:27:01,289 --> 00:27:02,992
+simplify their process to create
+?
+
+533
+00:27:02,992 --> 00:27:07,269
+So we localized the end-to-end
+tools for recording production,
+
+534
+00:27:07,328 --> 00:27:09,953
+post-production, distribution
+and monetization.
+
+535
+00:27:09,953 --> 00:27:14,111
+And so, if we look at the
+numbers, before we entered the
+
+536
+00:27:14,151 --> 00:27:17,968
+market we were probably at less
+than 2,000 podcasts in Arabic
+
+537
+00:27:18,127 --> 00:27:19,913
+across the entire Middle East
+and North Africa.
+
+538
+00:27:19,913 --> 00:27:24,728
+And the way we tried and
+started going after that market
+
+539
+00:27:24,827 --> 00:27:27,393
+was looking at the real
+challenges and really the gaps
+
+540
+00:27:27,553 --> 00:27:31,065
+in that market, and we started
+building tools that very
+
+541
+00:27:31,125 --> 00:27:34,952
+localized tools as well, to help
+creators get their podcasts up
+
+542
+00:27:35,012 --> 00:27:38,904
+and running, and that number has
+skyrocketed to tens of
+
+543
+00:27:38,944 --> 00:27:41,368
+thousands of creators over the
+last couple of years.
+
+544
+00:27:41,368 --> 00:27:45,255
+So that's something that we
+keep on doubling down on,
+
+545
+00:27:45,359 --> 00:27:49,692
+because we believe that this is
+just the start of the journey of
+
+546
+00:27:49,692 --> 00:27:51,865
+amplifying voices out of the
+MENA region.
+
+547
+00:27:51,865 --> 00:27:55,843
+And so, if we look at the
+different gaps, supply was a gap
+
+548
+00:27:55,843 --> 00:27:58,228
+, demand was also another gap,
+and then, obviously,
+
+549
+00:27:58,268 --> 00:28:01,102
+monetization and revenue is also
+the third gap, and so we look
+
+550
+00:28:01,142 --> 00:28:03,919
+at it as a trifecta that keeps
+on continuously improving itself
+
+551
+00:28:03,919 --> 00:28:04,605
+, and the beauty in the model or
+the and so we look at it as a
+
+552
+00:28:04,557 --> 00:28:05,209
+trifecta that keeps on
+continuously improving itself,
+
+553
+00:28:05,559 --> 00:28:09,148
+and the beauty in the model or
+the platform that we built was
+
+554
+00:28:09,209 --> 00:28:10,972
+that they all feed into each
+other.
+
+555
+00:28:10,972 --> 00:28:15,009
+So, really, network effects
+have a big play or a big role in
+
+556
+00:28:15,009 --> 00:28:20,184
+scaling organically a market,
+specifically when we localize
+
+557
+00:28:20,566 --> 00:28:27,040
+the entire platform to be very
+culturally relevant, the entire
+
+558
+00:28:27,060 --> 00:28:27,902
+platform to be very culturally
+relevant.
+
+559
+00:28:27,922 --> 00:28:28,784
+So a bit of context as well on
+the region.
+
+560
+00:28:28,784 --> 00:28:31,209
+So the region is one language,
+which is Arabic, but really
+
+561
+00:28:31,269 --> 00:28:34,542
+divided into sub dialects, and
+so you have probably more than
+
+562
+00:28:34,603 --> 00:28:37,859
+20 different dialects across
+different countries, and so it's
+
+563
+00:28:37,859 --> 00:28:41,625
+as if we're operating in 20
+different markets, because Saudi
+
+564
+00:28:41,625 --> 00:28:46,974
+creators don't listen to the
+same content as Egypt audiences.
+
+565
+00:28:46,974 --> 00:28:52,142
+And then the UAE is also a very
+cosmopolitan country, so you
+
+566
+00:28:52,221 --> 00:28:55,971
+also have these different
+dialectical changes that we need
+
+567
+00:28:55,971 --> 00:28:56,593
+to adapt to.
+
+568
+00:28:56,593 --> 00:28:58,987
+You also have the different
+dialects that we need to
+
+569
+00:28:59,048 --> 00:29:03,483
+localize for, and so the key
+components or the key areas
+
+570
+00:29:03,544 --> 00:29:08,128
+we're really optimized for was
+hyperlocality when it comes to
+
+571
+00:29:08,410 --> 00:29:11,512
+the product, but also when it
+comes to the content, and making
+
+572
+00:29:11,512 --> 00:29:15,218
+sure that once the supply is up
+and ready, then the demand is
+
+573
+00:29:15,298 --> 00:29:18,942
+also localized to the different
+channels, and so obviously we do
+
+574
+00:29:18,942 --> 00:29:22,189
+distribute and creators
+obviously come in the platform
+
+575
+00:29:22,388 --> 00:29:23,530
+upload or record.
+
+576
+00:29:23,530 --> 00:29:25,654
+One click reaches all the
+platforms.
+
+577
+00:29:25,759 --> 00:29:29,580
+So Apple, spotify, all the
+typical streaming apps, but also
+
+578
+00:29:29,580 --> 00:29:32,567
+we went above and beyond that
+and started plugging in with
+
+579
+00:29:32,626 --> 00:29:36,782
+channels where consumers
+typically listen on, and in this
+
+580
+00:29:36,782 --> 00:29:40,695
+region, radio was predominantly
+the main platform where people
+
+581
+00:29:40,736 --> 00:29:41,740
+consumed audio content.
+
+582
+00:29:42,261 --> 00:29:44,528
+So that was one area where we
+started plugging in.
+
+583
+00:29:44,528 --> 00:29:47,928
+These integrations helped
+creators maximize their reach,
+
+584
+00:29:48,000 --> 00:29:51,648
+but also improved the content,
+or the curated content on these
+
+585
+00:29:51,910 --> 00:29:52,832
+off-peak hours.
+
+586
+00:29:52,832 --> 00:29:56,156
+Another side of the story as
+well is we started looking at
+
+587
+00:29:56,238 --> 00:30:00,241
+channels where we can integrate
+audio on the go and help
+
+588
+00:30:00,522 --> 00:30:03,490
+commuters specifically consume
+podcasts.
+
+589
+00:30:03,490 --> 00:30:06,368
+So we plugged in with the RTA,
+which is the Road and
+
+590
+00:30:06,400 --> 00:30:10,229
+Transportation Authority in
+Dubai, which operates Hala Taxis
+
+591
+00:30:10,229 --> 00:30:14,023
+, and so we partnered with the
+OEM, which is Binary Media, and
+
+592
+00:30:14,384 --> 00:30:17,010
+creators just upload or
+distribute the same way,
+
+593
+00:30:17,050 --> 00:30:18,820
+distribute on audio platforms.
+
+594
+00:30:18,820 --> 00:30:23,089
+They could also reach all these
+avenues that we have integrated
+
+595
+00:30:23,089 --> 00:30:25,114
+and implemented directly into
+the platform.
+
+596
+00:30:25,114 --> 00:30:27,625
+And so, from a macro
+perspective, if you look at it,
+
+597
+00:30:27,986 --> 00:30:30,721
+we became sort of that
+infrastructure or the pipes of
+
+598
+00:30:30,740 --> 00:30:34,489
+the industry, helping creators
+simplify their production,
+
+599
+00:30:35,431 --> 00:30:38,364
+maximize their reach and
+monetize through different
+
+600
+00:30:38,463 --> 00:30:40,570
+avenues which I believe we'll
+get into in a bit.
+
+601
+00:30:41,180 --> 00:30:42,364
+Sam Sethi: Well, let's get to it
+now.
+
+602
+00:30:42,364 --> 00:30:44,412
+What is the monetization
+strategy?
+
+603
+00:30:44,412 --> 00:30:47,682
+So, is it traditional DAI?
+
+604
+00:30:47,682 --> 00:30:48,903
+Is it host-read?
+
+605
+00:30:48,903 --> 00:30:51,630
+Is it other forms of
+monetization?
+
+606
+00:30:51,630 --> 00:30:52,111
+Tell me more.
+
+607
+00:30:52,511 --> 00:30:55,163
+Stefano Fallaha: So they are the
+typical forms of monetization
+
+608
+00:30:55,203 --> 00:30:59,192
+so programmatic, direct
+sponsorship, host-read, branded
+
+609
+00:30:59,252 --> 00:31:02,746
+or white label production, so
+really not very different than
+
+610
+00:31:03,046 --> 00:31:05,211
+the typical monetization schemes
+.
+
+611
+00:31:05,832 --> 00:31:09,585
+Also, something that we're
+definitely getting into and is
+
+612
+00:31:09,986 --> 00:31:13,594
+tipping and donation and gifting
+, so really similarities with
+
+613
+00:31:13,619 --> 00:31:16,728
+the different social platforms
+that are available, which I
+
+614
+00:31:16,768 --> 00:31:19,182
+believe is something that, sam,
+you know with TrueFans, you're
+
+615
+00:31:19,201 --> 00:31:21,789
+also an expert at and it's
+definitely something where you
+
+616
+00:31:21,829 --> 00:31:22,411
+see value.
+
+617
+00:31:22,411 --> 00:31:26,862
+So that is, we're always going
+to help creators maximize their
+
+618
+00:31:26,882 --> 00:31:32,173
+revenue, from maximizing fill
+rates to simplifying the brand
+
+619
+00:31:32,333 --> 00:31:35,256
+or the agency connections with
+the creators through a
+
+620
+00:31:35,296 --> 00:31:39,279
+marketplace or even through the
+creator economy or Patreon model
+
+621
+00:31:39,279 --> 00:31:39,279
+.
+
+622
+00:31:39,279 --> 00:31:41,669
+That is also applicable to any
+form of content.
+
+623
+00:31:41,669 --> 00:31:44,363
+If we also look at podcasting,
+we always say it's one of the
+
+624
+00:31:44,423 --> 00:31:48,976
+most engaging, intimate medium,
+but reality is the engagement
+
+625
+00:31:49,017 --> 00:31:51,021
+between the creators and the
+listeners is still not there.
+
+626
+00:31:51,021 --> 00:31:55,751
+It's not on par with the claim
+at which the industry or which
+
+627
+00:31:55,771 --> 00:31:58,848
+reality of how consumption
+happens, and so that's something
+
+628
+00:31:58,848 --> 00:32:01,638
+where we see is a big
+opportunity and something to
+
+629
+00:32:01,679 --> 00:32:05,029
+double down on which really gets
+us excited, because that's
+
+630
+00:32:05,069 --> 00:32:07,306
+really part of the trifecta
+that's just going to
+
+631
+00:32:07,346 --> 00:32:09,050
+continuously get better and
+better over time.
+
+632
+00:32:09,839 --> 00:32:14,269
+Sam Sethi: So in the front end
+is there a Podio app that people
+
+633
+00:32:14,269 --> 00:32:15,510
+are downloading as well.
+
+634
+00:32:15,510 --> 00:32:19,166
+Because I think when I look at
+what you're doing, I look at
+
+635
+00:32:19,448 --> 00:32:23,582
+Podimo out of Denmark and I see
+so many similarities because
+
+636
+00:32:24,022 --> 00:32:26,402
+they've created their own app,
+they've created their own
+
+637
+00:32:26,522 --> 00:32:29,530
+content and, again, maybe that's
+something you might look to in
+
+638
+00:32:29,550 --> 00:32:30,461
+the future as well.
+
+639
+00:32:30,461 --> 00:32:35,310
+They've raised a ton of money
+and they are looking at creating
+
+640
+00:32:35,310 --> 00:32:37,740
+regional studios for content.
+
+641
+00:32:37,740 --> 00:32:44,451
+So their strategy is exclusive
+on-platform subscription, less
+
+642
+00:32:44,653 --> 00:32:49,460
+in the advertising play and then
+freemium out to the end points,
+
+643
+00:32:49,460 --> 00:32:53,467
+maybe a week or two weeks later
+with advertising supported to
+
+644
+00:32:53,527 --> 00:32:54,611
+raise revenue around that.
+
+645
+00:32:54,611 --> 00:33:00,840
+So do you see that Podio will
+eventually get into creating and
+
+646
+00:33:00,840 --> 00:33:04,740
+being a creator platform not
+just helping the creator, but
+
+647
+00:33:04,881 --> 00:33:06,761
+actually creating your own
+content?
+
+648
+00:33:07,384 --> 00:33:09,589
+Stefano Fallaha: So that's a
+very good question, sam.
+
+649
+00:33:09,589 --> 00:33:13,421
+Our core ethos is we are not
+producers and we are not a
+
+650
+00:33:13,461 --> 00:33:14,182
+production house.
+
+651
+00:33:14,182 --> 00:33:18,872
+We are an independent,
+sovereign tech podcast platform,
+
+652
+00:33:18,872 --> 00:33:23,007
+and that means that we do not
+get into the production of
+
+653
+00:33:23,047 --> 00:33:23,548
+podcasts.
+
+654
+00:33:23,548 --> 00:33:26,760
+We get into the enablement of
+creators or podcasters.
+
+655
+00:33:26,760 --> 00:33:32,211
+We do have our own Podio app,
+which is one channel at which we
+
+656
+00:33:32,211 --> 00:33:36,546
+distribute the podcast to, but
+we are distribution first and
+
+657
+00:33:36,605 --> 00:33:40,453
+not destination, and so that
+means that we do not care to
+
+658
+00:33:40,519 --> 00:33:42,767
+consolidate audiences in one
+place.
+
+659
+00:33:42,767 --> 00:33:47,722
+The same way, spotify wants to
+consolidate podcast audiences by
+
+660
+00:33:47,722 --> 00:33:50,954
+doing all these exclusive deals
+or Podimo consolidating as well
+
+661
+00:33:50,954 --> 00:33:54,984
+, or acquiring pieces of content
+to put them on the Podimo app
+
+662
+00:33:55,045 --> 00:33:55,246
+right.
+
+663
+00:33:55,807 --> 00:33:57,651
+Each one has its own strategy.
+
+664
+00:33:57,651 --> 00:34:00,964
+What we've seen, according to
+our experience and very
+
+665
+00:34:01,005 --> 00:34:04,996
+localized experience in the
+market, that is something that
+
+666
+00:34:05,356 --> 00:34:09,666
+is not only challenging to do,
+but comparables with music, for
+
+667
+00:34:09,726 --> 00:34:13,463
+instance, where people typically
+pay for music in the region.
+
+668
+00:34:13,463 --> 00:34:17,135
+This is a region where people
+tend to not pay for content in
+
+669
+00:34:17,175 --> 00:34:17,516
+general.
+
+670
+00:34:17,516 --> 00:34:20,623
+That behavior is changing with
+the likes of Shahid, which is
+
+671
+00:34:21,043 --> 00:34:25,952
+the number one streaming VOD
+platform in the region, and I
+
+672
+00:34:26,032 --> 00:34:29,898
+believe that the alternative to
+that is always going to be
+
+673
+00:34:30,039 --> 00:34:32,606
+giving the opportunity for the
+audience to decide for
+
+674
+00:34:32,626 --> 00:34:33,068
+themselves.
+
+675
+00:34:33,068 --> 00:34:37,769
+Here's a great piece of content
+I want to donate or I want to
+
+676
+00:34:37,951 --> 00:34:38,512
+support it.
+
+677
+00:34:38,512 --> 00:34:42,088
+I can support it, but it
+doesn't mean I'm going to get a
+
+678
+00:34:42,148 --> 00:34:45,896
+paywall or I'm going to get a
+walled content, even for some
+
+679
+00:34:45,956 --> 00:34:46,320
+duration.
+
+680
+00:34:46,679 --> 00:34:51,126
+And that also goes to reinforce
+our mission as a platform which
+
+681
+00:34:51,327 --> 00:34:55,373
+is continuously helping creators
+get more audiences, bigger
+
+682
+00:34:55,474 --> 00:34:56,715
+reach and more revenue.
+
+683
+00:34:56,715 --> 00:35:00,206
+And the beauty in our business
+model is that it is aligned with
+
+684
+00:35:00,206 --> 00:35:03,050
+more reach, because the more we
+help creators maximize their
+
+685
+00:35:03,090 --> 00:35:06,766
+reach through radios, taxis,
+airlines, different integrations
+
+686
+00:35:06,766 --> 00:35:09,539
+that we've done the more we
+help them monetize, the more
+
+687
+00:35:09,579 --> 00:35:10,322
+everyone makes money.
+
+688
+00:35:10,322 --> 00:35:14,494
+And so I believe that is a
+continuously reinforcing the
+
+689
+00:35:14,635 --> 00:35:18,525
+open podcast ecosystem and
+continuously really going after
+
+690
+00:35:18,565 --> 00:35:20,490
+what creators want, which is
+more reach and more money.
+
+691
+00:35:20,490 --> 00:35:24,393
+And so that is what Podio
+really stands for, and we did
+
+692
+00:35:24,554 --> 00:35:28,525
+start out of the MENA region,
+but we have and we've already
+
+693
+00:35:28,585 --> 00:35:29,929
+started our global expansion.
+
+694
+00:35:30,489 --> 00:35:30,730
+Sam Sethi: Nice.
+
+695
+00:35:30,730 --> 00:35:34,844
+Now, one of the other things
+that to mind is the Indian
+
+696
+00:35:34,905 --> 00:35:35,266
+market.
+
+697
+00:35:35,266 --> 00:35:39,293
+When I interviewed Gautam
+Rajanand, with local dialects
+
+698
+00:35:40,001 --> 00:35:46,173
+and with local platforms were
+dominating the market space.
+
+699
+00:35:46,173 --> 00:35:50,902
+So you had Ghana and a few
+other platforms, but then along
+
+700
+00:35:51,003 --> 00:35:54,813
+came Spotify, then along came
+YouTube, then along came Amazon
+
+701
+00:35:55,380 --> 00:35:59,570
+and they seem to be dominating
+as the platforms of distribution
+
+702
+00:35:59,570 --> 00:36:01,052
+endpoint consumption.
+
+703
+00:36:01,052 --> 00:36:07,371
+So within the MENA region, do
+you have a footprint of Spotify,
+
+704
+00:36:07,371 --> 00:36:13,048
+apple and YouTube yet, or is it
+local content points that are
+
+705
+00:36:13,110 --> 00:36:13,851
+dominating now?
+
+706
+00:36:13,851 --> 00:36:17,005
+And if they are, do you see
+them remaining as a dominant
+
+707
+00:36:17,025 --> 00:36:17,327
+player?
+
+708
+00:36:17,849 --> 00:36:20,559
+Stefano Fallaha: So the region
+is pretty much diversified in
+
+709
+00:36:20,579 --> 00:36:21,443
+terms of consumption.
+
+710
+00:36:21,443 --> 00:36:24,878
+So Apple podcast is still
+predominantly the consumption
+
+711
+00:36:24,898 --> 00:36:26,304
+platform on the audio side.
+
+712
+00:36:26,304 --> 00:36:30,478
+On the video side it is YouTube
+, and when it comes to more
+
+713
+00:36:30,559 --> 00:36:33,847
+localized play, I mean, the
+Podio app has significant
+
+714
+00:36:33,907 --> 00:36:35,490
+footprint on the demand side as
+well.
+
+715
+00:36:35,490 --> 00:36:38,686
+But it also acts as a companion
+app for creators, and so
+
+716
+00:36:38,706 --> 00:36:41,420
+creators can also record on the
+go what they do is.
+
+717
+00:36:41,420 --> 00:36:43,646
+They just open up their phone,
+they send the link to their
+
+718
+00:36:43,706 --> 00:36:44,668
+friend or their guest.
+
+719
+00:36:44,668 --> 00:36:47,273
+We could have both done that
+interview on the Podio app, for
+
+720
+00:36:47,333 --> 00:36:54,822
+instance, and from the Podio app
+you could either click and
+
+721
+00:36:54,842 --> 00:36:56,106
+distribute everywhere or you
+could become a listener, and so
+
+722
+00:36:56,186 --> 00:36:58,512
+from that point it acts on both
+supply and demand, which
+
+723
+00:36:58,733 --> 00:37:01,445
+creators and listeners really
+see value in because they're
+
+724
+00:37:01,465 --> 00:37:03,090
+building on their own
+communities.
+
+725
+00:37:03,090 --> 00:37:09,224
+But again, to us it is another
+channel that is really growing
+
+726
+00:37:09,304 --> 00:37:13,893
+organically because it is a very
+localized podcast app to listen
+
+727
+00:37:13,893 --> 00:37:14,054
+to.
+
+728
+00:37:14,760 --> 00:37:18,588
+Sam Sethi: But we do not want to
+consolidate audiences on that
+
+729
+00:37:19,048 --> 00:37:23,182
+app just because our core
+business model scales as we help
+
+730
+00:37:23,182 --> 00:37:27,233
+creators get more reach now,
+given that localization of
+
+731
+00:37:27,340 --> 00:37:31,092
+language is one of the critical
+pillars of what you're doing, do
+
+732
+00:37:31,092 --> 00:37:34,884
+you think you will support
+something like the alternative
+
+733
+00:37:34,943 --> 00:37:37,750
+enclosure and language
+translation?
+
+734
+00:37:37,750 --> 00:37:42,467
+So one of the things I think
+the podcast world needs to do.
+
+735
+00:37:42,467 --> 00:37:46,822
+I, mr Beast, recently said it
+on another podcast 15% of the
+
+736
+00:37:46,862 --> 00:37:50,891
+world speaks English, the rest
+of the world doesn't, and he's
+
+737
+00:37:50,931 --> 00:37:54,304
+very keen on getting language
+translation and audio dubbing
+
+738
+00:37:54,625 --> 00:37:58,619
+into his videos because he gets
+the extended reach that he wants
+
+739
+00:37:58,619 --> 00:37:58,619
+.
+
+740
+00:37:58,619 --> 00:38:03,148
+So if you want to extend the
+reach of the Arabic stories, are
+
+741
+00:38:03,148 --> 00:38:06,675
+you going to extend that to
+translating them into English so
+
+742
+00:38:06,675 --> 00:38:10,648
+that dumb people like me can
+listen to them, because I don't
+
+743
+00:38:10,688 --> 00:38:11,269
+speak Arabic?
+
+744
+00:38:11,650 --> 00:38:12,170
+Stefano Fallaha: Definitely.
+
+745
+00:38:12,452 --> 00:38:16,606
+That is all integrated into the
+Podio Creator product, which is
+
+746
+00:38:16,666 --> 00:38:21,681
+our web app, and so we have
+add-ons as well, where you can
+
+747
+00:38:21,963 --> 00:38:26,853
+click or add to cart, either dub
+the podcast or your episode to
+
+748
+00:38:26,873 --> 00:38:27,742
+a different language.
+
+749
+00:38:27,903 --> 00:38:31,557
+And now we're getting into the
+localized dialects and so if
+
+750
+00:38:31,577 --> 00:38:35,072
+you're a creator from Saudi
+Arabia and your audience is
+
+751
+00:38:35,132 --> 00:38:37,842
+predominantly in Saudi Arabia,
+but you also want to unlock the
+
+752
+00:38:37,882 --> 00:38:41,231
+Egyptian market and the Lebanese
+market and the Jordanian market
+
+753
+00:38:41,231 --> 00:38:45,030
+, then you would be able to dub
+your entire podcast within the
+
+754
+00:38:45,090 --> 00:38:48,005
+different localized sub-Arabic
+dialects.
+
+755
+00:38:48,606 --> 00:38:51,833
+Obviously, that gives us a big
+advantage because reality is,
+
+756
+00:38:52,782 --> 00:38:56,230
+90% plus of the supplier of
+podcasts in Arabic are hosted
+
+757
+00:38:56,289 --> 00:38:59,603
+and distributed through Podio,
+which means that the amount of
+
+758
+00:38:59,664 --> 00:39:03,231
+localization and inputs that
+we're generating really help
+
+759
+00:39:03,271 --> 00:39:08,601
+creators get these localized
+versions of their main Arabic
+
+760
+00:39:08,641 --> 00:39:11,067
+podcast to tap into the
+sub-dialects.
+
+761
+00:39:11,067 --> 00:39:15,681
+And that also means that, let's
+say, creators or podcasters in
+
+762
+00:39:16,262 --> 00:39:21,027
+markets that have lower CPMs in
+the region can localize or dub
+
+763
+00:39:21,088 --> 00:39:25,693
+their piece of content and get
+it into a higher CPM market like
+
+764
+00:39:25,693 --> 00:39:30,643
+Saudi Arabia or the UAE or
+Qatar, and that also helps them
+
+765
+00:39:30,784 --> 00:39:34,353
+unlock higher CPMs from a
+programmatic perspective or even
+
+766
+00:39:34,353 --> 00:39:37,489
+from a direct sponsorship,
+post-read perspective with the
+
+767
+00:39:37,528 --> 00:39:38,371
+same piece of content.
+
+768
+00:39:38,371 --> 00:39:42,188
+So definitely that is all
+streamlined as well through our
+
+769
+00:39:42,228 --> 00:39:45,784
+web app in the form of add-ons,
+so usage-based add-ons.
+
+770
+00:39:46,266 --> 00:39:49,369
+Sam Sethi: Okay, and who's the
+number one podcaster in the
+
+771
+00:39:49,389 --> 00:39:49,588
+region?
+
+772
+00:39:49,588 --> 00:39:51,063
+Please don't tell me it's Joe
+Rogan.
+
+773
+00:39:51,063 --> 00:39:52,326
+Please tell me.
+
+774
+00:39:52,326 --> 00:39:58,349
+No Good, thank God Right, so is
+it local language creators.
+
+775
+00:39:59,181 --> 00:40:00,559
+Stefano Fallaha: It is a Saudi
+creator.
+
+776
+00:40:00,559 --> 00:40:01,943
+His name is.
+
+777
+00:40:01,943 --> 00:40:03,610
+It's called Sawalif Tariq.
+
+778
+00:40:03,610 --> 00:40:07,561
+He's a big YouTuber as well, so
+this is where you see the merge
+
+779
+00:40:07,561 --> 00:40:11,570
+between audience growth on
+YouTube, and that consequently
+
+780
+00:40:11,610 --> 00:40:14,164
+means he's the number one
+podcast across every single top
+
+781
+00:40:14,184 --> 00:40:16,228
+chart, mainly in the GCC area.
+
+782
+00:40:16,228 --> 00:40:17,893
+So it is not Joe Rogan.
+
+783
+00:40:18,719 --> 00:40:18,940
+Sam Sethi: Good.
+
+784
+00:40:18,940 --> 00:40:22,891
+And in terms of the content
+categories then, what are the
+
+785
+00:40:22,972 --> 00:40:24,396
+dominant content categories?
+
+786
+00:40:24,396 --> 00:40:29,643
+I mean, is it crime, thriller,
+comedy, religion, a sport
+
+787
+00:40:30,164 --> 00:40:30,826
+technology?
+
+788
+00:40:30,826 --> 00:40:33,969
+What's dominating the listening
+behavior out there?
+
+789
+00:40:35,411 --> 00:40:38,112
+Stefano Fallaha: So true crime
+is actually Sawal of Tariq, so
+
+790
+00:40:38,132 --> 00:40:41,695
+he's the number one podcast in
+the DCC, but it's not only true
+
+791
+00:40:41,735 --> 00:40:44,677
+crime, it's also a mix of
+cultural or personal journals.
+
+792
+00:40:44,677 --> 00:40:47,438
+So this is where the two
+categories really come together.
+
+793
+00:40:47,438 --> 00:40:52,922
+The next one in line is, I
+believe, a business podcast, so
+
+794
+00:40:52,961 --> 00:40:57,244
+that is more related to
+interviews and technology and
+
+795
+00:40:57,284 --> 00:41:01,427
+then comedy, naturally, so these
+always shuffle between the top
+
+796
+00:41:01,447 --> 00:41:01,648
+10.
+
+797
+00:41:01,648 --> 00:41:08,704
+It is a very diversified market
+as well, so there's not one or
+
+798
+00:41:09,045 --> 00:41:12,711
+two podcasts that you know
+continuously challenge each
+
+799
+00:41:12,791 --> 00:41:13,012
+other.
+
+800
+00:41:13,012 --> 00:41:14,875
+It's really more of okay.
+
+801
+00:41:14,875 --> 00:41:16,476
+Here's a creator that we know.
+
+802
+00:41:16,476 --> 00:41:20,661
+What we're also noticing is
+that creators tend to want to
+
+803
+00:41:20,742 --> 00:41:23,306
+expand their scope of categories
+.
+
+804
+00:41:23,306 --> 00:41:26,974
+So there comes at the time
+where we had one creator where
+
+805
+00:41:27,394 --> 00:41:31,181
+they were doing only sports
+interviews with, specifically,
+
+806
+00:41:31,461 --> 00:41:34,552
+basketball interviews with
+basketball players, and then
+
+807
+00:41:34,592 --> 00:41:37,927
+they got to a point where they
+started expanding to different
+
+808
+00:41:38,228 --> 00:41:38,510
+sports.
+
+809
+00:41:38,510 --> 00:41:41,954
+So they started looking at
+soccer, they started looking at
+
+810
+00:41:42,295 --> 00:41:45,510
+different athletes in general,
+and that is common in the region
+
+811
+00:41:45,510 --> 00:41:45,510
+.
+
+812
+00:41:45,510 --> 00:41:48,460
+I'm not sure if you've seen
+that Sam in your markets.
+
+813
+00:41:49,510 --> 00:41:51,637
+Sam Sethi: Yeah, I think brand
+extension is coming out.
+
+814
+00:41:51,637 --> 00:41:55,099
+I mean, people are looking at
+trying to widen their reach.
+
+815
+00:41:55,099 --> 00:41:57,331
+So yeah, I can imagine I
+haven't looked at it
+
+816
+00:41:57,452 --> 00:42:00,036
+specifically but yeah, I think
+that would be a natural
+
+817
+00:42:00,077 --> 00:42:00,557
+extension.
+
+818
+00:42:00,557 --> 00:42:06,588
+Yeah, so, given that you've got
+the platform, you've got the
+
+819
+00:42:06,708 --> 00:42:10,376
+regional language support and
+you've got the monetization,
+
+820
+00:42:10,416 --> 00:42:15,735
+which is the critical part, you
+successfully raised 5.4 million
+
+821
+00:42:15,815 --> 00:42:16,677
+dollars last year.
+
+822
+00:42:16,677 --> 00:42:18,061
+Congratulations by the.
+
+823
+00:42:18,061 --> 00:42:21,150
+I know how hard that is, so
+what are you going to do with
+
+824
+00:42:21,170 --> 00:42:21,552
+all the money?
+
+825
+00:42:22,393 --> 00:42:25,121
+Stefano Fallaha: So, yeah,
+definitely it was a challenging,
+
+826
+00:42:25,121 --> 00:42:27,072
+obviously, time to raise.
+
+827
+00:42:27,072 --> 00:42:29,036
+So it was last year as well.
+
+828
+00:42:29,036 --> 00:42:33,172
+We started pre-AI hype, so that
+was even more challenging and
+
+829
+00:42:33,291 --> 00:42:36,440
+also, if you look at the
+regional market, we're also not
+
+830
+00:42:36,782 --> 00:42:39,889
+in very high liquidity market
+when it comes to fundraising.
+
+831
+00:42:39,889 --> 00:42:44,842
+But for us, we were able to
+raise that money because we
+
+832
+00:42:45,081 --> 00:42:49,356
+proved that our ecosystem makes
+sense at scale and we proved the
+
+833
+00:42:49,356 --> 00:42:54,172
+model in relatively one of the
+most complex languages when it
+
+834
+00:42:54,231 --> 00:42:58,679
+comes to dialects and when it
+comes to markets and so proving
+
+835
+00:42:58,739 --> 00:43:02,612
+that entire ecosystem model with
+a blueprint or playbook to
+
+836
+00:43:02,672 --> 00:43:05,539
+replicate across different
+global languages.
+
+837
+00:43:05,539 --> 00:43:07,342
+So you've mentioned 15% English
+.
+
+838
+00:43:07,342 --> 00:43:11,782
+Then we're looking at the 85%
+when it comes to global
+
+839
+00:43:11,822 --> 00:43:17,835
+languages and we are definitely
+globalizing that product across
+
+840
+00:43:17,856 --> 00:43:19,458
+the top 10 languages in the
+world.
+
+841
+00:43:19,458 --> 00:43:25,358
+And that is just to reinforce
+our mission, which is looking at
+
+842
+00:43:25,358 --> 00:43:29,873
+the stories and the voices from
+these underrepresented markets
+
+843
+00:43:30,454 --> 00:43:34,463
+or underrepresented or repressed
+stories and voices across the
+
+844
+00:43:34,483 --> 00:43:37,574
+world and help them reach larger
+and global audiences.
+
+845
+00:43:37,574 --> 00:43:41,099
+And so there's really a lot of
+cross distribution that's
+
+846
+00:43:41,139 --> 00:43:41,559
+happening.
+
+847
+00:43:41,559 --> 00:43:45,125
+The more we can improve the
+localization, the more we help
+
+848
+00:43:45,210 --> 00:43:47,074
+these creators reach larger
+audiences.
+
+849
+00:43:47,996 --> 00:43:52,023
+The fund it was led by Orasea
+Capital, based out of the UAE.
+
+850
+00:43:52,023 --> 00:43:56,115
+We have participation from
+Iptikar Fund, which is a
+
+851
+00:43:56,155 --> 00:43:56,978
+Palestinian fund.
+
+852
+00:43:56,978 --> 00:44:01,789
+We have participation as well
+from Cedar Mundi Ventures, from
+
+853
+00:44:01,831 --> 00:44:05,699
+Razor Capital, which are based
+out of the UK, and repeat
+
+854
+00:44:05,739 --> 00:44:10,735
+investors, and we also have a
+big roster of media execs based
+
+855
+00:44:10,876 --> 00:44:14,222
+out of the US, based out of
+Europe, that really believe that
+
+856
+00:44:14,222 --> 00:44:17,911
+we're looking at a massive
+market and the potential for the
+
+857
+00:44:17,911 --> 00:44:20,534
+time that's going to
+continuously grow with time is
+
+858
+00:44:20,574 --> 00:44:23,996
+just, you know, insurmountable
+in terms of potential for the
+
+859
+00:44:24,036 --> 00:44:25,938
+content world, creators and
+creators becoming content
+
+860
+00:44:25,998 --> 00:44:29,280
+companies, as opposed to sources
+or main media, mainstream
+
+861
+00:44:41,210 --> 00:44:44,298
+sources that are disseminating
+information the way they used to
+
+862
+00:44:44,298 --> 00:44:47,675
+disseminate information, and so
+that is also where the biggest
+
+863
+00:44:47,737 --> 00:44:51,389
+opportunity is, in my opinion,
+is transforming or enabling
+
+864
+00:44:51,550 --> 00:44:56,724
+podcasters to maximize their
+offerings in terms of reach, but
+
+865
+00:44:56,724 --> 00:45:00,333
+also in terms of monetization,
+and this is where lots of
+
+866
+00:45:00,434 --> 00:45:02,538
+cross-collaboration in the
+industry need to happen.
+
+867
+00:45:02,538 --> 00:45:07,755
+I'm really, really confident
+and optimistic about the podcast
+
+868
+00:45:07,755 --> 00:45:10,461
+industry in general and where
+we're heading, and I believe
+
+869
+00:45:10,501 --> 00:45:14,317
+that, as Podio, we're really
+building that infrastructure or
+
+870
+00:45:14,436 --> 00:45:15,077
+ecosystem.
+
+871
+00:45:15,157 --> 00:45:19,056
+And these lesser looked at
+markets because obviously
+
+872
+00:45:19,096 --> 00:45:21,831
+they're not profitable markets
+at the beginning.
+
+873
+00:45:21,831 --> 00:45:24,117
+You're not looking at high CPM
+markets.
+
+874
+00:45:24,117 --> 00:45:26,635
+You're looking at markets that
+don't have supply, that don't
+
+875
+00:45:26,675 --> 00:45:30,289
+have demand, and reality is we
+have that blueprint and playbook
+
+876
+00:45:30,289 --> 00:45:33,438
+to go into a market scale
+supply, scale demand, make that
+
+877
+00:45:33,498 --> 00:45:36,954
+market profitable, rinse and
+repeat, really doubling down on
+
+878
+00:45:36,974 --> 00:45:38,079
+the mission that we initially
+had.
+
+879
+00:45:38,929 --> 00:45:41,817
+Sam Sethi: Now let's touch on
+the two topics I really don't
+
+880
+00:45:41,918 --> 00:45:44,190
+want to touch on, but I know
+we're going to get asked.
+
+881
+00:45:44,190 --> 00:45:49,420
+So the first one is video and
+where is your heart and mind
+
+882
+00:45:49,740 --> 00:45:53,313
+with relation to video and
+distributing to YouTube?
+
+883
+00:45:54,255 --> 00:45:58,001
+Stefano Fallaha: Yeah, so that's
+the topic of the industry over
+
+884
+00:45:58,021 --> 00:45:58,943
+the last couple of months.
+
+885
+00:45:58,943 --> 00:46:01,849
+Reality is at the core.
+
+886
+00:46:01,849 --> 00:46:05,076
+Podcasts were always an audio
+first medium.
+
+887
+00:46:05,076 --> 00:46:10,509
+I think where that is heading
+is video is predominantly
+
+888
+00:46:10,809 --> 00:46:11,951
+winning in terms of reach.
+
+889
+00:46:11,951 --> 00:46:17,739
+Reality is youtube has probably
+or on the verge of cracking
+
+890
+00:46:17,800 --> 00:46:22,530
+that discoverability medium that
+podcast apps couldn't figure
+
+891
+00:46:22,630 --> 00:46:22,771
+out.
+
+892
+00:46:22,771 --> 00:46:29,862
+What I'm fearing is that the
+podcast has a community, and
+
+893
+00:46:29,902 --> 00:46:33,375
+that is when you went to listen
+to a podcast and you were
+
+894
+00:46:33,454 --> 00:46:37,003
+following or, part of that,
+subscribing to a community.
+
+895
+00:46:37,289 --> 00:46:40,030
+The way podcasts are being
+discovered on YouTube today are
+
+896
+00:46:40,150 --> 00:46:43,376
+typically through algorithms,
+which, in a way, is
+
+897
+00:46:43,657 --> 00:46:46,971
+counterintuitive to the core
+offering of the medium, which is
+
+898
+00:46:46,971 --> 00:46:47,853
+community first.
+
+899
+00:46:47,853 --> 00:46:53,204
+What we've seen, on the other
+hand, is that lots of audiences
+
+900
+00:46:53,344 --> 00:46:57,818
+are discovering the piece of
+content on YouTube or on other
+
+901
+00:46:57,858 --> 00:47:01,791
+channels, but they're not going
+to watch that 40, 50 minute
+
+902
+00:47:01,853 --> 00:47:02,253
+episode.
+
+903
+00:47:02,253 --> 00:47:05,722
+They're going to go and look
+for that podcast and subscribe
+
+904
+00:47:05,742 --> 00:47:07,954
+to it and listen to it on one of
+the audio platforms.
+
+905
+00:47:07,954 --> 00:47:11,590
+And so what we're building as
+well is sort of a mechanism to
+
+906
+00:47:11,650 --> 00:47:15,260
+help that transition, that
+transition from discovering the
+
+907
+00:47:15,300 --> 00:47:18,695
+piece of content on one of these
+channels and converting to
+
+908
+00:47:18,715 --> 00:47:22,800
+listen to it on an on-demand
+podcast app, and that, in a way,
+
+909
+00:47:22,800 --> 00:47:25,311
+is something that we've been
+relatively successful in doing,
+
+910
+00:47:25,371 --> 00:47:28,478
+because, when we look at our
+different distribution channels
+
+911
+00:47:28,980 --> 00:47:33,894
+on radios, on airlines, on
+gaming apps, on taxis we want to
+
+912
+00:47:33,894 --> 00:47:39,463
+help creators, help get them
+discovered and really convert
+
+913
+00:47:39,583 --> 00:47:43,233
+the audience that discovered
+that show to follow or subscribe
+
+914
+00:47:43,233 --> 00:47:46,440
+to that podcast, and so we've
+seen it work.
+
+915
+00:47:46,800 --> 00:47:50,574
+So I don't see it not working,
+even in the case of YouTube or
+
+916
+00:47:50,673 --> 00:47:51,757
+even in the case of video.
+
+917
+00:47:51,757 --> 00:47:56,855
+So that is where, personally, I
+think the industry is going to
+
+918
+00:47:56,914 --> 00:47:57,596
+move forward.
+
+919
+00:47:57,596 --> 00:48:02,431
+Video is going to have a big
+role in discoverability, but not
+
+920
+00:48:02,431 --> 00:48:07,826
+in consumption as a whole, and
+I also think it's generally a
+
+921
+00:48:07,945 --> 00:48:11,896
+good thing to uplift that entire
+podcast industry.
+
+922
+00:48:11,896 --> 00:48:15,969
+I'm optimistic about the way
+the industry is moving forward
+
+923
+00:48:16,311 --> 00:48:17,755
+and I don't see it as a threat.
+
+924
+00:48:17,755 --> 00:48:22,436
+I see it as a compliment or an
+amplifier to the medium itself.
+
+925
+00:48:23,360 --> 00:48:25,347
+Sam Sethi: Now, you said it
+right at the beginning of the
+
+926
+00:48:25,429 --> 00:48:30,139
+interview about radio being a
+major distribution network, and
+
+927
+00:48:31,081 --> 00:48:35,893
+one of my personal focuses in
+2025 is around live podcasting.
+
+928
+00:48:35,893 --> 00:48:38,581
+I think that's a massive
+opportunity.
+
+929
+00:48:38,581 --> 00:48:45,077
+I think when you think of radio
+and live radio, it's the
+
+930
+00:48:45,117 --> 00:48:47,021
+distribution over the network.
+
+931
+00:48:47,021 --> 00:48:51,652
+Now, a podcast that is live
+distributed over a podcast app
+
+932
+00:48:51,773 --> 00:48:55,842
+or through the live item tag is
+equally, in some people's mind,
+
+933
+00:48:55,862 --> 00:48:58,416
+just radio, because it's just
+that consumption in the
+
+934
+00:48:58,456 --> 00:48:58,958
+immediacy.
+
+935
+00:48:58,958 --> 00:49:08,237
+Are you planning to support
+something like the live item tag
+
+936
+00:49:08,237 --> 00:49:08,237
+?
+
+937
+00:49:08,237 --> 00:49:09,340
+Are you planning to support
+live capabilities for
+
+938
+00:49:09,360 --> 00:49:10,666
+broadcasting of your content
+creators?
+
+939
+00:49:12,291 --> 00:49:13,572
+Stefano Fallaha: Definitely, sam
+.
+
+940
+00:49:13,572 --> 00:49:18,460
+We stand for wherever and
+however creators can get
+
+941
+00:49:18,500 --> 00:49:20,744
+discovered and generate more
+revenue.
+
+942
+00:49:20,744 --> 00:49:25,920
+And if the live aspect is going
+to help with that and could be
+
+943
+00:49:25,980 --> 00:49:28,873
+with the tipping, could be with
+the gifting, then this is
+
+944
+00:49:28,914 --> 00:49:31,579
+definitely what we stand for and
+what we're going to do.
+
+945
+00:49:31,579 --> 00:49:36,795
+So the way we look at it is we
+believe in on demand audio first
+
+946
+00:49:36,795 --> 00:49:39,217
+, but that doesn't mean we're
+not going to support live audio
+
+947
+00:49:39,759 --> 00:49:43,963
+or video in general, just
+because it will help creators
+
+948
+00:49:44,344 --> 00:49:45,405
+get their word out there.
+
+949
+00:49:45,405 --> 00:49:50,494
+So this is our North Star and
+the how we're going to have to
+
+950
+00:49:50,554 --> 00:49:54,400
+navigate according to trends,
+according to how consumers are
+
+951
+00:49:54,460 --> 00:49:58,434
+behaving, how consumers are
+consuming, and we're just going
+
+952
+00:49:58,474 --> 00:49:59,880
+to be committed to that North
+Star.
+
+953
+00:49:59,880 --> 00:50:03,137
+And whatever route or whichever
+route we're going to have to
+
+954
+00:50:03,177 --> 00:50:07,034
+amend or adapt or even optimize
+for, then we stand for that
+
+955
+00:50:07,114 --> 00:50:12,050
+Because to us, just creators are
+our North Star and we're going
+
+956
+00:50:12,150 --> 00:50:15,318
+to help them reach and we're
+going to help them with
+
+957
+00:50:15,340 --> 00:50:15,981
+monetization.
+
+958
+00:50:16,809 --> 00:50:18,594
+Sam Sethi: Okay, we've kept it
+to last.
+
+959
+00:50:18,594 --> 00:50:20,679
+You have some exciting news.
+
+960
+00:50:20,679 --> 00:50:21,842
+Tell me more.
+
+961
+00:50:22,889 --> 00:50:25,320
+Stefano Fallaha: So some
+exciting news always related to
+
+962
+00:50:25,621 --> 00:50:27,989
+these two metrics, these two
+North Stars.
+
+963
+00:50:27,989 --> 00:50:33,938
+So we have signed with SMC,
+which is Saudi Media Company,
+
+964
+00:50:34,000 --> 00:50:43,170
+which is the largest ad rep in
+the GCC the largest ad rep in
+
+965
+00:50:43,231 --> 00:50:43,492
+the GCC.
+
+966
+00:50:43,492 --> 00:50:45,496
+So that is really exciting for
+us because that's a new chapter
+
+967
+00:50:45,516 --> 00:50:47,298
+in terms of maximizing
+monetization when it comes to
+
+968
+00:50:47,760 --> 00:50:51,233
+brands and agencies, connecting
+them with the relevant creators,
+
+969
+00:50:51,233 --> 00:50:54,402
+so programmatic sponsorship and
+creator economy in general.
+
+970
+00:50:54,402 --> 00:50:57,737
+So that's something that we're
+super excited for and really
+
+971
+00:50:57,757 --> 00:51:03,235
+kicking off that as of this
+month and it's all about forming
+
+972
+00:51:03,235 --> 00:51:07,844
+these partnerships to
+continuously reinforce our core
+
+973
+00:51:07,884 --> 00:51:08,445
+North Stars.
+
+974
+00:51:08,445 --> 00:51:12,958
+And we also have our newest
+joiner to the team, wee Fen
+
+975
+00:51:12,978 --> 00:51:15,184
+Thang, who joins us from TikTok.
+
+976
+00:51:15,184 --> 00:51:19,898
+Previously she was with Spotify
+and previously was with Google,
+
+977
+00:51:19,898 --> 00:51:24,360
+so sales manager for the three
+companies, and she's a really
+
+978
+00:51:24,400 --> 00:51:26,146
+big believer as well in
+podcasting.
+
+979
+00:51:26,146 --> 00:51:30,197
+And she joins us on this new
+chapter as well this month to
+
+980
+00:51:30,376 --> 00:51:32,682
+again double down on our North
+Stars.
+
+981
+00:51:33,289 --> 00:51:33,972
+Sam Sethi: Congratulations.
+
+982
+00:51:33,972 --> 00:51:35,074
+I'm really excited for you.
+
+983
+00:51:35,074 --> 00:51:37,360
+That's two big news stories
+there.
+
+984
+00:51:37,360 --> 00:51:41,391
+Now, with all of this in mind,
+with the new hire, with the new
+
+985
+00:51:41,592 --> 00:51:44,360
+advertising partnerships that
+you've got, I assume you'll be
+
+986
+00:51:44,420 --> 00:51:45,322
+raising more funding.
+
+987
+00:51:45,322 --> 00:51:47,733
+The overall goal then.
+
+988
+00:51:47,733 --> 00:51:51,041
+Where do you see yourselves in
+a year's time, if you can
+
+989
+00:51:51,101 --> 00:51:52,023
+extrapolate that out?
+
+990
+00:51:52,331 --> 00:51:52,650
+Stefano Fallaha: Sure.
+
+991
+00:51:52,751 --> 00:51:56,760
+So we see ourselves at a
+position where we really optim
+
+992
+00:51:56,842 --> 00:51:59,969
+optimized for the Middle East
+and North Africa market and
+
+993
+00:52:00,028 --> 00:52:04,117
+really maximized the potential
+when it comes to educating
+
+994
+00:52:04,277 --> 00:52:07,831
+brands and agencies on the
+importance of podcasting, the
+
+995
+00:52:07,851 --> 00:52:11,621
+high ROIs and ROAS that podcast
+advertising has.
+
+996
+00:52:11,902 --> 00:52:16,054
+And the beauty is that there is
+big appetite from big agencies
+
+997
+00:52:16,233 --> 00:52:19,420
+to really get into the medium,
+because the medium has really
+
+998
+00:52:19,521 --> 00:52:23,759
+proved over and over again that
+it is a medium that has high
+
+999
+00:52:23,798 --> 00:52:28,139
+retention, high engagement and
+high ROAS and it's on us as a
+
+1000
+00:52:28,179 --> 00:52:32,911
+platform and as an ecosystem or
+larger community of creators to
+
+1001
+00:52:32,992 --> 00:52:37,876
+make sure that that message is
+heard and budgets are maximized
+
+1002
+00:52:38,137 --> 00:52:39,541
+towards podcasting.
+
+1003
+00:52:39,541 --> 00:52:42,690
+So that is the roadmap,
+obviously for the next year and
+
+1004
+00:52:42,831 --> 00:52:46,173
+obviously doubling down on all
+the different languages that we
+
+1005
+00:52:46,213 --> 00:52:50,539
+mentioned and help just
+continuously optimize for our
+
+1006
+00:52:50,579 --> 00:52:54,304
+mission and just amplify more
+voices from different languages
+
+1007
+00:52:54,884 --> 00:52:56,666
+and stay true to our vision.
+
+1008
+00:52:56,666 --> 00:53:03,092
+And stay true to our vision,
+stay true to our ability to
+
+1009
+00:53:03,112 --> 00:53:04,476
+maximize and amplify the reach
+of creators and add in more
+
+1010
+00:53:04,516 --> 00:53:05,759
+distribution channels as well.
+
+1011
+00:53:05,759 --> 00:53:09,673
+So partnering with more
+partners, distribution partners
+
+1012
+00:53:09,715 --> 00:53:12,889
+and channels to help creators
+maximize their discoverability
+
+1013
+00:53:13,612 --> 00:53:17,800
+and obviously help them convert
+these newly acquired audiences
+
+1014
+00:53:18,001 --> 00:53:21,539
+into their own community of
+audiences and listeners.
+
+1015
+00:53:22,389 --> 00:53:22,731
+Sam Sethi: Nice Look.
+
+1016
+00:53:22,731 --> 00:53:24,233
+Congratulations, stefano.
+
+1017
+00:53:24,233 --> 00:53:28,202
+It's been a joy to watch your
+growth and your journey.
+
+1018
+00:53:28,202 --> 00:53:29,112
+I look forward to it.
+
+1019
+00:53:29,112 --> 00:53:31,139
+Are you going to be coming to
+the London podcast show?
+
+1020
+00:53:32,070 --> 00:53:33,132
+Stefano Fallaha: I am hoping to.
+
+1021
+00:53:33,132 --> 00:53:36,911
+It's just that schedule might
+interfere with something that or
+
+1022
+00:53:36,911 --> 00:53:39,548
+a previous commitment that I
+have in the region, but I'll
+
+1023
+00:53:39,588 --> 00:53:43,016
+hope to catch you there the last
+thing if someone wants to go
+
+1024
+00:53:43,338 --> 00:53:46,351
+and learn more about podio,
+wants to use it, where would
+
+1025
+00:53:46,371 --> 00:53:46,672
+they go?
+
+1026
+00:53:46,831 --> 00:53:48,635
+podioco, that's all.
+
+1027
+00:53:48,635 --> 00:53:51,762
+If they're creator or listener
+or an advertiser, they'll find
+
+1028
+00:53:51,849 --> 00:53:54,916
+everything on our platform, on
+our web app or, if you want to
+
+1029
+00:53:55,016 --> 00:54:00,101
+sort of also explore, creating
+tools on the go or listen to,
+
+1030
+00:54:00,483 --> 00:54:03,574
+obviously, the global library of
+podcasts and more localized or
+
+1031
+00:54:03,635 --> 00:54:06,681
+regional shows, and there's also
+the Podio app that they can
+
+1032
+00:54:06,769 --> 00:54:07,875
+download and listen on.
+
+1033
+00:54:08,538 --> 00:54:10,407
+Sam Sethi: I just had one last
+question that went through my
+
+1034
+00:54:10,447 --> 00:54:14,094
+head, I'm sorry, one about the
+diaspora, because clearly there
+
+1035
+00:54:14,155 --> 00:54:17,199
+is a massive Arabic diaspora
+that exists.
+
+1036
+00:54:17,199 --> 00:54:21,590
+Are you finding that that
+diaspora is also coming to Podio
+
+1037
+00:54:21,590 --> 00:54:21,590
+?
+
+1038
+00:54:21,590 --> 00:54:22,572
+As a customer?
+
+1039
+00:54:22,893 --> 00:54:26,061
+Stefano Fallaha: So the fourth
+market in terms of demand for us
+
+1040
+00:54:26,061 --> 00:54:31,257
+is actually the US, which is
+all Arab expats that strive to
+
+1041
+00:54:31,577 --> 00:54:35,052
+listen to localized stories, and
+so what we're sort of dubbed as
+
+1042
+00:54:35,052 --> 00:54:38,023
+as well in that diasporic
+community is that Podio is a
+
+1043
+00:54:38,063 --> 00:54:38,746
+cultural bridge.
+
+1044
+00:54:38,746 --> 00:54:42,394
+It's a cultural bridge between
+the region and between the
+
+1045
+00:54:42,494 --> 00:54:47,625
+expats that are sort of silenced
+or left out from what's
+
+1046
+00:54:47,690 --> 00:54:50,217
+happening on ground, from the
+stories that are happening on
+
+1047
+00:54:50,257 --> 00:54:53,152
+ground, and so that is something
+, as well, that we really sort
+
+1048
+00:54:53,193 --> 00:54:56,800
+of are proud of, and that's
+something that is going to be
+
+1049
+00:54:56,840 --> 00:55:00,659
+the core aspect of what is going
+to bring these global audiences
+
+1050
+00:55:00,659 --> 00:55:01,061
+together.
+
+1051
+00:55:01,061 --> 00:55:04,320
+Today, we're the cultural
+bridge for Arab expats.
+
+1052
+00:55:04,320 --> 00:55:07,858
+Tomorrow, we're the cultural
+bridge for the top 10 languages
+
+1053
+00:55:08,139 --> 00:55:09,302
+that we're adding to the
+platform.
+
+1054
+00:55:09,869 --> 00:55:12,217
+Sam Sethi: Nice, stefano, great
+to meet you, great to talk to
+
+1055
+00:55:12,239 --> 00:55:12,358
+you.
+
+1056
+00:55:12,358 --> 00:55:13,318
+Thank you so much.
+
+1057
+00:55:13,318 --> 00:55:14,309
+Speak to you soon, my friend.
+
+1058
+00:55:14,931 --> 00:55:17,699
+Announcer: The Pod News Weekly
+Review with Buzzsprout.
+
+1059
+00:55:17,699 --> 00:55:21,489
+Start podcasting, keep
+podcasting.
+
+1060
+00:55:21,630 --> 00:55:25,617
+James Cridland: Stefano from
+Podio in Dubai.
+
+1061
+00:55:25,617 --> 00:55:28,702
+I last saw him at the end of
+last year.
+
+1062
+00:55:28,702 --> 00:55:32,795
+Good to hear that he's made
+some good announcements there.
+
+1063
+00:55:32,795 --> 00:55:35,909
+Talking about announcements,
+you've got some more, haven't
+
+1064
+00:55:35,929 --> 00:55:36,210
+you here?
+
+1065
+00:55:36,731 --> 00:55:39,315
+Sam Sethi: Yeah, flight Story.
+
+1066
+00:55:39,315 --> 00:55:44,465
+Stephen Bartlett's company has
+made, they say, a critical hire.
+
+1067
+00:55:44,465 --> 00:55:47,699
+Somebody called Leon Farrell,
+who's joining them.
+
+1068
+00:55:47,699 --> 00:55:52,619
+He was at Warner Music Group
+and he drove revenue for Dua
+
+1069
+00:55:52,639 --> 00:55:54,563
+Lipa, muse, ed Sheeran and many
+more.
+
+1070
+00:55:54,563 --> 00:55:57,378
+It's interesting that it's a
+music hire.
+
+1071
+00:55:57,378 --> 00:55:59,998
+That's one of the things that I
+was interested in.
+
+1072
+00:56:00,552 --> 00:56:05,869
+But also he or Stephen has gone
+into a long sort of explanation
+
+1073
+00:56:06,193 --> 00:56:10,362
+about where he sees the market
+excuse me, where he sees the
+
+1074
+00:56:10,382 --> 00:56:10,663
+market.
+
+1075
+00:56:10,663 --> 00:56:15,693
+He's talked about the creator
+economy much more and he's
+
+1076
+00:56:15,733 --> 00:56:19,867
+talking about how, in phase one,
+influencers were an ad space.
+
+1077
+00:56:19,867 --> 00:56:22,742
+You know you could put paid
+billboards basically you can put
+
+1078
+00:56:22,742 --> 00:56:23,525
+ads against them.
+
+1079
+00:56:23,525 --> 00:56:26,798
+In phase two, influencers
+became employees and they
+
+1080
+00:56:26,818 --> 00:56:28,302
+started working with the brands.
+
+1081
+00:56:28,302 --> 00:56:30,969
+In phase three, influencers
+became equity partners.
+
+1082
+00:56:30,969 --> 00:56:32,679
+They started taking shares in
+the companies that they were
+
+1083
+00:56:32,621 --> 00:56:33,762
+promoting and now influencers
+are equity partners.
+
+1084
+00:56:33,762 --> 00:56:34,474
+They started taking shares in
+the companies that they were
+
+1085
+00:56:34,416 --> 00:56:37,489
+promoting and now influencers
+are the entrepreneurs.
+
+1086
+00:56:37,489 --> 00:56:40,248
+The slice of the company wasn't
+big enough.
+
+1087
+00:56:40,248 --> 00:56:44,349
+So people like Mr Beast have
+taken on a whole series of
+
+1088
+00:56:44,409 --> 00:56:48,675
+companies themselves KSI, logan
+Paul and they're making millions
+
+1089
+00:56:48,675 --> 00:56:49,739
+and billions for themselves.
+
+1090
+00:56:49,739 --> 00:56:55,530
+So Stephen's saying that
+basically, the use of podcasting
+
+1091
+00:56:55,530 --> 00:57:00,346
+and influencers is now changing
+as a role and they've taken
+
+1092
+00:57:00,385 --> 00:57:04,641
+this guy, leon Farrell, on to
+lead the creative ventures at
+
+1093
+00:57:04,701 --> 00:57:05,521
+Flight Studio.
+
+1094
+00:57:05,842 --> 00:57:09,826
+James Cridland: Yes, and there
+are a lot of creator
+
+1095
+00:57:11,288 --> 00:57:16,574
+conversations that Stephen
+Bartlett is currently involved
+
+1096
+00:57:17,175 --> 00:57:17,315
+in.
+
+1097
+00:57:17,315 --> 00:57:21,125
+He will be at the podcast show
+London, or rather, the team from
+
+1098
+00:57:21,125 --> 00:57:27,264
+Flight Story will be at the
+podcast show in London, and they
+
+1099
+00:57:27,264 --> 00:57:30,291
+have a session called the
+Creator Economy is Dead.
+
+1100
+00:57:30,291 --> 00:57:33,485
+Welcome to the era of creator
+entrepreneurs.
+
+1101
+00:57:33,485 --> 00:57:37,045
+One thing that I would say on
+that is that creators aren't
+
+1102
+00:57:37,085 --> 00:57:38,527
+necessarily entrepreneurs.
+
+1103
+00:57:38,527 --> 00:57:40,853
+Some of them can be.
+
+1104
+00:57:40,853 --> 00:57:44,666
+That Stephen Bartlett is a good
+example of somebody that can
+
+1105
+00:57:44,706 --> 00:57:48,923
+also be an entrepreneur as well,
+but quite a lot of creators
+
+1106
+00:57:49,065 --> 00:57:51,650
+just want to create stuff and
+they don't want to run their own
+
+1107
+00:57:51,650 --> 00:57:52,152
+businesses.
+
+1108
+00:57:52,152 --> 00:57:56,342
+So it's good for some people,
+maybe not so good for others.
+
+1109
+00:57:56,342 --> 00:58:01,313
+But yeah, they will be doing a
+big session on this at the
+
+1110
+00:58:01,333 --> 00:58:05,047
+podcast show London, which has a
+ton of fascinating things going
+
+1111
+00:58:05,047 --> 00:58:06,751
+on there as well.
+
+1112
+00:58:08,900 --> 00:58:09,882
+Sam Sethi: Awards and events.
+
+1113
+00:58:09,882 --> 00:58:13,911
+James, there isn't particularly
+one coming up in terms of
+
+1114
+00:58:13,971 --> 00:58:17,168
+awards, but the New York Times
+had an interesting article and
+
+1115
+00:58:17,188 --> 00:58:20,360
+they posed the question are
+awards really worth the entry
+
+1116
+00:58:20,519 --> 00:58:20,721
+money?
+
+1117
+00:58:20,721 --> 00:58:25,030
+They were talking about how so
+many of the big awards now you
+
+1118
+00:58:25,050 --> 00:58:30,346
+have to pay two, three $4,000 to
+enter and they're asking is the
+
+1119
+00:58:30,346 --> 00:58:33,751
+return on investment really
+worth entering an award?
+
+1120
+00:58:33,771 --> 00:58:36,115
+James Cridland: They're asking
+is the return on investment
+
+1121
+00:58:36,135 --> 00:58:37,559
+really worth entering an award?
+
+1122
+00:58:37,559 --> 00:58:42,161
+Yes, probably, I would guess
+from somebody that was a little
+
+1123
+00:58:42,181 --> 00:58:43,081
+bit grumpy that they didn't win
+an award.
+
+1124
+00:58:43,081 --> 00:58:45,724
+It's usually the way of these
+things.
+
+1125
+00:58:45,724 --> 00:58:50,228
+Yeah, and the New York Times
+article is specifically about
+
+1126
+00:58:50,648 --> 00:58:56,335
+the podcast awards the iHeart
+Podcast Awards, the Ambi Awards
+
+1127
+00:58:56,474 --> 00:59:02,860
+and the Signal Awards and some
+podcasters are fearing a money
+
+1128
+00:59:03,440 --> 00:59:03,521
+grab.
+
+1129
+00:59:03,521 --> 00:59:06,822
+Of course, there are plenty
+more shows that aren't, or
+
+1130
+00:59:06,862 --> 00:59:08,402
+plenty more awards that aren't.
+
+1131
+00:59:08,402 --> 00:59:10,384
+These three as well, three as
+well.
+
+1132
+00:59:11,123 --> 00:59:15,746
+Um, so you know, yes, I mean you
+know, the there's particularly
+
+1133
+00:59:16,146 --> 00:59:21,449
+um, uh, you know, um, uh, a
+quote from Jason Hock, who is a
+
+1134
+00:59:21,509 --> 00:59:26,492
+podcast producer and
+entrepreneur Um and um, yeah,
+
+1135
+00:59:26,771 --> 00:59:31,974
+it's um, it, it, you know it's,
+it's the usual, the usual um,
+
+1136
+00:59:32,213 --> 00:59:35,175
+you know, conversation of oh
+well, you know, have to pay a
+
+1137
+00:59:35,195 --> 00:59:36,396
+lot to enter awards.
+
+1138
+00:59:36,456 --> 00:59:39,637
+Yeah, you do, because awards,
+actually, if you want a decent
+
+1139
+00:59:39,697 --> 00:59:41,297
+award ceremony, it costs money.
+
+1140
+00:59:41,297 --> 00:59:45,742
+And if you want decent awards,
+they cost money.
+
+1141
+00:59:45,742 --> 00:59:48,065
+And if you want judges, if you
+want to make sure that you get
+
+1142
+00:59:48,186 --> 00:59:51,610
+decent judges rather than some
+of the ways that some of these
+
+1143
+00:59:51,650 --> 00:59:56,036
+shows are actually chosen, then
+that costs money as well.
+
+1144
+00:59:56,036 --> 01:00:02,253
+So you know, this guy seems to
+be really surprised that,
+
+1145
+01:00:02,860 --> 01:00:05,882
+firstly, you have to pay to
+enter awards and, secondly, you
+
+1146
+01:00:05,902 --> 01:00:08,963
+have to pay for the award itself
+as well, which is what normally
+
+1147
+01:00:08,963 --> 01:00:10,108
+happens in these things.
+
+1148
+01:00:10,108 --> 01:00:17,626
+So, yeah, it's a bit sort of
+sad that you get these knocking
+
+1149
+01:00:17,706 --> 01:00:19,291
+emails after a while.
+
+1150
+01:00:19,291 --> 01:00:20,945
+But you know, there you go.
+
+1151
+01:00:20,945 --> 01:00:25,190
+I suppose people are always
+going to write nasty things,
+
+1152
+01:00:25,280 --> 01:00:26,619
+aren't they about things?
+
+1153
+01:00:26,639 --> 01:00:28,244
+Sam Sethi: Pay your money, get
+your rewards.
+
+1154
+01:00:29,088 --> 01:00:33,222
+James Cridland: Well, yes, but
+you know on the other side, if
+
+1155
+01:00:33,242 --> 01:00:35,349
+you don't enter awards, you're
+never going to win them.
+
+1156
+01:00:35,349 --> 01:00:37,929
+So you know, you've obviously
+got that side of it as well.
+
+1157
+01:00:39,300 --> 01:00:41,947
+Sam Sethi: Now, talking of
+awards, the Webby Awards have
+
+1158
+01:00:41,987 --> 01:00:43,371
+announced the winners.
+
+1159
+01:00:43,371 --> 01:00:48,931
+The event is going to be on the
+12th of May at Cipriani in Wall
+
+1160
+01:00:48,931 --> 01:00:49,273
+Street.
+
+1161
+01:00:49,273 --> 01:00:54,590
+But again, james, the big
+winner was Dan Toberski's
+
+1162
+01:00:54,650 --> 01:00:55,193
+Hysterical.
+
+1163
+01:00:55,193 --> 01:00:57,168
+He seems to have won everything
+this year.
+
+1164
+01:00:57,168 --> 01:00:59,005
+He's won so many other awards.
+
+1165
+01:00:59,005 --> 01:01:01,565
+He's won Amby's, he's won Apple
+Awards.
+
+1166
+01:01:01,565 --> 01:01:04,166
+I should really listen to it, I
+guess.
+
+1167
+01:01:04,226 --> 01:01:07,027
+James Cridland: Yes, I know I
+keep on thinking that as well.
+
+1168
+01:01:07,027 --> 01:01:08,887
+Yeah, he's not necessarily the
+big winner.
+
+1169
+01:01:08,887 --> 01:01:14,918
+He is one of the winners Kara
+Swisher also winning for an
+
+1170
+01:01:14,938 --> 01:01:17,748
+appearance she made on the
+Possible podcast.
+
+1171
+01:01:17,748 --> 01:01:22,853
+Lots of other winners in there
+as well.
+
+1172
+01:01:22,853 --> 01:01:29,347
+I had the exclusive of the
+podcast winners in Tuesday's Pod
+
+1173
+01:01:29,347 --> 01:01:30,289
+News this week.
+
+1174
+01:01:30,289 --> 01:01:36,889
+And particular congratulations
+to Club Shay Shay from iHeart
+
+1175
+01:01:36,909 --> 01:01:37,550
+Podcasts.
+
+1176
+01:01:37,550 --> 01:01:43,548
+They won both the Webby Awards
+and the People's Voice Award for
+
+1177
+01:01:43,548 --> 01:01:46,054
+Best Creator or Influencer
+Series.
+
+1178
+01:01:46,054 --> 01:01:50,445
+You know, winning both the
+Webby Award and the People's
+
+1179
+01:01:50,485 --> 01:01:53,969
+Voice Award is obviously a very
+important thing that only the
+
+1180
+01:01:54,070 --> 01:01:56,974
+very best Webby Award winners
+get.
+
+1181
+01:01:57,094 --> 01:02:00,204
+Sam Sethi: Oh, come on, has
+anyone else done this?
+
+1182
+01:02:00,445 --> 01:02:03,983
+James Cridland: Just asking, oh
+yeah, oh, yeah, sorry, yes, I
+
+1183
+01:02:04,003 --> 01:02:05,148
+forget, that was one that I won.
+
+1184
+01:02:05,148 --> 01:02:13,061
+But yes, but the full list in
+the usual Pod News fashion, you
+
+1185
+01:02:13,101 --> 01:02:15,840
+know, linking to the trailers
+and the artwork and everything
+
+1186
+01:02:15,960 --> 01:02:19,206
+else you'll find in the
+podnewsnet website.
+
+1187
+01:02:21,009 --> 01:02:23,733
+Sam Sethi: Now the London
+podcast show is coming up very
+
+1188
+01:02:23,813 --> 01:02:26,605
+soon, 21st, 22nd of May.
+
+1189
+01:02:26,605 --> 01:02:31,541
+James who's going to be
+headlining as partners there yes
+
+1190
+01:02:31,541 --> 01:02:33,650
+, so they have signed.
+
+1191
+01:02:34,032 --> 01:02:36,141
+James Cridland: This is a deal
+that has apparently taken months
+
+1192
+01:02:36,141 --> 01:02:41,976
+to do, but both Global and
+iHeart are the headline partners
+
+1193
+01:02:41,976 --> 01:02:43,639
+of the podcast show in London.
+
+1194
+01:02:43,639 --> 01:02:48,648
+Now, that is interesting
+because iHeart is not a company
+
+1195
+01:02:48,748 --> 01:03:01,981
+that has any business in the UK,
+any business in the UK, nor any
+
+1196
+01:03:01,981 --> 01:03:03,083
+business in Europe.
+
+1197
+01:03:03,083 --> 01:03:05,007
+Iheart is a purely US or North
+American brand.
+
+1198
+01:03:05,007 --> 01:03:07,490
+It also has brands in Latin
+America and here in Australia
+
+1199
+01:03:07,650 --> 01:03:12,143
+and New Zealand, but it's
+nowhere in anywhere in Europe.
+
+1200
+01:03:12,143 --> 01:03:16,112
+So it's interesting seeing that
+they are one of the two big
+
+1201
+01:03:16,353 --> 01:03:16,833
+sponsors.
+
+1202
+01:03:16,833 --> 01:03:21,025
+The other big sponsor, or the
+other big headline partner, is
+
+1203
+01:03:21,045 --> 01:03:25,253
+Global, which is a radio company
+that also owns Captivate, based
+
+1204
+01:03:25,253 --> 01:03:26,275
+in the UK.
+
+1205
+01:03:26,275 --> 01:03:29,987
+So what are iHeart doing there?
+
+1206
+01:03:29,987 --> 01:03:31,311
+Who knows?
+
+1207
+01:03:31,311 --> 01:03:32,583
+There's an interesting thing.
+
+1208
+01:03:32,583 --> 01:03:36,925
+Anyway, lots of media partners,
+lots of exhibitors, lots of
+
+1209
+01:03:36,965 --> 01:03:39,811
+paid partners and everything
+else all involved.
+
+1210
+01:03:39,811 --> 01:03:42,643
+There's a big list of them in
+the Pod News website this week.
+
+1211
+01:03:43,786 --> 01:03:47,559
+And, yeah, I'm looking forward
+to being there, as are you, sam,
+
+1212
+01:03:47,559 --> 01:03:50,503
+because I know that you're
+coming, because this very show
+
+1213
+01:03:50,643 --> 01:03:53,987
+is live on the second day
+towards the end.
+
+1214
+01:03:53,987 --> 01:03:58,693
+So we're looking forward to
+doing I'm sure everybody will be
+
+1215
+01:03:58,693 --> 01:04:06,224
+delighted to know just a
+30-minute version of this show.
+
+1216
+01:04:06,224 --> 01:04:07,186
+So that should be fun.
+
+1217
+01:04:07,186 --> 01:04:10,512
+I've already been chatting to a
+couple of people who will be
+
+1218
+01:04:10,552 --> 01:04:10,813
+coming.
+
+1219
+01:04:10,813 --> 01:04:15,965
+Danny Brown from Captivate.
+
+1220
+01:04:15,965 --> 01:04:16,329
+He will be coming.
+
+1221
+01:04:16,329 --> 01:04:17,641
+They've allowed him out of
+Canada just for this.
+
+1222
+01:04:17,641 --> 01:04:20,947
+Excellent, so he gets to, was
+his Scottish accent fading.
+
+1223
+01:04:20,967 --> 01:04:22,472
+Sam Sethi: Did he have to come
+back and get some more?
+
+1224
+01:04:22,554 --> 01:04:24,170
+James Cridland: Scottish in him.
+
+1225
+01:04:24,170 --> 01:04:26,724
+Well, nobody will understand
+him in London, of course will
+
+1226
+01:04:26,744 --> 01:04:31,581
+they, but there we are
+Transatlantic voices.
+
+1227
+01:04:32,144 --> 01:04:36,190
+Sam Sethi: Yes, the good news is
+, next week we will have Jason
+
+1228
+01:04:36,230 --> 01:04:40,422
+Carter, the organiser, the owner
+, the CEO whatever title Jason
+
+1229
+01:04:40,443 --> 01:04:43,483
+would like to have on the show
+to tell us more about what's
+
+1230
+01:04:43,523 --> 01:04:45,070
+going on at the London Podcast
+Show.
+
+1231
+01:04:45,320 --> 01:04:46,666
+James Cridland: That will be an
+excellent thing.
+
+1232
+01:04:46,666 --> 01:04:52,097
+And talking about Danny Brown,
+I am on the podcast that he puts
+
+1233
+01:04:52,097 --> 01:04:56,302
+together in and around
+podcasting this week, and so if
+
+1234
+01:04:56,322 --> 01:05:00,641
+you've not had enough of me
+although, goodness, then you can
+
+1235
+01:05:00,641 --> 01:05:04,231
+get another hour of me on that
+show as well.
+
+1236
+01:05:04,231 --> 01:05:07,990
+The Tech Stuff on the Pod News
+Weekly Review.
+
+1237
+01:05:07,990 --> 01:05:11,797
+Yes, it's the stuff you'll find
+every Monday in the Pod News
+
+1238
+01:05:11,858 --> 01:05:12,199
+newsletter.
+
+1239
+01:05:12,199 --> 01:05:14,248
+Here's where Sam talks
+technology.
+
+1240
+01:05:14,248 --> 01:05:15,525
+What have you got here, Sam?
+
+1241
+01:05:16,000 --> 01:05:19,568
+Sam Sethi: Well, one of the
+things that we've tried to do is
+
+1242
+01:05:19,568 --> 01:05:23,757
+not just have UK voices or
+American voices or English
+
+1243
+01:05:23,798 --> 01:05:24,400
+speaking voices.
+
+1244
+01:05:24,400 --> 01:05:27,344
+We've tried to go further, the
+interview with Podio being one
+
+1245
+01:05:27,384 --> 01:05:30,112
+example to understand about the
+Middle East market.
+
+1246
+01:05:30,112 --> 01:05:34,889
+And one of our friends over in
+India is Gautam Rajnand and he
+
+1247
+01:05:35,431 --> 01:05:38,909
+runs Hubhopper, and from time to
+time we want to catch up with
+
+1248
+01:05:38,929 --> 01:05:41,981
+him to find out what's happening
+in the South Asian market, but
+
+1249
+01:05:42,061 --> 01:05:45,349
+also what's he doing
+specifically with Hubhopper.
+
+1250
+01:05:45,349 --> 01:05:48,922
+And they recently announced
+that they've integrated with
+
+1251
+01:05:49,043 --> 01:05:52,690
+Headliners Eddie to provide AI
+powered text editing and
+
+1252
+01:05:52,731 --> 01:05:53,413
+transcriptions.
+
+1253
+01:05:53,413 --> 01:05:54,516
+But they've also announced that
+they've now integrated with
+
+1254
+01:05:54,443 --> 01:05:55,119
+YouTube to provide ai powered
+text editing and transcriptions.
+
+1255
+01:05:55,119 --> 01:05:56,494
+But they've also announced that
+they've now integrated with
+
+1256
+01:05:56,715 --> 01:06:00,818
+youtube to provide video
+podcasting um, so one of the
+
+1257
+01:06:00,858 --> 01:06:04,626
+first hosts to actually support
+direct video podcasting.
+
+1258
+01:06:04,626 --> 01:06:09,681
+And they've also launched a new
+um guest and host matching
+
+1259
+01:06:09,721 --> 01:06:10,001
+service.
+
+1260
+01:06:10,061 --> 01:06:12,126
+I best think that's the way to
+talk.
+
+1261
+01:06:12,126 --> 01:06:12,809
+Talk about it.
+
+1262
+01:06:12,809 --> 01:06:17,144
+It's called a mic match or, and
+so, yes, I thought I'd reach
+
+1263
+01:06:17,246 --> 01:06:20,773
+out to gotham and find out
+what's going on with hub hopper
+
+1264
+01:06:21,034 --> 01:06:22,505
+and what's going on in india.
+
+1265
+01:06:22,505 --> 01:06:26,097
+And I start off by saying one
+of the things that we had talked
+
+1266
+01:06:26,097 --> 01:06:29,268
+about recently was video and
+podcast hosts supporting it.
+
+1267
+01:06:29,771 --> 01:06:31,356
+Gautam Raj Anand: Tell me more
+about what you've done with
+
+1268
+01:06:31,516 --> 01:06:35,289
+video integration yeah, I mean
+actually, you and I are in a
+
+1269
+01:06:35,329 --> 01:06:39,742
+couple of groups and we are
+seeing polarized stances with
+
+1270
+01:06:39,802 --> 01:06:44,492
+the hosts and their approach to
+video podcasts and how
+
+1271
+01:06:44,532 --> 01:06:46,740
+podcasting is changing, I think.
+
+1272
+01:06:46,740 --> 01:06:51,230
+For us, as a philosophy, I
+think podcasts are whatever the
+
+1273
+01:06:51,530 --> 01:06:53,393
+consumer wants them to be.
+
+1274
+01:06:53,393 --> 01:06:57,742
+At least in a couple of years
+ago, podcasts denoted or implied
+
+1275
+01:06:57,742 --> 01:07:02,574
+a technology, right, and now
+it's changed more from a
+
+1276
+01:07:02,634 --> 01:07:06,664
+technology to a conversational
+style, and that conversational
+
+1277
+01:07:06,684 --> 01:07:08,710
+style can take place across any
+format.
+
+1278
+01:07:08,710 --> 01:07:14,349
+So, as an organization because
+we know that the pain point and
+
+1279
+01:07:14,369 --> 01:07:18,722
+the want of the creator today is
+to be omnichannel and the
+
+1280
+01:07:19,043 --> 01:07:23,413
+assumption of the consumer is
+that podcasts can be anything
+
+1281
+01:07:24,061 --> 01:07:27,106
+Our goal is to facilitate
+distribution, not just into
+
+1282
+01:07:27,206 --> 01:07:32,094
+audio but also into video and
+social from one platform alone
+
+1283
+01:07:36,659 --> 01:07:37,360
+and social from one platform
+alone.
+
+1284
+01:07:37,382 --> 01:07:39,445
+So I mean, right now you're
+looking at Hubbub distributing
+
+1285
+01:07:39,465 --> 01:07:42,170
+directly into YouTube along with
+all audio platforms, some of
+
+1286
+01:07:42,210 --> 01:07:45,547
+which are exclusive just to us
+because they're in the South
+
+1287
+01:07:45,628 --> 01:07:47,213
+Asian market and emerging
+markets.
+
+1288
+01:07:47,213 --> 01:07:51,646
+But going forward, you're going
+to see us integrating with very
+
+1289
+01:07:51,646 --> 01:07:55,733
+many different video platforms
+as well, some very large names
+
+1290
+01:07:55,820 --> 01:07:59,327
+of course we don't need to guess
+between the two of us and then,
+
+1291
+01:07:59,327 --> 01:08:03,467
+in the future, extending that
+forward to also automatically
+
+1292
+01:08:03,507 --> 01:08:05,815
+distribute into social platforms
+from Hubhopper.
+
+1293
+01:08:05,815 --> 01:08:09,465
+So objective is upload once,
+distribute everywhere.
+
+1294
+01:08:09,465 --> 01:08:13,800
+So yeah, that's pretty much our
+thought process right now and
+
+1295
+01:08:13,840 --> 01:08:16,890
+we think that this echoes very
+strongly and true with creators.
+
+1296
+01:08:16,890 --> 01:08:17,841
+So what's?
+
+1297
+01:08:17,921 --> 01:08:21,891
+Sam Sethi: been the uptake with
+video from your user base.
+
+1298
+01:08:21,891 --> 01:08:23,024
+So what have they said?
+
+1299
+01:08:23,439 --> 01:08:23,801
+Gautam Raj Anand: Okay.
+
+1300
+01:08:23,801 --> 01:08:26,444
+So it's been really good
+actually, and let's talk about
+
+1301
+01:08:26,463 --> 01:08:27,186
+the negative side.
+
+1302
+01:08:27,186 --> 01:08:31,452
+So first is, we saw a slowdown
+on the number of audio creators.
+
+1303
+01:08:31,452 --> 01:08:36,251
+So it's not just a one-sided
+push, it's also a pull down from
+
+1304
+01:08:36,251 --> 01:08:36,902
+the other side.
+
+1305
+01:08:36,902 --> 01:08:40,457
+I don't know how many hosts or
+how many folks would admit to
+
+1306
+01:08:40,476 --> 01:08:43,125
+this, but we've actually seen a
+deceleration in the number of
+
+1307
+01:08:43,225 --> 01:08:48,203
+audio podcasts being created,
+and ever since we enabled video
+
+1308
+01:08:48,243 --> 01:08:52,970
+distribution via YouTube just
+now we've come back to Cetris
+
+1309
+01:08:53,011 --> 01:08:53,490
+Paribus.
+
+1310
+01:08:53,490 --> 01:08:56,221
+So the uptake has been
+touchwood really good, because
+
+1311
+01:08:56,242 --> 01:09:01,164
+we also do a thing where if you
+upload an MP file to upload to
+
+1312
+01:09:01,204 --> 01:09:05,287
+YouTube and, in the future,
+other video platforms, we will
+
+1313
+01:09:05,346 --> 01:09:08,265
+automatically also convert it
+into audio and distribute it
+
+1314
+01:09:08,324 --> 01:09:09,630
+into audio platforms.
+
+1315
+01:09:09,630 --> 01:09:12,699
+So we want to make it such
+where, even if you're uploading
+
+1316
+01:09:12,699 --> 01:09:14,421
+an MP3 file, you will have the
+ability to convert it into a.
+
+1317
+01:09:14,421 --> 01:09:15,105
+Even if you're uploading an mp3
+file, you'll have the ability
+
+1318
+01:09:15,185 --> 01:09:18,932
+to convert it into a video file,
+which is an mp4 file, and
+
+1319
+01:09:18,953 --> 01:09:20,841
+distribute it into youtube and
+vice versa.
+
+1320
+01:09:21,261 --> 01:09:23,506
+Sam Sethi: So either way, we
+want to get you into as many
+
+1321
+01:09:23,546 --> 01:09:27,762
+platforms as possible so are you
+going to use the alternative
+
+1322
+01:09:27,823 --> 01:09:31,752
+enclosure to then have one feed
+with both audio and video in it,
+
+1323
+01:09:31,752 --> 01:09:33,582
+or are you going to have two
+separate feeds?
+
+1324
+01:09:35,085 --> 01:09:37,788
+Gautam Raj Anand: so you're
+aware, and we already do support
+
+1325
+01:09:37,788 --> 01:09:41,600
+the alternate enclosure tag,
+but once again, we want to leave
+
+1326
+01:09:41,600 --> 01:09:45,993
+this to the creator's
+discretion, so we give them the
+
+1327
+01:09:46,113 --> 01:09:49,122
+opportunity and option of
+leveraging the alternate
+
+1328
+01:09:49,162 --> 01:09:52,748
+enclosure tag, but also, if they
+so wish, to have different
+
+1329
+01:09:53,270 --> 01:09:57,579
+feeds for these shows and
+operating as being completely
+
+1330
+01:09:57,699 --> 01:09:59,645
+different because they're
+different media formats.
+
+1331
+01:09:59,685 --> 01:10:04,381
+Sam Sethi: That's fine from our
+side as well are you considering
+
+1332
+01:10:04,381 --> 01:10:10,805
+creating a alternative format
+which is hls, so instead of
+
+1333
+01:10:10,864 --> 01:10:16,868
+having m3 and MP4, having a
+single HLS format which could be
+
+1334
+01:10:16,868 --> 01:10:20,128
+a funny thing because we have a
+lot of exclusive platforms-
+
+1335
+01:10:20,208 --> 01:10:20,890
+that we distribute to.
+
+1336
+01:10:39,381 --> 01:10:42,769
+Gautam Raj Anand: We created the
+standard for the way they were
+
+1337
+01:10:42,828 --> 01:10:44,273
+actually taking in podcasts.
+
+1338
+01:10:44,273 --> 01:10:49,224
+So we helped build their entire
+ecosystem of having podcasts on
+
+1339
+01:10:49,224 --> 01:10:52,346
+their platform up and assisted
+their tech team.
+
+1340
+01:10:52,346 --> 01:10:55,329
+So we thought that this was a
+really interesting opportunity
+
+1341
+01:10:55,369 --> 01:11:00,154
+for us to distribute via hls,
+because we'd also be able to
+
+1342
+01:11:00,234 --> 01:11:04,445
+tell creators you know drop off
+rates till what point people
+
+1343
+01:11:04,485 --> 01:11:07,717
+were consuming, which is
+unfortunately a major you know
+
+1344
+01:11:07,958 --> 01:11:10,203
+pain point for creators where
+they don't really know their
+
+1345
+01:11:10,444 --> 01:11:12,408
+finishing rates or completion.
+
+1346
+01:11:12,408 --> 01:11:17,162
+So we did that and integrated
+successfully and this had, you
+
+1347
+01:11:17,182 --> 01:11:20,912
+know, positive impact on our
+server costs as well and hosting
+
+1348
+01:11:20,912 --> 01:11:21,171
+costs.
+
+1349
+01:11:21,171 --> 01:11:25,529
+Did this for a couple of years
+with a few companies, giant
+
+1350
+01:11:25,569 --> 01:11:28,047
+companies which have 500 million
+monthly active users.
+
+1351
+01:11:28,920 --> 01:11:32,204
+Unfortunately, then came the
+time where people wanted to
+
+1352
+01:11:32,244 --> 01:11:38,895
+start standardizing towards what
+Spotify were doing and what the
+
+1353
+01:11:38,895 --> 01:11:40,417
+largest platforms are doing.
+
+1354
+01:11:40,417 --> 01:11:43,627
+So these companies then came
+back to us and said, ok, we've
+
+1355
+01:11:43,648 --> 01:11:47,625
+been doing HLS for a really long
+time, could we please actually
+
+1356
+01:11:47,704 --> 01:11:51,171
+go back to MP3, or rather go to
+MP3 for the first time?
+
+1357
+01:11:51,171 --> 01:11:53,938
+Or rather go to MP3 for the
+first time?
+
+1358
+01:11:53,938 --> 01:11:55,484
+So for an organization that
+actually tried to be future
+
+1359
+01:11:55,505 --> 01:11:59,537
+forward with HLS four years ago,
+we unfortunately, due to market
+
+1360
+01:11:59,537 --> 01:12:03,090
+forces were forced into the old
+school structure of doing
+
+1361
+01:12:03,130 --> 01:12:03,310
+things.
+
+1362
+01:12:03,310 --> 01:12:05,046
+We're very happy to try it
+again.
+
+1363
+01:12:05,046 --> 01:12:07,689
+I think it has positive
+benefits for everybody involved.
+
+1364
+01:12:07,689 --> 01:12:12,404
+We just wouldn't need the DSP
+the consumption side platforms
+
+1365
+01:12:12,444 --> 01:12:14,230
+to be open to doing it.
+
+1366
+01:12:14,230 --> 01:12:18,302
+All of our tech stack is still
+ready to support it.
+
+1367
+01:12:18,302 --> 01:12:19,466
+It's been built in that way.
+
+1368
+01:12:20,207 --> 01:12:22,859
+Sam Sethi: Well, with my CEO of
+TrueFans, I'll tell you we
+
+1369
+01:12:22,880 --> 01:12:25,948
+already support HLS, so you can
+always try it with us if you
+
+1370
+01:12:25,988 --> 01:12:26,127
+want.
+
+1371
+01:12:26,127 --> 01:12:29,604
+But the other thing I'm looking
+at, Gautam, and maybe something
+
+1372
+01:12:29,604 --> 01:12:32,832
+you want to look at there's a
+new update to hls called low
+
+1373
+01:12:32,932 --> 01:12:34,315
+latency hls.
+
+1374
+01:12:34,315 --> 01:12:37,985
+So one of the things you were
+talking about with hls was six
+
+1375
+01:12:38,025 --> 01:12:42,560
+second chunks of data and
+therefore you could measure
+
+1376
+01:12:42,680 --> 01:12:44,525
+performance based on where it
+dropped off.
+
+1377
+01:12:44,525 --> 01:12:49,501
+You can actually do low latency
+hls and it's a one second chunk
+
+1378
+01:12:49,501 --> 01:12:54,328
+and it's actually a standard
+that they've updated on HLS, so
+
+1379
+01:12:54,529 --> 01:12:55,992
+maybe it's worth looking at that
+as well.
+
+1380
+01:12:56,512 --> 01:12:57,414
+Gautam Raj Anand: Thank you for
+that.
+
+1381
+01:12:57,414 --> 01:12:59,747
+I've actually taken a note of
+that.
+
+1382
+01:12:59,747 --> 01:13:01,286
+I didn't know about this.
+
+1383
+01:13:01,286 --> 01:13:03,265
+Thank you so much for putting
+it on my radar.
+
+1384
+01:13:03,265 --> 01:13:03,707
+Thank you.
+
+1385
+01:13:04,949 --> 01:13:05,980
+Sam Sethi: No worries Now.
+
+1386
+01:13:05,980 --> 01:13:09,329
+One of the other issues with
+video is cost cost of
+
+1387
+01:13:09,350 --> 01:13:09,952
+distribution.
+
+1388
+01:13:09,952 --> 01:13:14,609
+What are you finding from your
+own experience with the cost?
+
+1389
+01:13:15,189 --> 01:13:15,350
+Gautam Raj Anand: look.
+
+1390
+01:13:15,350 --> 01:13:18,582
+There's no way to argue against
+it.
+
+1391
+01:13:18,582 --> 01:13:19,423
+It is a cost.
+
+1392
+01:13:19,423 --> 01:13:25,194
+My hope is that it is a
+short-term cost which, over time
+
+1393
+01:13:25,194 --> 01:13:32,270
+, will get commoditized, the
+same way as today we look at
+
+1394
+01:13:32,710 --> 01:13:36,314
+audio hosting costs, which are
+actually quite affordable.
+
+1395
+01:13:36,314 --> 01:13:40,128
+Today they used to be very
+different, even five, six, seven
+
+1396
+01:13:40,128 --> 01:13:40,529
+years ago.
+
+1397
+01:13:41,220 --> 01:13:43,707
+I believe the same thing will
+potentially happen on the video
+
+1398
+01:13:43,747 --> 01:13:47,847
+side of things, and different
+hosting providers when I say
+
+1399
+01:13:47,868 --> 01:13:52,226
+hosting providers, I mean infra
+providers will battle to a point
+
+1400
+01:13:52,226 --> 01:13:56,134
+where these costs will actually
+be bearable both for us as well
+
+1401
+01:13:56,134 --> 01:13:58,865
+as for the customer, because
+the last thing we want to do is
+
+1402
+01:13:59,646 --> 01:14:03,744
+one is either bleed too much
+money we are open to take the
+
+1403
+01:14:03,784 --> 01:14:07,697
+first hit on it initially and
+not put too much of the burden
+
+1404
+01:14:07,737 --> 01:14:11,765
+on the customer but going
+forward, we would also want it
+
+1405
+01:14:11,786 --> 01:14:15,172
+to be such where it's
+economically viable for us as
+
+1406
+01:14:15,212 --> 01:14:19,347
+well as for the end creator, as
+well as for the infra company.
+
+1407
+01:14:19,347 --> 01:14:21,353
+So I mean it should be a
+win-win.
+
+1408
+01:14:21,353 --> 01:14:23,284
+I know this is a very
+diplomatic thing to say, but
+
+1409
+01:14:23,625 --> 01:14:26,060
+we've already seen it happen
+before on the audio side of
+
+1410
+01:14:26,100 --> 01:14:28,128
+things, so there's no reason why
+it shouldn't happen again.
+
+1411
+01:14:28,128 --> 01:14:32,244
+The second thing that I would
+actually believe is that if with
+
+1412
+01:14:32,244 --> 01:14:33,186
+video podcasts.
+
+1413
+01:14:33,186 --> 01:14:38,887
+If we pass on a little bit of
+the cost to the customer, the
+
+1414
+01:14:39,208 --> 01:14:42,761
+potential for monetization is
+generally a little bit higher on
+
+1415
+01:14:42,761 --> 01:14:45,789
+the video side and this is no
+surprise to anybody.
+
+1416
+01:14:46,351 --> 01:14:51,086
+So if we're charging a slightly
+higher amount for video hosting
+
+1417
+01:14:51,127 --> 01:14:55,259
+and video distribution, the hope
+and the assumption is on our
+
+1418
+01:14:55,298 --> 01:14:58,048
+side that the monetization for
+the creator should also be
+
+1419
+01:14:58,493 --> 01:15:01,463
+commensurate and they should be
+able to pull that much capital
+
+1420
+01:15:01,564 --> 01:15:01,905
+out of it.
+
+1421
+01:15:01,905 --> 01:15:06,810
+So at the end of this entire
+scenario, if we're looking at
+
+1422
+01:15:06,930 --> 01:15:09,766
+each individual creator having
+their own P&L and a balance
+
+1423
+01:15:09,787 --> 01:15:12,768
+sheet, they shouldn't be hit too
+badly Right now.
+
+1424
+01:15:12,768 --> 01:15:14,006
+We're not pushing these costs
+heavily onto them.
+
+1425
+01:15:14,006 --> 01:15:14,493
+We're taking a large burden of
+it to balance sheet.
+
+1426
+01:15:14,493 --> 01:15:14,829
+They shouldn't be hit too badly
+right now.
+
+1427
+01:15:14,829 --> 01:15:15,632
+We're not pushing these costs
+heavily onto them.
+
+1428
+01:15:15,632 --> 01:15:19,117
+We're taking a large burden of
+it because otherwise it'll shock
+
+1429
+01:15:19,117 --> 01:15:19,617
+the system.
+
+1430
+01:15:19,617 --> 01:15:24,269
+But over time we'd want it to
+be such that their monetization
+
+1431
+01:15:24,488 --> 01:15:28,002
+is strong enough that they're
+able to withstand a little bit
+
+1432
+01:15:28,122 --> 01:15:32,992
+of slightly higher hosting
+charges on the video side, at
+
+1433
+01:15:33,032 --> 01:15:36,519
+the same time hoping that
+macroeconomic forces will
+
+1434
+01:15:36,878 --> 01:15:41,009
+prevail and you'll see generally
+video hosting becoming cheaper
+
+1435
+01:15:41,029 --> 01:15:41,890
+at an infra level.
+
+1436
+01:15:42,271 --> 01:15:42,551
+Sam Sethi: I agree.
+
+1437
+01:15:42,551 --> 01:15:47,592
+I think scalability to network
+usage should come down with more
+
+1438
+01:15:47,592 --> 01:15:48,314
+access to it.
+
+1439
+01:15:48,314 --> 01:15:50,520
+Now, congratulations on doing
+that.
+
+1440
+01:15:50,520 --> 01:15:51,742
+That sounds very exciting.
+
+1441
+01:15:51,742 --> 01:15:55,509
+Now, the other thing I wanted
+to talk to you is a new feature
+
+1442
+01:15:55,529 --> 01:15:58,333
+that you've launched, or a new
+site you've launched, maybe
+
+1443
+01:15:58,814 --> 01:16:00,122
+called Mic Match.
+
+1444
+01:16:00,122 --> 01:16:02,426
+Now tell me more about Mic
+Match.
+
+1445
+01:16:03,127 --> 01:16:03,448
+Gautam Raj Anand: Okay.
+
+1446
+01:16:03,448 --> 01:16:05,192
+So thank you so much, sam.
+
+1447
+01:16:05,192 --> 01:16:09,068
+I think the last year has been
+really interesting in podcasting
+
+1448
+01:16:09,068 --> 01:16:11,682
+for everybody, because we've
+even seen major changes at a
+
+1449
+01:16:11,703 --> 01:16:12,286
+data level, like, for example.
+
+1450
+01:16:12,286 --> 01:16:13,914
+We've even seen major changes
+at a data level, like, for
+
+1451
+01:16:13,975 --> 01:16:18,427
+example, we've seen the peak
+days for creator upload changing
+
+1452
+01:16:18,427 --> 01:16:18,427
+.
+
+1453
+01:16:18,427 --> 01:16:21,962
+Now we're looking at peak days
+for creator upload sitting
+
+1454
+01:16:22,021 --> 01:16:23,465
+between tuesday and wednesday.
+
+1455
+01:16:23,465 --> 01:16:27,694
+Peak days for consumption is
+happening on friday and saturday
+
+1456
+01:16:27,694 --> 01:16:27,694
+.
+
+1457
+01:16:28,743 --> 01:16:30,993
+You're looking at the hours of
+consumption changing.
+
+1458
+01:16:30,993 --> 01:16:33,841
+You're looking at devotion and
+religion, which I told you the
+
+1459
+01:16:33,902 --> 01:16:37,609
+last time I was on this call,
+being the top genre for
+
+1460
+01:16:37,689 --> 01:16:39,493
+consumption by a big margin.
+
+1461
+01:16:39,493 --> 01:16:42,706
+You're looking at that margin
+shrinking and education is now
+
+1462
+01:16:42,765 --> 01:16:45,371
+coming and catching up very,
+very quickly.
+
+1463
+01:16:45,371 --> 01:16:49,966
+And I think a large portion of
+this is actually because people
+
+1464
+01:16:50,067 --> 01:16:53,292
+have begun to think about
+podcasts in a slightly different
+
+1465
+01:16:53,292 --> 01:16:57,523
+way ever since YouTube came
+into the market and they think
+
+1466
+01:16:57,563 --> 01:17:01,541
+about podcasts as a synonymous
+word with interviews, basically,
+
+1467
+01:17:01,541 --> 01:17:03,765
+podcasts equaling interviews.
+
+1468
+01:17:03,765 --> 01:17:07,472
+That creates a whole host of
+new problem statements in the
+
+1469
+01:17:07,512 --> 01:17:10,725
+market, and these problem
+statements may have been there
+
+1470
+01:17:10,864 --> 01:17:14,231
+always, but they've just been,
+you know, lifted up to a large
+
+1471
+01:17:14,292 --> 01:17:14,572
+degree.
+
+1472
+01:17:14,572 --> 01:17:18,164
+So the problem statement that
+I'll state to you, which you
+
+1473
+01:17:18,185 --> 01:17:23,042
+probably have also felt, is the
+chasm or the pain point between
+
+1474
+01:17:23,563 --> 01:17:28,171
+podcasts hosts not being able to
+find appropriate guests and
+
+1475
+01:17:28,231 --> 01:17:32,630
+podcast guests who are aspiring
+guests that may be leaders in
+
+1476
+01:17:32,649 --> 01:17:37,002
+their own space, who all want to
+be on podcasts because it's a
+
+1477
+01:17:37,042 --> 01:17:40,668
+showcase of their domain
+authority not being able to find
+
+1478
+01:17:40,668 --> 01:17:43,113
+how to actually be on shows.
+
+1479
+01:17:43,113 --> 01:17:46,225
+So we did a little bit of
+research in trying to understand
+
+1480
+01:17:46,225 --> 01:17:51,162
+this place and this chasm and
+found out that this problem was
+
+1481
+01:17:51,805 --> 01:17:55,273
+much more painful than we had
+initially thought it was,
+
+1482
+01:17:55,820 --> 01:17:59,274
+because even people that were
+domain leaders and market
+
+1483
+01:17:59,314 --> 01:18:02,163
+leaders in their own fields, the
+only way that they were able to
+
+1484
+01:18:02,163 --> 01:18:06,011
+reach out to podcasts in their
+vicinity was through word of
+
+1485
+01:18:06,052 --> 01:18:08,666
+mouth, because the only other
+options that they had at their
+
+1486
+01:18:08,685 --> 01:18:12,805
+disposal in a market like India,
+other emerging markets, etc.
+
+1487
+01:18:12,805 --> 01:18:17,322
+Were they would have to put it
+up on Instagram, which is
+
+1488
+01:18:17,362 --> 01:18:20,088
+something that they wouldn't do
+because they've been in the
+
+1489
+01:18:20,149 --> 01:18:22,502
+industry that they've been in
+for 15 years, which is quite
+
+1490
+01:18:22,984 --> 01:18:24,027
+embarrassing for them to do.
+
+1491
+01:18:24,027 --> 01:18:25,168
+So they wouldn't do it.
+
+1492
+01:18:25,168 --> 01:18:27,721
+They wouldn't put it up on
+LinkedIn either.
+
+1493
+01:18:27,721 --> 01:18:32,909
+At best they would, you know,
+slide into a creator's DMs or
+
+1494
+01:18:33,350 --> 01:18:36,943
+write into them in email on
+LinkedIn, or they would cold
+
+1495
+01:18:37,002 --> 01:18:37,444
+mail them.
+
+1496
+01:18:37,444 --> 01:18:40,270
+That was their best case
+scenario and then they'd get
+
+1497
+01:18:40,331 --> 01:18:46,412
+lost in a barrage of mails or
+DMs that the host was already
+
+1498
+01:18:46,453 --> 01:18:49,721
+getting, despite this person
+being a potentially appropriate
+
+1499
+01:18:49,962 --> 01:18:53,970
+guest, and the host on the other
+side was having the opposite
+
+1500
+01:18:53,990 --> 01:18:57,025
+problem statement, wherein they
+were getting a lot of people
+
+1501
+01:18:57,065 --> 01:19:00,845
+that wanted to be on their shows
+, but very small percentage of
+
+1502
+01:19:00,886 --> 01:19:05,777
+them actually were appropriate
+for their shows, so only like
+
+1503
+01:19:05,818 --> 01:19:08,443
+15-20% of them would be
+appropriate for their shows.
+
+1504
+01:19:09,024 --> 01:19:11,507
+So think about Mic Match as
+nothing but a Tinder.
+
+1505
+01:19:11,507 --> 01:19:13,430
+Think about Mike Match as
+nothing but a Tinder.
+
+1506
+01:19:13,430 --> 01:19:15,274
+For podcast hosts and podcast
+guests.
+
+1507
+01:19:15,274 --> 01:19:26,052
+No-transcript fill in details
+of what they're specifically
+
+1508
+01:19:26,092 --> 01:19:29,365
+looking for takes you into a
+very clean user experience.
+
+1509
+01:19:29,365 --> 01:19:34,076
+You get weekly suggestions on
+potential guests or potential
+
+1510
+01:19:34,136 --> 01:19:38,610
+hosts, which are marked with a
+particular percentage of how
+
+1511
+01:19:38,690 --> 01:19:41,797
+strong your match is, and then
+you can start a conversation
+
+1512
+01:19:41,818 --> 01:19:44,893
+with these people and if the
+conversations begins to move
+
+1513
+01:19:44,932 --> 01:19:48,724
+forward, the feature already has
+a crm in it, so you, together
+
+1514
+01:19:48,823 --> 01:19:53,413
+between you and your potential
+next guest, can then move each
+
+1515
+01:19:53,493 --> 01:19:56,426
+other across the crm and both of
+you keep getting notified as
+
+1516
+01:19:56,447 --> 01:19:58,490
+the crm position is changing.
+
+1517
+01:19:58,490 --> 01:20:02,528
+So we've got a lot of positive
+feedback and critique in the
+
+1518
+01:20:02,568 --> 01:20:05,380
+initial days of the things that
+we're doing wrong, as well as
+
+1519
+01:20:05,421 --> 01:20:06,425
+the things that we're doing
+right.
+
+1520
+01:20:06,425 --> 01:20:09,911
+So, in order to get a lot more
+feedback right now, we've kept
+
+1521
+01:20:09,970 --> 01:20:12,676
+it completely free, both for
+hosts and for guests.
+
+1522
+01:20:13,256 --> 01:20:18,533
+So come one, come all, go to
+micmatchio and give it a whirl
+
+1523
+01:20:18,934 --> 01:20:20,596
+and please be brutally honest.
+
+1524
+01:20:20,596 --> 01:20:24,210
+We know that at an MVP level,
+there's a lot more that we can
+
+1525
+01:20:24,250 --> 01:20:24,350
+do.
+
+1526
+01:20:24,350 --> 01:20:28,318
+We just believe that this is a
+broken marketplace problem that
+
+1527
+01:20:28,438 --> 01:20:29,078
+can be solved.
+
+1528
+01:20:29,078 --> 01:20:33,515
+And, sam, I'm just sort of
+giving you a little bit of peek
+
+1529
+01:20:33,555 --> 01:20:38,369
+into what could be in store in
+the future is that this isn't
+
+1530
+01:20:38,409 --> 01:20:41,420
+the only broken marketplace in
+the podcasting space.
+
+1531
+01:20:41,420 --> 01:20:45,328
+There is still a broken
+marketplace with people that
+
+1532
+01:20:45,850 --> 01:20:50,338
+want services which are ranging
+from editing to animation, to,
+
+1533
+01:20:50,378 --> 01:20:50,498
+etc.
+
+1534
+01:20:50,498 --> 01:20:52,728
+And podcast hosts.
+
+1535
+01:20:52,728 --> 01:20:56,095
+There's another broken
+marketplace between brands
+
+1536
+01:20:56,155 --> 01:20:58,149
+across the board and podcasters.
+
+1537
+01:20:58,149 --> 01:21:01,922
+So I'm maybe jumping the gun,
+but if you've created something
+
+1538
+01:21:01,983 --> 01:21:05,792
+that actually joins people
+effectively, that somewhat
+
+1539
+01:21:06,172 --> 01:21:08,277
+sticks together a broken
+marketplace, you have the
+
+1540
+01:21:08,337 --> 01:21:13,073
+opportunity of solving
+defragmentation to quite a
+
+1541
+01:21:13,134 --> 01:21:15,765
+little bit of a degree and
+helping folks along the way, but
+
+1542
+01:21:15,765 --> 01:21:18,112
+still long ways for us to go
+Early stages.
+
+1543
+01:21:18,112 --> 01:21:19,856
+It's a beta product, which is
+why it's free.
+
+1544
+01:21:19,856 --> 01:21:23,774
+Please kindly use it, go for it
+and tell us what you like, tell
+
+1545
+01:21:23,774 --> 01:21:24,596
+us what you don't like.
+
+1546
+01:21:24,784 --> 01:21:26,609
+Sam Sethi: I'll be brutally
+honest, I'm not a great fan of
+
+1547
+01:21:26,670 --> 01:21:28,413
+matching services, but that's
+because you don't like.
+
+1548
+01:21:28,413 --> 01:21:29,676
+I'll be brutally honest, I'm
+not a great fan of matching
+
+1549
+01:21:29,697 --> 01:21:31,240
+services, but that's because I
+don't use them myself.
+
+1550
+01:21:31,240 --> 01:21:33,244
+But I can see the need, I can
+see how you've implemented it
+
+1551
+01:21:33,466 --> 01:21:38,194
+and you know ranking guests and
+I saw a service recently from
+
+1552
+01:21:38,375 --> 01:21:43,829
+jim james who actually did a
+post ranking of the guest based
+
+1553
+01:21:44,010 --> 01:21:47,716
+on their tone, their speed of
+conversation, their expertise.
+
+1554
+01:21:47,716 --> 01:21:49,158
+That was quite interesting as
+well.
+
+1555
+01:21:49,158 --> 01:21:52,393
+So I think you know I can
+imagine you with Mike Match,
+
+1556
+01:21:52,453 --> 01:21:56,610
+being able to then upload, host
+the interview, an ability to say
+
+1557
+01:21:56,610 --> 01:22:01,291
+, oh yeah, this guest was great
+and here's the AI report on them
+
+1558
+01:22:01,291 --> 01:22:03,936
+and here's what the transcript
+said about them, etc.
+
+1559
+01:22:03,936 --> 01:22:07,335
+I think there's so much
+opportunity there, I can see
+
+1560
+01:22:10,024 --> 01:22:10,185
+them, etc.
+
+1561
+01:22:10,204 --> 01:22:11,708
+I think there's so much
+opportunity there I can see and
+
+1562
+01:22:11,729 --> 01:22:13,372
+I love the idea, like fiverr,
+being able to find video editors
+
+1563
+01:22:13,372 --> 01:22:15,978
+or ai people or maybe just
+somebody who's a publisher or a
+
+1564
+01:22:16,244 --> 01:22:17,208
+script writer or whatever.
+
+1565
+01:22:17,208 --> 01:22:20,020
+I think that's a lovely broken
+market, I agree with you.
+
+1566
+01:22:20,020 --> 01:22:23,649
+And then branding for the long
+tail, I think, is again another
+
+1567
+01:22:23,670 --> 01:22:24,351
+broken market.
+
+1568
+01:22:24,351 --> 01:22:26,496
+So, yeah, nice ideas like them.
+
+1569
+01:22:26,496 --> 01:22:29,945
+So, gotham, congratulations on
+all the work you've been doing
+
+1570
+01:22:29,966 --> 01:22:33,154
+with youtube and video all the
+work with mic match.
+
+1571
+01:22:33,154 --> 01:22:36,007
+Tell people where they can go
+again to find out more about hub
+
+1572
+01:22:36,007 --> 01:22:40,596
+hopper and mic match
+hubhoppercom, and if you go to
+
+1573
+01:22:40,636 --> 01:22:45,351
+hubhoppercom, slash pod news,
+we'll create a specific link for
+
+1574
+01:22:45,351 --> 01:22:45,632
+that.
+
+1575
+01:22:46,253 --> 01:22:48,498
+Gautam Raj Anand: We'll give you
+a few months free as well so
+
+1576
+01:22:48,519 --> 01:22:50,649
+that you can play around with it
+and tell us what you like and
+
+1577
+01:22:50,668 --> 01:22:54,373
+what you don't like, and then
+micmatchio is anyways free.
+
+1578
+01:22:54,373 --> 01:22:56,351
+So come one, come all.
+
+1579
+01:22:56,351 --> 01:22:59,975
+Please tell us your thoughts
+and where we can improve.
+
+1580
+01:22:59,975 --> 01:23:02,728
+There's a bunch that we can do,
+I'm sure, but exciting days
+
+1581
+01:23:02,787 --> 01:23:04,634
+ahead and looking forward to it.
+
+1582
+01:23:04,634 --> 01:23:08,314
+Thanks, sam, for always telling
+us and telling me about these
+
+1583
+01:23:08,354 --> 01:23:09,737
+incredible new things.
+
+1584
+01:23:09,737 --> 01:23:12,627
+I'm going to look at low
+latency HLS right now, in fact,
+
+1585
+01:23:12,707 --> 01:23:16,849
+after this call, and yeah, catch
+you later today possibly.
+
+1586
+01:23:17,949 --> 01:23:19,311
+Sam Sethi: Thanks, Gautam, Speak
+to you soon.
+
+1587
+01:23:19,311 --> 01:23:19,993
+Bye mate.
+
+1588
+01:23:20,434 --> 01:23:22,837
+Announcer: Boostergram,
+boostergram, boostergram, super
+
+1589
+01:23:22,896 --> 01:23:25,140
+Super comments Zaps, fan mail.
+
+1590
+01:23:25,140 --> 01:23:25,541
+Fan mail.
+
+1591
+01:23:37,524 --> 01:23:37,707
+James Cridland: Super, yes.
+
+1592
+01:23:37,707 --> 01:23:38,898
+So many different ways to get
+in touch with us Fan mail by
+
+1593
+01:23:38,917 --> 01:23:41,372
+using the link in our show notes
+, super comments on True Fans,
+
+1594
+01:23:41,524 --> 01:23:42,729
+boosts everywhere else.
+
+1595
+01:23:42,729 --> 01:23:46,934
+Or email, of course, we share
+any money that we make as well
+
+1596
+01:23:46,953 --> 01:23:47,416
+between us.
+
+1597
+01:23:47,416 --> 01:23:49,364
+It's weekly at podnewsnet, by
+the way.
+
+1598
+01:23:49,364 --> 01:23:56,157
+Our email, uh address and all
+of that, and um, a ton of um, a
+
+1599
+01:23:56,216 --> 01:23:56,917
+ton of boosts.
+
+1600
+01:23:56,917 --> 01:24:00,570
+All of a sudden, seeing loads
+of boosts, although, I have to
+
+1601
+01:24:00,610 --> 01:24:03,525
+say, most of them from true fans
+, although there's a fair amount
+
+1602
+01:24:03,525 --> 01:24:06,091
+from the fountain app, uh as
+well.
+
+1603
+01:24:06,091 --> 01:24:08,658
+Um, what have we got here, sam?
+
+1604
+01:24:08,658 --> 01:24:09,868
+We've got one from Matt Cundall
+.
+
+1605
+01:24:10,591 --> 01:24:11,173
+Sam Sethi: Yeah, matt says.
+
+1606
+01:24:11,173 --> 01:24:13,934
+Excellent interview with Amaya
+from Spotify.
+
+1607
+01:24:13,934 --> 01:24:16,434
+Appreciate the demystifying of
+Spotify video.
+
+1608
+01:24:16,434 --> 01:24:17,689
+Yes, it was a good interview.
+
+1609
+01:24:17,689 --> 01:24:18,412
+Well done sir.
+
+1610
+01:24:18,524 --> 01:24:18,725
+James Cridland: Why?
+
+1611
+01:24:18,725 --> 01:24:22,784
+Thank you very much, and good
+of Amaya to come on John
+
+1612
+01:24:22,824 --> 01:24:26,817
+McDermott 4,444 sats, that's
+nice.
+
+1613
+01:24:26,817 --> 01:24:27,907
+Thank you, john.
+
+1614
+01:24:27,907 --> 01:24:29,212
+I wish to complain.
+
+1615
+01:24:29,212 --> 01:24:34,234
+He says Does he want the
+10-minute complaint or the full
+
+1616
+01:24:34,274 --> 01:24:34,676
+half hour?
+
+1617
+01:24:34,676 --> 01:24:39,856
+I love James's comments about
+copying bosses on email so much
+
+1618
+01:24:40,005 --> 01:24:41,591
+I almost emailed him about it.
+
+1619
+01:24:41,591 --> 01:24:43,291
+That would have been not
+getting it.
+
+1620
+01:24:43,291 --> 01:24:47,010
+So now you guys get sats
+Brilliant Double four, double
+
+1621
+01:24:47,030 --> 01:24:51,212
+four, double ducks, or $3.79,
+according to True Fans Tech.
+
+1622
+01:24:51,212 --> 01:24:53,572
+Yes, thank you, john.
+
+1623
+01:24:53,572 --> 01:24:58,247
+He of course launched a couple
+of weeks ago White Smoke, a
+
+1624
+01:24:58,328 --> 01:25:03,698
+podcast all about how the next
+new pope is chosen.
+
+1625
+01:25:03,698 --> 01:25:06,231
+It's almost as if he knew that
+something was going to happen
+
+1626
+01:25:06,252 --> 01:25:07,826
+there, but still.
+
+1627
+01:25:07,826 --> 01:25:09,270
+Yes, yes, it's almost as if he
+knew that something was going to
+
+1628
+01:25:09,270 --> 01:25:12,967
+happen there, but but still yes
+, yes, yes, conclave came out
+
+1629
+01:25:13,029 --> 01:25:17,434
+six months too early, that's all
+what else have we got here?
+
+1630
+01:25:18,332 --> 01:25:23,029
+Sam Sethi: 222 to a row of ducks
+from Bruce the ugly quacking
+
+1631
+01:25:23,069 --> 01:25:23,310
+duck.
+
+1632
+01:25:23,310 --> 01:25:27,020
+I got lost, looked up Google
+Maps, ended up getting my wires
+
+1633
+01:25:27,082 --> 01:25:27,364
+crossed.
+
+1634
+01:25:27,364 --> 01:25:29,108
+Still found my way back to news
+.
+
+1635
+01:25:29,108 --> 01:25:30,511
+Thanks again for for PodNews.
+
+1636
+01:25:30,511 --> 01:25:31,694
+You guys are a great team.
+
+1637
+01:25:31,694 --> 01:25:34,439
+Thank you 73 on the call out.
+
+1638
+01:25:34,845 --> 01:25:36,427
+James Cridland: Yes, thank you,
+bruce.
+
+1639
+01:25:36,427 --> 01:25:40,815
+From the late bloomer actor 375
+sats.
+
+1640
+01:25:40,815 --> 01:25:43,487
+I love the SPC concept from
+John Spurlock.
+
+1641
+01:25:43,487 --> 01:25:46,112
+Yes, that was in last week's
+show as well, wasn't it?
+
+1642
+01:25:46,112 --> 01:25:48,637
+He says it can't come quick
+enough.
+
+1643
+01:25:48,637 --> 01:25:51,432
+I feel there's only one real
+metric we need and that's a
+
+1644
+01:25:51,453 --> 01:25:55,704
+retention metric, perhaps
+coupled with listener data.
+
+1645
+01:25:55,704 --> 01:25:59,555
+I don't care that much about
+download data.
+
+1646
+01:25:59,555 --> 01:26:02,453
+No good if I have 1,000
+downloads but they all stop
+
+1647
+01:26:02,493 --> 01:26:03,756
+listening under 10% in.
+
+1648
+01:26:03,756 --> 01:26:07,154
+But if I've got 50 downloads
+and they all average 90% or more
+
+1649
+01:26:07,154 --> 01:26:09,247
+of my show, then that's data
+worth knowing.
+
+1650
+01:26:09,247 --> 01:26:16,597
+Now, john does actually have
+the concept of that retention
+
+1651
+01:26:17,038 --> 01:26:20,707
+data in the SPC as an example.
+
+1652
+01:26:20,707 --> 01:26:24,274
+Where do you sort of stand on
+the SPC, sam?
+
+1653
+01:26:24,274 --> 01:26:30,229
+Are you thinking it's an
+excellent plan or is it a bit
+
+1654
+01:26:30,310 --> 01:26:31,954
+naive from John's point of view?
+
+1655
+01:26:33,345 --> 01:26:34,470
+Sam Sethi: No, I don't think
+it's naive.
+
+1656
+01:26:34,470 --> 01:26:39,277
+I think you know we do need to
+share this data back with hosts.
+
+1657
+01:26:39,277 --> 01:26:43,595
+It's what you know late bloomer
+actor is looking for.
+
+1658
+01:26:43,595 --> 01:26:45,551
+Right, we have that data.
+
+1659
+01:26:45,551 --> 01:26:48,353
+He has that data actually in
+his creator's dashboard because
+
+1660
+01:26:48,373 --> 01:26:49,525
+I know he uses true fans.
+
+1661
+01:26:49,525 --> 01:26:55,376
+But, um, what john's asking us
+to do for the metadata high
+
+1662
+01:26:55,416 --> 01:26:58,688
+level, you know, um, number of
+listeners, number of followers,
+
+1663
+01:26:58,927 --> 01:27:02,957
+total time listened, um, that
+stuff we can share with hosts.
+
+1664
+01:27:02,957 --> 01:27:06,492
+But, as I said on the interview
+, um, it's a quid pro quo.
+
+1665
+01:27:06,492 --> 01:27:08,957
+You, you know, if we're going
+to give you, as a host, this
+
+1666
+01:27:08,997 --> 01:27:10,430
+data, what do we get back in?
+
+1667
+01:27:10,430 --> 01:27:12,206
+It's more of a business deal,
+you know.
+
+1668
+01:27:12,206 --> 01:27:14,994
+Will you promote us as a app on
+your platform?
+
+1669
+01:27:14,994 --> 01:27:17,073
+Will you write about it in the
+newsletter?
+
+1670
+01:27:17,073 --> 01:27:17,365
+Will?
+
+1671
+01:27:17,405 --> 01:27:21,951
+you encourage people to come to
+us, because why would we do it
+
+1672
+01:27:22,011 --> 01:27:22,372
+otherwise?
+
+1673
+01:27:22,372 --> 01:27:25,728
+So I don't think it's naive, I
+think we need to work together,
+
+1674
+01:27:26,188 --> 01:27:27,990
+but there needs to be you
+scratch your back and I'll
+
+1675
+01:27:28,011 --> 01:27:33,498
+scratch mine, um, or the other
+way around, even Um, but um, no,
+
+1676
+01:27:33,498 --> 01:27:34,260
+I think it works.
+
+1677
+01:27:34,260 --> 01:27:38,792
+I think the the the problem is
+the array of data that John
+
+1678
+01:27:38,872 --> 01:27:43,006
+wants, which is, um, where
+people uh, listen up to and
+
+1679
+01:27:43,046 --> 01:27:43,828
+where they drop off.
+
+1680
+01:27:43,828 --> 01:27:48,257
+That's slightly um information
+that I don't know yet.
+
+1681
+01:27:48,257 --> 01:27:50,967
+I don't know what I'm going to
+do with that because, again, one
+
+1682
+01:27:50,967 --> 01:27:55,216
+of the things we want as apps
+to be able to do is to, you know
+
+1683
+01:27:55,216 --> 01:27:58,774
+, create pro accounts, and that
+has to be some value in creating
+
+1684
+01:27:58,774 --> 01:28:01,985
+a pro account, and that's
+potentially first party data
+
+1685
+01:28:02,025 --> 01:28:03,550
+given back to the creator.
+
+1686
+01:28:04,070 --> 01:28:07,319
+Now, some of that data I know
+you said is is the data, is
+
+1687
+01:28:07,378 --> 01:28:11,046
+their data right, fair enough,
+but without us writing the tools
+
+1688
+01:28:11,046 --> 01:28:12,270
+, they wouldn't have the data.
+
+1689
+01:28:12,270 --> 01:28:16,685
+So, um, accessing the data and
+then allowing the creator to
+
+1690
+01:28:16,766 --> 01:28:20,135
+choose, with a permission to
+share back to their host, is
+
+1691
+01:28:20,175 --> 01:28:23,229
+probably the way we will do it,
+so that we're not the ones
+
+1692
+01:28:23,328 --> 01:28:27,157
+making that decision, but it's
+the creator themselves saying
+
+1693
+01:28:27,197 --> 01:28:28,432
+yeah, I've got all this data,
+I've paid for it.
+
+1694
+01:28:28,432 --> 01:28:29,264
+It's in my creator saying, yeah
+, I've got all this data, I've
+
+1695
+01:28:29,184 --> 01:28:29,425
+paid for it.
+
+1696
+01:28:29,425 --> 01:28:33,073
+It's in my creator's dashboard
+and, yes, I'm going to share
+
+1697
+01:28:33,092 --> 01:28:35,447
+this data via SPC back to my
+host.
+
+1698
+01:28:35,447 --> 01:28:37,775
+I think that may be the way it
+goes.
+
+1699
+01:28:38,198 --> 01:28:39,764
+James Cridland: Yeah, it's going
+to be interesting to see what
+
+1700
+01:28:39,804 --> 01:28:45,475
+happens and whether or not any
+podcast apps you know jump in
+
+1701
+01:28:46,137 --> 01:28:48,061
+and start sharing that kind of
+information.
+
+1702
+01:28:48,061 --> 01:28:52,029
+I think it's a very clever
+technical solution, but I think,
+
+1703
+01:28:52,029 --> 01:28:55,317
+yes, there's definitely some
+business conversations to be
+
+1704
+01:28:55,358 --> 01:28:56,806
+going on there as well.
+
+1705
+01:28:56,806 --> 01:28:59,152
+I guess what else have we got?
+
+1706
+01:28:59,152 --> 01:29:02,458
+We've got Lyceum with 2222sats
+a row of ducks.
+
+1707
+01:29:02,458 --> 01:29:05,757
+James, I know somebody who
+could do email training.
+
+1708
+01:29:05,757 --> 01:29:07,947
+I'm not really looking for
+email training, I'm just saying
+
+1709
+01:29:07,966 --> 01:29:09,792
+that that's a really good way to
+get rich.
+
+1710
+01:29:09,792 --> 01:29:11,095
+That's all I'm saying.
+
+1711
+01:29:11,095 --> 01:29:15,546
+Anyway, he says fellow
+podcaster, david Steenholm, his
+
+1712
+01:29:15,926 --> 01:29:19,273
+title is Struktur, the structure
+guy.
+
+1713
+01:29:19,273 --> 01:29:20,715
+Check out his podcast.
+
+1714
+01:29:20,715 --> 01:29:22,759
+Done All the best, martin
+Lindeskog.
+
+1715
+01:29:22,759 --> 01:29:26,328
+I'm trying to pronounce that in
+the same way that Adam Curry
+
+1716
+01:29:26,368 --> 01:29:26,509
+does.
+
+1717
+01:29:26,509 --> 01:29:29,172
+So, yes, lyceum.
+
+1718
+01:29:29,172 --> 01:29:31,235
+Thank you so much for that.
+
+1719
+01:29:31,235 --> 01:29:41,322
+Yes, I think that is an easy
+way to get rich is to teach
+
+1720
+01:29:41,341 --> 01:29:42,005
+people how to use email.
+
+1721
+01:29:43,265 --> 01:29:44,405
+Silas on Linux sent us a couple
+of a bag of Richards.
+
+1722
+01:29:44,405 --> 01:29:48,952
+Don't call it Sam Talks, true
+Fans or True Fans Weekly Review.
+
+1723
+01:29:48,952 --> 01:29:50,134
+Call it True Sams.
+
+1724
+01:29:50,134 --> 01:29:53,497
+Ah, now this is your new
+podcast, isn't it?
+
+1725
+01:29:53,497 --> 01:29:54,760
+Have you got a name for it?
+
+1726
+01:29:59,011 --> 01:30:01,363
+Sam Sethi: Yes, we're going to
+just call it.
+
+1727
+01:30:01,363 --> 01:30:01,805
+Creators, oh Creators.
+
+1728
+01:30:01,805 --> 01:30:06,926
+Yes, it's very simple, and it's
+basically Claire and I.
+
+1729
+01:30:06,926 --> 01:30:10,831
+We recorded the first episode
+yesterday or it will land on
+
+1730
+01:30:10,970 --> 01:30:11,353
+Monday.
+
+1731
+01:30:11,353 --> 01:30:15,907
+Yeah, so we're just finishing
+off the editing and then, yes,
+
+1732
+01:30:15,967 --> 01:30:18,551
+it will be James in your new
+podcast apps for you to find
+
+1733
+01:30:18,570 --> 01:30:18,811
+Very nice.
+
+1734
+01:30:19,113 --> 01:30:20,076
+James Cridland: Is it going to
+have a trailer?
+
+1735
+01:30:21,247 --> 01:30:23,667
+Sam Sethi: It is going to have a
+trailer as well, so yes, you'll
+
+1736
+01:30:23,667 --> 01:30:24,551
+be able to use that.
+
+1737
+01:30:24,551 --> 01:30:26,953
+No, we just thought very, very
+simply.
+
+1738
+01:30:26,953 --> 01:30:31,670
+It's about helping creators
+monetize their fandoms, and so
+
+1739
+01:30:31,730 --> 01:30:32,533
+it's all about creators.
+
+1740
+01:30:32,533 --> 01:30:36,125
+So we're going to highlight um
+independent podcast creators and
+
+1741
+01:30:36,125 --> 01:30:37,609
+independent podcast musicians.
+
+1742
+01:30:37,609 --> 01:30:40,113
+Um invite some of those maybe
+on the show.
+
+1743
+01:30:40,113 --> 01:30:44,189
+Talk about what's uh available
+for them to make money as
+
+1744
+01:30:44,289 --> 01:30:45,913
+creators and how they can do it.
+
+1745
+01:30:45,913 --> 01:30:49,654
+So, yeah, that's sort of uh
+theme of the creator show.
+
+1746
+01:30:50,425 --> 01:30:52,551
+James Cridland: What Silas also
+says is speaking of Tim Cook
+
+1747
+01:30:52,731 --> 01:30:54,176
+being the worst thing to happen
+to Apple.
+
+1748
+01:30:54,176 --> 01:30:56,896
+Not going to agree or disagree
+with that, but Tim Cook has been
+
+1749
+01:30:56,896 --> 01:31:00,470
+serving as CEO for longer than
+Steve Jobs ever did.
+
+1750
+01:31:00,470 --> 01:31:02,952
+Think about that, something
+that I hadn't considered.
+
+1751
+01:31:02,952 --> 01:31:07,072
+So, silas, thank you for that.
+
+1752
+01:31:07,072 --> 01:31:13,708
+And he also sends um a row of
+ducks, um, uh, quoting uh me, or
+
+1753
+01:31:13,708 --> 01:31:17,956
+actually quoting Maya, uh, who,
+uh, I fervently agree with
+
+1754
+01:31:18,537 --> 01:31:21,650
+sticking video in an RSS feed is
+a bad user experience.
+
+1755
+01:31:21,650 --> 01:31:24,320
+And, uh, silas says that's a
+really bullshit statement.
+
+1756
+01:31:24,320 --> 01:31:27,451
+The RSS feed does not dictate
+user experience.
+
+1757
+01:31:27,451 --> 01:31:29,195
+Ah, but in this case it does.
+
+1758
+01:31:29,195 --> 01:31:34,573
+In this case it does, because
+putting a massive, great big RSS
+
+1759
+01:31:34,573 --> 01:31:39,009
+, a massive, great big video
+file in an RSS feed is not great
+
+1760
+01:31:39,009 --> 01:31:41,954
+, is not a good plan, but is it?
+
+1761
+01:31:42,034 --> 01:31:44,725
+Sam Sethi: I mean we don't put
+the MP3 in the RSS, we put a
+
+1762
+01:31:44,765 --> 01:31:45,386
+pointer to it.
+
+1763
+01:31:45,426 --> 01:31:46,569
+James Cridland: No, no, no, but
+you know.
+
+1764
+01:31:46,569 --> 01:31:50,335
+But even putting a pointer in
+there, it's not a great user
+
+1765
+01:31:50,375 --> 01:31:53,399
+experience for video, because
+you need multiple different
+
+1766
+01:31:53,439 --> 01:31:55,845
+versions of video, you need
+multiple different resolutions,
+
+1767
+01:31:56,565 --> 01:32:01,391
+you need all kinds of all kinds
+of things that just sticking one
+
+1768
+01:32:01,391 --> 01:32:03,314
+video file in there is not good
+for anybody.
+
+1769
+01:32:03,314 --> 01:32:07,538
+Uh, in there is not good for
+anybody, um, and at the end of
+
+1770
+01:32:07,578 --> 01:32:16,945
+the day, um, you know, if you
+can't, if you, if you can't
+
+1771
+01:32:16,966 --> 01:32:18,208
+stream it, um then then it
+really doesn't work from a point
+
+1772
+01:32:18,208 --> 01:32:18,951
+of view of a playback uh
+experience.
+
+1773
+01:32:18,951 --> 01:32:21,317
+There's a reason why YouTube
+works the way it does and
+
+1774
+01:32:21,337 --> 01:32:27,176
+doesn't just download the you
+know the 1080p video to your
+
+1775
+01:32:27,216 --> 01:32:27,596
+device.
+
+1776
+01:32:27,596 --> 01:32:33,206
+You know it works that way so
+that it can look the best on
+
+1777
+01:32:33,265 --> 01:32:35,292
+whatever device you actually
+have.
+
+1778
+01:32:35,913 --> 01:32:39,233
+Sam Sethi: So- which is why low
+latency HLS, I think, is a way
+
+1779
+01:32:39,253 --> 01:32:39,453
+forward.
+
+1780
+01:32:39,474 --> 01:32:41,664
+James Cridland: Correct, which
+is why streaming is certainly
+
+1781
+01:32:42,207 --> 01:32:43,893
+one of the ways forward for
+video.
+
+1782
+01:32:43,893 --> 01:32:46,453
+I think that that makes a bunch
+of sense.
+
+1783
+01:32:46,453 --> 01:32:48,712
+So, silas, thank you for your
+sats.
+
+1784
+01:32:48,712 --> 01:32:52,891
+Don't agree, but very kind of
+you to get in touch and talking
+
+1785
+01:32:52,912 --> 01:32:58,905
+about people who I don't agree
+with, 1,173 sats, which is
+
+1786
+01:33:00,007 --> 01:33:07,019
+something from Seth, and Seth
+just says Apple is evil, and I'm
+
+1787
+01:33:07,019 --> 01:33:08,265
+not sure I agree with that
+either.
+
+1788
+01:33:08,265 --> 01:33:09,371
+I don't think that Apple is.
+
+1789
+01:33:09,371 --> 01:33:10,347
+I don't think.
+
+1790
+01:33:10,347 --> 01:33:14,408
+Certainly, if you were to look
+at Apple in comparison to Google
+
+1791
+01:33:14,408 --> 01:33:18,610
+or Microsoft or Facebook, I
+think Apple will come out pretty
+
+1792
+01:33:18,610 --> 01:33:23,014
+well out of that, and I don't
+think that that's particularly
+
+1793
+01:33:23,073 --> 01:33:23,295
+fair.
+
+1794
+01:33:23,295 --> 01:33:26,408
+So, yeah, so I don't agree with
+that either, but thanks for the
+
+1795
+01:33:26,408 --> 01:33:26,689
+stats.
+
+1796
+01:33:28,426 --> 01:33:30,332
+Sam Sethi: I'm more on the side
+of Seth than on yours.
+
+1797
+01:33:30,332 --> 01:33:32,024
+I think Apple has turned evil.
+
+1798
+01:33:32,024 --> 01:33:38,444
+I think the stuff that they've
+done recently with the App Store
+
+1799
+01:33:38,444 --> 01:33:41,284
+and the way that they've
+behaved with the European Union
+
+1800
+01:33:41,666 --> 01:33:45,895
+and the way that they are
+treating certain people, I think
+
+1801
+01:33:45,895 --> 01:33:48,811
+yes, well, they've just been
+fined, haven't they?
+
+1802
+01:33:48,832 --> 01:33:51,429
+James Cridland: Very well,
+They've just been fined another,
+
+1803
+01:33:51,429 --> 01:33:53,113
+you know, bazillion dollars.
+
+1804
+01:33:53,113 --> 01:33:53,675
+Yes.
+
+1805
+01:33:54,944 --> 01:33:56,029
+Sam Sethi: And what did Tim Cook
+do?
+
+1806
+01:33:56,029 --> 01:33:59,087
+Went straight to Donald Trump
+to go and say go and tell those
+
+1807
+01:33:59,146 --> 01:34:01,833
+naughty Europeans off for me
+please.
+
+1808
+01:34:02,355 --> 01:34:05,073
+James Cridland: Yes, I paid my
+million dollars earlier on.
+
+1809
+01:34:05,073 --> 01:34:08,792
+This is where I get my comeback
+.
+
+1810
+01:34:08,792 --> 01:34:10,655
+It's government.
+
+1811
+01:34:10,655 --> 01:34:11,478
+It's how it works.
+
+1812
+01:34:11,478 --> 01:34:17,023
+Thank you so much to the
+excellent 18, our power
+
+1813
+01:34:17,182 --> 01:34:17,645
+supporters.
+
+1814
+01:34:17,645 --> 01:34:23,854
+You can join them at
+weeklypodnewsnet for your kind
+
+1815
+01:34:24,195 --> 01:34:26,739
+amounts of money every single
+month.
+
+1816
+01:34:26,739 --> 01:34:31,426
+They are Star Tempest, brian
+Entsminger, the late bloomer
+
+1817
+01:34:31,506 --> 01:34:34,475
+actor, james Burt, john
+McDermott, claire Waite-Brown,
+
+1818
+01:34:34,664 --> 01:34:38,135
+mazzilene Smith, neil Velio,
+rocky Thomas, jim James, david
+
+1819
+01:34:38,175 --> 01:34:41,771
+Marzell, cy Jobling, rachel
+Corbett, dave Jackson, mike
+
+1820
+01:34:41,811 --> 01:34:45,408
+Hamilton, matt Medeiros,
+marshall Brown and Cameron Moll.
+
+1821
+01:34:45,408 --> 01:34:46,489
+You can join them if you like.
+
+1822
+01:34:46,489 --> 01:34:52,770
+Just head over clutching your
+credit card to weeklypodnewsnet.
+
+1823
+01:34:52,770 --> 01:34:57,444
+You can start for just $3 a
+month and get in that list, and
+
+1824
+01:34:57,465 --> 01:34:58,948
+that'll be a splendid thing.
+
+1825
+01:34:58,948 --> 01:35:01,274
+So thank you for them.
+
+1826
+01:35:01,274 --> 01:35:02,658
+What's happened for you this
+week, sam?
+
+1827
+01:35:03,765 --> 01:35:06,871
+Sam Sethi: Well, I had a weird
+epiphany moment.
+
+1828
+01:35:06,871 --> 01:35:11,859
+So we are putting creators as a
+podcast with Buzzsprout Thank
+
+1829
+01:35:11,899 --> 01:35:16,694
+you to Alban and I was checking
+out co-host and I was going
+
+1830
+01:35:16,734 --> 01:35:19,448
+through various features and one
+of the things that I wanted to
+
+1831
+01:35:19,488 --> 01:35:23,655
+do with the creators podcast was
+also to create a blog post with
+
+1832
+01:35:23,655 --> 01:35:24,618
+a screencast in it.
+
+1833
+01:35:24,618 --> 01:35:28,376
+So, let's say we were talking
+about a new technology with a
+
+1834
+01:35:28,395 --> 01:35:28,978
+screencast in it.
+
+1835
+01:35:28,978 --> 01:35:31,145
+So, let's say we were talking
+about a new technology.
+
+1836
+01:35:31,145 --> 01:35:33,569
+I can reference it and say, oh,
+by the way, in this episode you
+
+1837
+01:35:33,569 --> 01:35:35,494
+can go to read the blog post
+and see the screencast of how
+
+1838
+01:35:35,515 --> 01:35:35,996
+this works.
+
+1839
+01:35:35,996 --> 01:35:39,885
+And then I went to Buzzsprout
+and I realised that CoHost,
+
+1840
+01:35:40,206 --> 01:35:44,296
+their AI technology, does our
+transcriptions, it does our show
+
+1841
+01:35:44,296 --> 01:35:49,636
+titles, but it also pre-creates
+a blog copy that you can put
+
+1842
+01:35:49,716 --> 01:35:50,698
+straight into a blog post.
+
+1843
+01:35:50,698 --> 01:35:52,853
+And I thought, wow, okay.
+
+1844
+01:35:53,505 --> 01:35:57,595
+So I actually went and took the
+interview or the episode that we
+
+1845
+01:35:57,595 --> 01:36:00,412
+did with Maya Prohovnik and I
+went and looked at what
+
+1846
+01:36:00,471 --> 01:36:04,247
+Buzzsprout wrote about that
+whole episode and I've cut and
+
+1847
+01:36:04,287 --> 01:36:09,518
+pasted that into True Fans, into
+the blog for Pod News Weekly
+
+1848
+01:36:09,557 --> 01:36:14,194
+Review, and so you can now just
+create blog posts instantly from
+
+1849
+01:36:14,194 --> 01:36:15,877
+audio shows.
+
+1850
+01:36:15,877 --> 01:36:17,650
+So I think it's quite a nice
+thing.
+
+1851
+01:36:17,650 --> 01:36:21,154
+I would love to work out a way
+where we could automate that in
+
+1852
+01:36:21,215 --> 01:36:23,484
+some way, but I don't know how
+we're going to do that yet.
+
+1853
+01:36:23,484 --> 01:36:26,895
+But I do know Dave Jones is
+working on something related to
+
+1854
+01:36:26,935 --> 01:36:27,076
+that.
+
+1855
+01:36:28,367 --> 01:36:31,048
+James Cridland: Oh, interesting,
+have you been on any?
+
+1856
+01:36:31,048 --> 01:36:32,975
+In fact, I know this.
+
+1857
+01:36:32,975 --> 01:36:38,112
+I saw you in some newsletter
+this week, in some competing
+
+1858
+01:36:38,171 --> 01:36:38,673
+newsletter.
+
+1859
+01:36:38,673 --> 01:36:42,113
+Not competing, James, not
+competing, no, not really.
+
+1860
+01:36:44,305 --> 01:36:47,768
+Sam Sethi: No, andrea lovely
+Andrea that she is invited me on
+
+1861
+01:36:47,768 --> 01:36:50,850
+to Eurowaves to talk about a
+little bit about, obviously,
+
+1862
+01:36:50,890 --> 01:36:56,051
+true Fans, but I was also
+talking about the industry and a
+
+1863
+01:36:56,051 --> 01:36:56,993
+lot about AI.
+
+1864
+01:36:56,993 --> 01:37:01,726
+I mean, I'm very gung-ho on
+what we're doing with AI and
+
+1865
+01:37:01,967 --> 01:37:04,046
+yeah, so I talked a little bit
+about that and I'll be
+
+1866
+01:37:04,106 --> 01:37:08,506
+presenting and demoing at the
+London Podcast Show some of our
+
+1867
+01:37:08,587 --> 01:37:11,613
+new interface that we're working
+on related to AI as well.
+
+1868
+01:37:12,515 --> 01:37:14,179
+James Cridland: Very nice, too
+Excellent.
+
+1869
+01:37:14,179 --> 01:37:16,974
+It would be worthwhile finding
+out a little bit more about that
+
+1870
+01:37:16,974 --> 01:37:16,974
+.
+
+1871
+01:37:16,974 --> 01:37:19,990
+What else is going on?
+
+1872
+01:37:19,990 --> 01:37:23,672
+We mentioned Stripe earlier.
+
+1873
+01:37:23,672 --> 01:37:24,595
+That's Stripe with a P.
+
+1874
+01:37:24,595 --> 01:37:27,532
+It is yes, that's Stripe with a
+P it is yes.
+
+1875
+01:37:30,966 --> 01:37:32,337
+Sam Sethi: One of our things
+that we did was we created one
+
+1876
+01:37:32,356 --> 01:37:35,273
+click top up of your wallet via
+Stripe in TrueFans.
+
+1877
+01:37:35,273 --> 01:37:38,511
+That was something that I
+thought was a very quick feature
+
+1878
+01:37:38,511 --> 01:37:40,152
+and you said it earlier.
+
+1879
+01:37:40,152 --> 01:37:44,751
+There are a lot of people
+giving us boosts from TrueFans
+
+1880
+01:37:44,805 --> 01:37:47,149
+and that's because I think it's
+easy to do it from TrueFans.
+
+1881
+01:37:47,149 --> 01:37:48,828
+I'm not saying it's not easy in
+other apps.
+
+1882
+01:37:48,828 --> 01:37:51,393
+I just think we've done an easy
+method.
+
+1883
+01:37:52,175 --> 01:37:56,389
+But one of the criticisms we had
+was that I've accumulated all
+
+1884
+01:37:56,469 --> 01:37:58,474
+this money in my creator's
+dashboard.
+
+1885
+01:37:58,474 --> 01:37:59,856
+How do I get it out?
+
+1886
+01:37:59,856 --> 01:38:05,595
+So we've basically allowed you
+to either enter your third party
+
+1887
+01:38:05,595 --> 01:38:08,917
+external wallet and then you
+can just move your sats from one
+
+1888
+01:38:08,917 --> 01:38:12,194
+wallet to another so from a
+true fans wallet to a fountain
+
+1889
+01:38:12,216 --> 01:38:15,408
+wallet or a podverse or a
+podcast guru wallet or, if you
+
+1890
+01:38:15,448 --> 01:38:19,322
+prefer, you can convert that
+into fiat money and you can do a
+
+1891
+01:38:19,322 --> 01:38:23,952
+one click withdrawal straight
+back to stripe and you can then
+
+1892
+01:38:24,172 --> 01:38:27,426
+say I've got 10 000 sats and I
+want to convert that back into
+
+1893
+01:38:27,485 --> 01:38:28,346
+pounds or dollars.
+
+1894
+01:38:28,346 --> 01:38:30,309
+We'll tell you how much that is
+.
+
+1895
+01:38:30,309 --> 01:38:33,052
+You click the withdraw button
+and it will appear in your
+
+1896
+01:38:33,092 --> 01:38:34,795
+credit card or your bank account
+.
+
+1897
+01:38:34,795 --> 01:38:36,676
+So, yes, one click access.
+
+1898
+01:38:37,337 --> 01:38:38,699
+James Cridland: Very nice, very
+nice.
+
+1899
+01:38:38,699 --> 01:38:47,948
+And you're getting very excited
+about another book which you're
+
+1900
+01:38:47,948 --> 01:38:49,489
+not going to read, but you're
+going to get somebody else to
+
+1901
+01:38:49,510 --> 01:38:50,471
+read for you, because that's the
+way you roll.
+
+1902
+01:38:50,471 --> 01:38:53,176
+I understand how this stuff
+works, but it's from Sir Tim
+
+1903
+01:38:53,256 --> 01:38:54,016
+Berners-Lee.
+
+1904
+01:38:54,016 --> 01:39:06,192
+Famously, sir Tim Berners-Lee
+in the opening of the London
+
+1905
+01:39:06,212 --> 01:39:07,074
+Olympics in 2012.
+
+1906
+01:39:07,074 --> 01:39:08,420
+Famously, the American
+commentator saying well, I don't
+
+1907
+01:39:08,420 --> 01:39:10,024
+know who he was, but the
+inventor, of course, of the
+
+1908
+01:39:10,064 --> 01:39:16,220
+World Wide Web, and he ended up
+actually unveiling at that very
+
+1909
+01:39:17,021 --> 01:39:20,930
+ceremony, something saying this
+is for everyone and that's his
+
+1910
+01:39:21,011 --> 01:39:22,373
+new book, isn't it?
+
+1911
+01:39:22,373 --> 01:39:23,797
+You're very excited by it.
+
+1912
+01:39:25,024 --> 01:39:29,474
+Sam Sethi: Yes, I think the
+title about it is, you know, and
+
+1913
+01:39:29,474 --> 01:39:32,046
+I think, given where we are in
+the world today, with where the
+
+1914
+01:39:32,127 --> 01:39:35,961
+internet's fragmenting and where
+everything is changing, I think
+
+1915
+01:39:35,961 --> 01:39:39,911
+the reminder that he invented
+this for everyone, for humanity,
+
+1916
+01:39:39,911 --> 01:39:41,654
+I think, is a telling time.
+
+1917
+01:39:41,654 --> 01:39:43,278
+Book's coming out in september.
+
+1918
+01:39:43,278 --> 01:39:44,868
+You can pre-order it now.
+
+1919
+01:39:44,868 --> 01:39:49,086
+Um, although, like that
+American commentator, I didn't
+
+1920
+01:39:49,367 --> 01:39:52,952
+go as big a faux pas as that,
+but I did, as you may recall,
+
+1921
+01:39:53,064 --> 01:39:54,752
+sit next to Tim Berners-Lee over
+lunch.
+
+1922
+01:39:55,725 --> 01:39:58,270
+And I did turn around to him and
+say what do you do?
+
+1923
+01:39:58,270 --> 01:40:00,029
+Yes, so.
+
+1924
+01:40:00,029 --> 01:40:03,230
+The classic.
+
+1925
+01:40:03,230 --> 01:40:06,692
+Yes, at which point he said I
+invented the web.
+
+1926
+01:40:06,692 --> 01:40:11,247
+Yes, dig a hole yes humble brag
+indeed.
+
+1927
+01:40:11,247 --> 01:40:15,078
+Um, anyway, james, on that,
+that embarrassing note.
+
+1928
+01:40:15,078 --> 01:40:16,444
+Uh, what's happened for you
+this week?
+
+1929
+01:40:16,703 --> 01:40:20,613
+James Cridland: well, um, I
+wrote a thing about the new
+
+1930
+01:40:20,774 --> 01:40:24,463
+location tag, which, um, I think
+is you know.
+
+1931
+01:40:24,463 --> 01:40:28,493
+We're just getting ready for
+that to um, for the revisions of
+
+1932
+01:40:28,493 --> 01:40:30,707
+that to get into the new
+podcast namespace.
+
+1933
+01:40:30,707 --> 01:40:36,337
+So you'll find that blog post
+over at podcastnamespaceorg
+
+1934
+01:40:36,637 --> 01:40:39,469
+under the location tag in there.
+
+1935
+01:40:39,469 --> 01:40:42,033
+I've remembered that I own that
+website.
+
+1936
+01:40:42,033 --> 01:40:43,858
+Might as well do something with
+it.
+
+1937
+01:40:43,858 --> 01:40:48,795
+But the point of the blog post
+was really just to point out the
+
+1938
+01:40:48,795 --> 01:40:53,953
+benefit of the open street map
+functionality in there.
+
+1939
+01:40:53,953 --> 01:40:57,099
+It's very easy, I think, for
+quite a lot of people just to
+
+1940
+01:40:57,185 --> 01:40:59,470
+put the lat alone and think that
+they've done everything.
+
+1941
+01:40:59,470 --> 01:41:03,886
+And yeah, you can do that with
+the spec.
+
+1942
+01:41:05,128 --> 01:41:07,354
+But it's not really going to be
+a particularly exciting
+
+1943
+01:41:07,434 --> 01:41:08,015
+experience.
+
+1944
+01:41:08,015 --> 01:41:11,970
+And I think what I'm excited
+about is being able to turn
+
+1945
+01:41:11,989 --> 01:41:19,827
+around and say show me, make a
+big map of lots of podcasts
+
+1946
+01:41:19,867 --> 01:41:22,974
+which are to do with wineries,
+for example.
+
+1947
+01:41:22,974 --> 01:41:26,807
+Don't even make a map, just
+show me All of the podcasts
+
+1948
+01:41:26,828 --> 01:41:29,826
+which are to do with vineyards
+in the south of France, for
+
+1949
+01:41:29,886 --> 01:41:30,306
+example.
+
+1950
+01:41:30,306 --> 01:41:34,255
+You can do that with
+OpenStreetMap IDs.
+
+1951
+01:41:34,255 --> 01:41:42,051
+You can't do that with just a
+random lat-lon point on the map.
+
+1952
+01:41:42,051 --> 01:41:49,381
+So this will help you get real
+visibility for shows.
+
+1953
+01:41:50,206 --> 01:41:53,853
+So please go and read that in
+case you're thinking about
+
+1954
+01:41:54,012 --> 01:41:56,865
+implementing the podcast
+location tag, but you're
+
+1955
+01:41:56,886 --> 01:42:00,814
+thinking about being lazy and
+not using OpenStreetMap, because
+
+1956
+01:42:00,814 --> 01:42:06,452
+it's a super useful thing and
+will really make you know, allow
+
+1957
+01:42:06,452 --> 01:42:09,277
+us to do loads of really
+interesting things.
+
+1958
+01:42:09,277 --> 01:42:16,391
+If you are, for example,
+producing a podcast app which is
+
+1959
+01:42:16,391 --> 01:42:23,466
+all about shows from churches,
+let's just say, then you could
+
+1960
+01:42:23,868 --> 01:42:29,157
+use the OpenStreetMap IDs to
+actually give not just maps of
+
+1961
+01:42:29,197 --> 01:42:32,108
+those churches but lists of
+those churches where they all
+
+1962
+01:42:32,287 --> 01:42:32,368
+are.
+
+1963
+01:42:32,368 --> 01:42:37,505
+All of that a different way in
+to the podcast information, and
+
+1964
+01:42:37,524 --> 01:42:40,329
+I think quite a lot of this is
+all to do with.
+
+1965
+01:42:40,329 --> 01:42:45,920
+So far, everybody is just using
+podcast apps.
+
+1966
+01:42:45,920 --> 01:42:49,574
+Where you go in, you search for
+a podcast, you listen to the
+
+1967
+01:42:49,614 --> 01:42:54,372
+podcast, but actually we can
+organise the world of audio in
+
+1968
+01:42:54,432 --> 01:42:58,787
+lots of other ways as well, and
+I do think that the location tag
+
+1969
+01:42:58,787 --> 01:43:02,256
+is one of the most exciting
+things there from that point of
+
+1970
+01:43:02,296 --> 01:43:02,435
+view.
+
+1971
+01:43:03,078 --> 01:43:05,166
+Sam Sethi: Anyway, there we are.
+
+1972
+01:43:05,166 --> 01:43:10,657
+You know that we use the new
+format for you in Pod News Daily
+
+1973
+01:43:10,657 --> 01:43:11,618
+, if anyone wants to see it.
+
+1974
+01:43:11,944 --> 01:43:14,771
+James Cridland: But we are
+switching to OpenStreetMaps from
+
+1975
+01:43:14,771 --> 01:43:17,846
+Google Maps for the very reason
+you just explained Hurrah,
+
+1976
+01:43:18,006 --> 01:43:23,573
+which is an excellent thing, and
+also a few things on my
+
+1977
+01:43:23,632 --> 01:43:24,877
+personal blog.
+
+1978
+01:43:24,877 --> 01:43:29,453
+There's something about
+FreshRSS which I have just gone
+
+1979
+01:43:29,512 --> 01:43:31,756
+to use.
+
+1980
+01:43:31,756 --> 01:43:36,252
+Instead of spending lots of
+money on a paid for RSS reader,
+
+1981
+01:43:36,734 --> 01:43:38,578
+I thought I've got these boxes
+hidden away.
+
+1982
+01:43:38,578 --> 01:43:42,414
+I might as well use them, so
+I've thrown that on there of how
+
+1983
+01:43:42,414 --> 01:43:43,337
+to install that.
+
+1984
+01:43:43,337 --> 01:43:47,511
+A few other things and perhaps
+one thing.
+
+1985
+01:43:47,511 --> 01:43:52,311
+It's a little bit sweary, but
+there's a radio station here in
+
+1986
+01:43:52,351 --> 01:43:56,305
+Australia which, um a sounds
+rubbish um, and really sounds
+
+1987
+01:43:56,445 --> 01:43:57,689
+not very good at all.
+
+1988
+01:43:57,689 --> 01:44:01,738
+But also um B has been using an
+AI voice for the last six
+
+1989
+01:44:01,797 --> 01:44:05,212
+months and no one has noticed,
+probably because the radio
+
+1990
+01:44:05,231 --> 01:44:07,636
+station sounds so appalling I
+would doubt that anybody's
+
+1991
+01:44:07,737 --> 01:44:08,658
+actually listening to it.
+
+1992
+01:44:08,658 --> 01:44:11,373
+But anyway, it's worth a read.
+
+1993
+01:44:11,373 --> 01:44:14,068
+If you want to go and have a
+look at that, jamescridlandnet
+
+1994
+01:44:14,087 --> 01:44:16,756
+slash blog is where you'll find
+that.
+
+1995
+01:44:17,787 --> 01:44:18,449
+Sam Sethi: I love the line.
+
+1996
+01:44:18,449 --> 01:44:20,953
+It's the Milli Vanilli of
+Sydney radio.
+
+1997
+01:44:21,664 --> 01:44:23,390
+James Cridland: Yes, milli
+Vanilli.
+
+1998
+01:44:23,390 --> 01:44:26,197
+Remember them, my goodness.
+
+1999
+01:44:26,197 --> 01:44:27,768
+And that's it for this week.
+
+2000
+01:44:27,768 --> 01:44:30,113
+All of our podcast stories
+taken from the Pod News daily
+
+2001
+01:44:30,173 --> 01:44:31,476
+newsletter at podnewsnet.
+
+2002
+01:44:32,586 --> 01:44:34,313
+Sam Sethi: You can support this
+show by streaming stats.
+
+2003
+01:44:34,313 --> 01:44:37,139
+You can give us feedback by
+using the Buzzsprout fan mail
+
+2004
+01:44:37,179 --> 01:44:38,265
+link in your show notes.
+
+2005
+01:44:38,265 --> 01:44:42,351
+You can send us a super comment
+or a boost or become a power
+
+2006
+01:44:42,391 --> 01:44:45,917
+supporter, like the excellent 18
+at weeklypodnewsnet.
+
+2007
+01:44:46,985 --> 01:44:49,574
+James Cridland: Our music is
+from TM Studios.
+
+2008
+01:44:49,574 --> 01:44:53,193
+Our voiceover is Sheila D, our
+audio is recorded using Clean
+
+2009
+01:44:53,233 --> 01:44:56,430
+Feed, we edit with Hindenburg
+and we're hosted and sponsored
+
+2010
+01:44:56,831 --> 01:44:57,533
+by Buzzsprout.
+
+2011
+01:44:57,533 --> 01:44:59,993
+Start podcasting, keep
+podcasting.
+
+2012
+01:44:59,993 --> 01:45:02,032
+Get updated every day.
+
+2013
+01:45:02,032 --> 01:45:05,635
+Subscribe to our newsletter at
+podnewsnet.
+
+2014
+01:45:06,426 --> 01:45:09,251
+Ted Sarandos: Tell your friends
+and grow the show and support us
+
+2015
+01:45:09,251 --> 01:45:10,158
+, and support us.
+
+2016
+01:45:10,158 --> 01:45:11,386
+The Pod News Weekly.
+
+2017
+01:45:11,386 --> 01:45:13,212
+Review will return next week.
+
+2018
+01:45:13,212 --> 01:45:14,355
+Keep listening.

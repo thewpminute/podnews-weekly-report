@@ -1,0 +1,5157 @@
+  1
+00:00:01,040 --> 00:00:04,548
+Speaker 1: The Pod News Weekly
+Review with Buzzsprout.
+
+2
+00:00:04,548 --> 00:00:07,894
+Start podcasting, keep
+podcasting.
+
+3
+00:00:09,082 --> 00:00:12,070
+Speaker 2: We joined today by
+Annalise Nielsen.
+
+4
+00:00:12,070 --> 00:00:15,361
+Now she is Head of Podcast
+Strategy and Development at
+
+5
+00:00:15,400 --> 00:00:16,263
+Pacific Content.
+
+6
+00:00:16,263 --> 00:00:18,007
+Annalise hello, how are you?
+
+7
+00:00:18,751 --> 00:00:19,010
+Speaker 3: Thanks.
+
+8
+00:00:20,120 --> 00:00:20,861
+Speaker 2: So let's start off.
+
+9
+00:00:20,861 --> 00:00:25,871
+Last year, lower Street bought
+Pacific Content and you're at
+
+10
+00:00:25,913 --> 00:00:26,614
+Pacific Content.
+
+11
+00:00:26,614 --> 00:00:28,946
+You were there at Pacific
+Content when it was purchased.
+
+12
+00:00:28,946 --> 00:00:30,411
+What's changed?
+
+13
+00:00:30,411 --> 00:00:34,909
+What's life been like now as
+part of Lower Street, within the
+
+14
+00:00:34,909 --> 00:00:36,112
+Pacific Content bubble?
+
+15
+00:00:37,661 --> 00:00:39,740
+Speaker 3: Well, in a lot of
+ways things are similar.
+
+16
+00:00:39,740 --> 00:00:44,350
+I would say like my role is
+pretty similar across both
+
+17
+00:00:45,972 --> 00:00:51,844
+companies, so I sit sort of
+between marketing and sales, I
+
+18
+00:00:51,863 --> 00:00:55,768
+put together proposals for
+clients, I write our newsletter,
+
+19
+00:00:55,768 --> 00:00:59,988
+I do a lot of thought
+leadership kind of content and
+
+20
+00:01:00,128 --> 00:01:01,633
+plan events for Lower Street.
+
+21
+00:01:01,633 --> 00:01:04,664
+So that's maybe something
+that's new for me at Lower
+
+22
+00:01:04,703 --> 00:01:07,628
+Street, but still sort of within
+the same wheelhouse as what I
+
+23
+00:01:07,668 --> 00:01:08,730
+was doing at Pacific Content.
+
+24
+00:01:08,730 --> 00:01:11,593
+And I would say, like the
+difference between the two
+
+25
+00:01:11,674 --> 00:01:12,956
+companies or like where we're at
+now.
+
+26
+00:01:12,956 --> 00:01:20,483
+You know, pacific Content was
+previously owned by a very large
+
+27
+00:01:20,483 --> 00:01:22,807
+media conglomerate, so that
+definitely impacted sort of day
+
+28
+00:01:22,826 --> 00:01:25,271
+to day business and now part of
+a scrappy startup.
+
+29
+00:01:25,271 --> 00:01:28,102
+So there's a lot more
+flexibility that comes with that
+
+30
+00:01:28,102 --> 00:01:28,102
+.
+
+31
+00:01:28,501 --> 00:01:31,769
+We are also a global team, so
+there are people all over the
+
+32
+00:01:31,810 --> 00:01:36,230
+world across lots of different
+time zones, which is pretty cool
+
+33
+00:01:36,230 --> 00:01:39,760
+, and we all work remotely and
+so, yeah, those are the main
+
+34
+00:01:40,182 --> 00:01:41,164
+sort of differences.
+
+35
+00:01:41,164 --> 00:01:44,412
+I would say Lower Street also,
+like with the acquisition of
+
+36
+00:01:44,451 --> 00:01:49,248
+Pacific Content, has much more
+of a broad offering, I would say
+
+37
+00:01:49,248 --> 00:01:50,310
+, than Pacific Content did.
+
+38
+00:01:50,310 --> 00:01:53,346
+Pacific Content was known for a
+very specific type of project,
+
+39
+00:01:54,248 --> 00:01:58,320
+whereas Lower Street, you know,
+we sort of run the gambit in
+
+40
+00:01:58,361 --> 00:01:59,644
+what we can offer to different
+clients.
+
+41
+00:01:59,644 --> 00:02:04,605
+So those are, I would say, the
+main differences, but overall a
+
+42
+00:02:05,167 --> 00:02:06,149
+lot of similarities.
+
+43
+00:02:06,149 --> 00:02:08,824
+A lot of my colleagues from
+Pacific content came over to
+
+44
+00:02:08,844 --> 00:02:13,443
+Laura street as well, so a lot
+of familiar faces where I am too
+
+45
+00:02:13,443 --> 00:02:13,443
+.
+
+46
+00:02:14,265 --> 00:02:17,974
+Speaker 2: Now I was going
+through LinkedIn and I saw you
+
+47
+00:02:18,034 --> 00:02:21,682
+writing about YouTube and, of
+course, youtube is now the
+
+48
+00:02:21,763 --> 00:02:22,524
+flavor of the month.
+
+49
+00:02:22,524 --> 00:02:26,050
+Everyone's talking about it
+allegedly being the place that
+
+50
+00:02:26,129 --> 00:02:29,260
+podcasting should be, and
+everyone's going to it, but, of
+
+51
+00:02:29,300 --> 00:02:33,031
+course, the big thing in 25 is
+about video, video, video, video
+
+52
+00:02:33,031 --> 00:02:33,292
+video.
+
+53
+00:02:33,292 --> 00:02:35,480
+That's all you seem to hear
+about Now.
+
+54
+00:02:35,480 --> 00:02:39,371
+You wrote a report recently
+which was all about YouTube and
+
+55
+00:02:39,411 --> 00:02:42,026
+video content, so I thought I'd
+pick your brains.
+
+56
+00:02:42,026 --> 00:02:42,326
+Really.
+
+57
+00:02:42,326 --> 00:02:44,189
+What are your initial thoughts?
+
+58
+00:02:44,189 --> 00:02:48,507
+Where is youtube in the podcast
+landscape and where is video,
+
+59
+00:02:48,766 --> 00:02:50,812
+more importantly, within that
+podcast landscape as well?
+
+60
+00:02:51,741 --> 00:02:54,467
+Speaker 3: so I think those are
+sort of two different questions.
+
+61
+00:02:54,467 --> 00:02:58,387
+I think that, in a lot of ways,
+we conflate video with youtube,
+
+62
+00:02:58,387 --> 00:03:00,634
+and I don't necessarily think
+that those are the same thing,
+
+63
+00:03:01,056 --> 00:03:04,127
+but, to start to level set, a
+lot of the conversation around
+
+64
+00:03:04,146 --> 00:03:06,734
+YouTube started when it became
+clear that YouTube was now the
+
+65
+00:03:06,774 --> 00:03:09,140
+number one platform that people
+are using to consume podcasts.
+
+66
+00:03:09,140 --> 00:03:12,389
+So YouTube beat out Spotify and
+Apple podcasts for the first
+
+67
+00:03:12,429 --> 00:03:14,480
+time, and that was a huge deal.
+
+68
+00:03:14,480 --> 00:03:15,344
+It is a huge deal.
+
+69
+00:03:15,344 --> 00:03:17,835
+We should definitely be
+thinking about that data.
+
+70
+00:03:17,835 --> 00:03:20,644
+The reality, though, is that
+it's YouTube, and then there's
+
+71
+00:03:20,805 --> 00:03:24,342
+every other podcast platform
+that exists out there, and, for
+
+72
+00:03:24,382 --> 00:03:27,169
+the most part, YouTube is the
+only platform that people are
+
+73
+00:03:27,229 --> 00:03:27,912
+using to watch video.
+
+74
+00:03:27,912 --> 00:03:29,145
+Now, I know that there's
+exceptions there.
+
+75
+00:03:29,145 --> 00:03:31,549
+I know that Spotify is pivoting
+towards video.
+
+76
+00:03:31,549 --> 00:03:33,266
+I know that Apple has video
+capabilities.
+
+77
+00:03:33,266 --> 00:03:35,725
+I know that lots of podcasts,
+like Podcast 2.0, there's lots
+
+78
+00:03:35,765 --> 00:03:38,072
+of video watching capabilities.
+
+79
+00:03:38,072 --> 00:03:40,866
+Most people don't even know
+that they can watch video
+
+80
+00:03:40,907 --> 00:03:44,253
+podcasts across these other
+platforms, particularly Apple,
+
+81
+00:03:44,167 --> 00:03:44,887
+which has always had video
+podcasts across these other
+
+82
+00:03:44,799 --> 00:03:45,587
+platforms, particularly Apple,
+which has always had video
+
+83
+00:03:45,608 --> 00:03:48,853
+podcasts, and so, for the
+majority of the video podcast
+
+84
+00:03:48,872 --> 00:03:50,074
+consumption, that's happening on
+YouTube.
+
+85
+00:03:50,074 --> 00:03:55,149
+And then the other thing I will
+say is like YouTube still only
+
+86
+00:03:55,189 --> 00:03:58,622
+makes up about 30% of the
+podcast consumption that we see.
+
+87
+00:03:58,622 --> 00:04:03,991
+So yes, it's more than Spotify,
+it's more than Apple Still
+
+88
+00:04:04,032 --> 00:04:05,715
+about a third of the consumption
+.
+
+89
+00:04:05,715 --> 00:04:10,431
+So if we sort of take all of
+those things together then we
+
+90
+00:04:10,451 --> 00:04:14,824
+can say like video consumption
+primarily happening on YouTube,
+
+91
+00:04:15,406 --> 00:04:18,112
+that's really still only about a
+third of the consumption that's
+
+92
+00:04:18,112 --> 00:04:18,432
+happening.
+
+93
+00:04:19,920 --> 00:04:22,487
+I also would say that out of all
+of the consumption that's
+
+94
+00:04:22,507 --> 00:04:26,242
+happening on YouTube, not all of
+that is video, actually video
+
+95
+00:04:26,262 --> 00:04:26,564
+watching.
+
+96
+00:04:26,564 --> 00:04:30,872
+A lot of that is consumption of
+podcasts that were published on
+
+97
+00:04:30,872 --> 00:04:32,670
+YouTube but don't have a video
+component.
+
+98
+00:04:32,670 --> 00:04:34,740
+So this is like, you know,
+podcasts that are published with
+
+99
+00:04:34,740 --> 00:04:38,012
+just a static image, or
+podcasts that are published on
+
+100
+00:04:38,031 --> 00:04:41,021
+YouTube music without a video
+component.
+
+101
+00:04:41,021 --> 00:04:43,107
+So that's a big part of that as
+well.
+
+102
+00:04:43,107 --> 00:04:46,254
+And then there's also you know
+the consumption that happens
+
+103
+00:04:46,314 --> 00:04:49,163
+where there is a video element
+of the podcast but people aren't
+
+104
+00:04:49,163 --> 00:04:50,185
+actually watching that.
+
+105
+00:04:50,185 --> 00:04:51,430
+They're minimizing their
+screens.
+
+106
+00:04:52,060 --> 00:04:54,711
+I think we know now a huge
+amount of YouTube consumption is
+
+107
+00:04:54,711 --> 00:04:57,422
+happening on people's
+televisions, so they're putting
+
+108
+00:04:57,461 --> 00:04:59,649
+it on and then they're doing
+other things in the background.
+
+109
+00:04:59,649 --> 00:05:02,543
+This is a huge trend that we
+see with YouTube now and
+
+110
+00:05:02,564 --> 00:05:03,925
+YouTube's really leaning into
+that.
+
+111
+00:05:03,925 --> 00:05:06,589
+You know there was a recent
+report that they're beating out
+
+112
+00:05:06,629 --> 00:05:10,259
+traditional television for
+consumption on televisions, and
+
+113
+00:05:10,279 --> 00:05:10,480
+that's.
+
+114
+00:05:10,480 --> 00:05:13,670
+You know that consumption makes
+a lot of sense.
+
+115
+00:05:13,670 --> 00:05:15,026
+It's something to put on in the
+background.
+
+116
+00:05:15,026 --> 00:05:18,005
+Does that mean that people are
+watching those entire videos,
+
+117
+00:05:18,206 --> 00:05:21,894
+those entire you know one, two,
+three hour long episodes?
+
+118
+00:05:21,894 --> 00:05:24,064
+They're not right, it's
+something that's on in the
+
+119
+00:05:24,103 --> 00:05:24,565
+background.
+
+120
+00:05:24,565 --> 00:05:27,708
+So I think all of those things
+are important for us to think
+
+121
+00:05:27,747 --> 00:05:30,483
+about when we think about our
+video strategy.
+
+122
+00:05:30,524 --> 00:05:33,891
+When it comes to podcasts, I
+think you know there's a lot of
+
+123
+00:05:33,971 --> 00:05:36,125
+nuance in this conversation that
+I think we're missing.
+
+124
+00:05:36,125 --> 00:05:40,302
+When we just look at this data
+of you know, YouTube is winning
+
+125
+00:05:40,322 --> 00:05:44,771
+podcasts and we all need to
+pivot to video Like maybe maybe
+
+126
+00:05:44,812 --> 00:05:47,846
+video makes the most sense for
+your podcast project, Maybe it
+
+127
+00:05:47,886 --> 00:05:49,771
+doesn't make the most sense for
+your podcast project.
+
+128
+00:05:49,771 --> 00:05:52,648
+Video comes with a lot of
+additional costs the majority of
+
+129
+00:05:52,648 --> 00:05:55,668
+the time, and to do it right
+especially, um, there's a lot of
+
+130
+00:05:55,668 --> 00:05:58,579
+costs involved and there's also
+a lot of sacrifices involved in
+
+131
+00:05:58,579 --> 00:06:00,543
+making a video podcast, because
+it means that you're
+
+132
+00:06:00,562 --> 00:06:03,165
+sacrificing the ability to do
+things that you can do with
+
+133
+00:06:03,406 --> 00:06:04,387
+audio only projects.
+
+134
+00:06:04,387 --> 00:06:09,593
+So that's sort of the basics of
+my thoughts on youtube yeah, no
+
+135
+00:06:09,593 --> 00:06:12,136
+, I, I I can see the trend.
+
+136
+00:06:12,516 --> 00:06:15,646
+Speaker 2: Um, I think what
+we're seeing is the high-end
+
+137
+00:06:15,726 --> 00:06:20,764
+podcasts that have significant
+budget or significant teams that
+
+138
+00:06:20,764 --> 00:06:25,214
+can afford to have both an
+audio and video strategy are
+
+139
+00:06:25,596 --> 00:06:25,836
+going.
+
+140
+00:06:25,836 --> 00:06:29,567
+Okay, we'll put our video
+strategy onto YouTube, but we
+
+141
+00:06:29,607 --> 00:06:33,339
+will also have an audio strategy
+that goes onto other platforms.
+
+142
+00:06:33,339 --> 00:06:37,233
+We're also seeing a lot of the
+video, as you said, in the
+
+143
+00:06:37,273 --> 00:06:39,500
+pocket, but you have to be a
+subscriber, right?
+
+144
+00:06:39,500 --> 00:06:43,225
+If you try and put a video in
+your pocket, you you'll get ad
+
+145
+00:06:43,266 --> 00:06:43,887
+interruptions.
+
+146
+00:06:43,887 --> 00:06:47,853
+You will get the YouTube app
+not liking it and glitching in
+
+147
+00:06:47,874 --> 00:06:48,314
+your pocket.
+
+148
+00:06:48,314 --> 00:06:49,096
+It won't minimize.
+
+149
+00:06:49,096 --> 00:06:52,302
+So they're driving you down a
+paid subscription model in order
+
+150
+00:06:52,302 --> 00:06:53,586
+to have that capability.
+
+151
+00:06:54,319 --> 00:06:59,880
+So one of the things that I've
+noticed recently, though, with
+
+152
+00:06:59,920 --> 00:07:04,670
+the high-end podcasts is that
+they are moving to live as a
+
+153
+00:07:05,190 --> 00:07:05,752
+core strategy.
+
+154
+00:07:05,752 --> 00:07:09,163
+So, if you look at podcasts
+like the news agent or the rest
+
+155
+00:07:09,202 --> 00:07:16,935
+is politics, or even zateo or um
+rest is politics, usa, some of
+
+156
+00:07:16,954 --> 00:07:19,665
+the politics podcast I've
+watched, so you know now what I
+
+157
+00:07:19,706 --> 00:07:22,452
+listen to or watch, right, but
+they've gone live.
+
+158
+00:07:22,452 --> 00:07:26,449
+Why do you think they are also
+moving to live?
+
+159
+00:07:26,449 --> 00:07:28,281
+I get the lean back model of tv
+.
+
+160
+00:07:28,281 --> 00:07:33,630
+My teenage or early 20s
+daughters will have a video on
+
+161
+00:07:34,012 --> 00:07:38,307
+not watching it, but will listen
+and then lean into watch
+
+162
+00:07:38,369 --> 00:07:40,113
+something if it grabs their
+attention.
+
+163
+00:07:40,113 --> 00:07:42,240
+So I can see how that all works
+.
+
+164
+00:07:42,240 --> 00:07:46,072
+But live seems to be another
+trend that's coming.
+
+165
+00:07:46,072 --> 00:07:50,711
+So we've gone strangely from
+Apple Spotify to YouTube.
+
+166
+00:07:50,711 --> 00:07:54,403
+We've then gone strangely from
+audio to video and it feels like
+
+167
+00:07:54,403 --> 00:07:56,468
+we're now going video, live
+video.
+
+168
+00:07:56,468 --> 00:07:57,692
+What are your thoughts?
+
+169
+00:07:58,819 --> 00:08:00,363
+Speaker 3: I see what you're
+saying and I do see that trend
+
+170
+00:08:00,423 --> 00:08:01,024
+as well.
+
+171
+00:08:01,024 --> 00:08:03,812
+I don't know.
+
+172
+00:08:03,812 --> 00:08:06,528
+I think that there's always
+been a bit of a live element in
+
+173
+00:08:06,600 --> 00:08:07,180
+podcasting.
+
+174
+00:08:07,180 --> 00:08:10,790
+It's just that we had a lot
+more live in-person events back
+
+175
+00:08:10,829 --> 00:08:12,413
+in the day Before COVID.
+
+176
+00:08:12,413 --> 00:08:15,132
+That was a huge business line
+for a lot of podcasts.
+
+177
+00:08:15,132 --> 00:08:18,564
+Right Like my Favorite, murder
+would have massive tours that
+
+178
+00:08:18,584 --> 00:08:20,166
+they would do of live shows.
+
+179
+00:08:20,166 --> 00:08:24,065
+Criminal still does like
+massive live show tours.
+
+180
+00:08:24,065 --> 00:08:25,459
+They feel like they're
+constantly on tour.
+
+181
+00:08:25,459 --> 00:08:29,809
+So I think that's kind of
+always been there as a bit of an
+
+182
+00:08:29,809 --> 00:08:30,230
+element.
+
+183
+00:08:30,730 --> 00:08:33,605
+I think the difference is now
+it's just moved to being more of
+
+184
+00:08:33,605 --> 00:08:37,239
+a digital experience rather
+than an in-person live
+
+185
+00:08:37,298 --> 00:08:37,580
+experience.
+
+186
+00:08:37,580 --> 00:08:42,889
+I think probably part of this
+comes from a desire, I think
+
+187
+00:08:42,928 --> 00:08:45,934
+from the audience, to interact
+more with podcasters.
+
+188
+00:08:45,934 --> 00:08:49,486
+You have this like very deep
+parasocial relationship that
+
+189
+00:08:49,528 --> 00:08:51,371
+builds between a listener and a
+podcaster.
+
+190
+00:08:51,371 --> 00:08:55,211
+You know we know that like
+podcasting is very it's cliche
+
+191
+00:08:55,231 --> 00:08:57,039
+to say now, but it's a very
+intimate medium.
+
+192
+00:08:57,039 --> 00:08:59,018
+You're listening to them by
+yourself, usually with
+
+193
+00:08:59,061 --> 00:09:01,182
+headphones on, although maybe
+that's changing now with the
+
+194
+00:09:01,224 --> 00:09:03,350
+rise of YouTube and people
+putting it on in the background
+
+195
+00:09:03,392 --> 00:09:05,498
+on their TVs on, although maybe
+that's changing now with the
+
+196
+00:09:05,451 --> 00:09:06,565
+rise of YouTube and people
+putting it on in the background
+
+197
+00:09:06,517 --> 00:09:06,783
+on their TVs.
+
+198
+00:09:06,783 --> 00:09:07,423
+But for the most part, you know
+, that's what's sort of been.
+
+199
+00:09:07,423 --> 00:09:10,005
+A strength of the medium is
+sort of this relationship that
+
+200
+00:09:10,027 --> 00:09:11,871
+builds between the listener and
+the podcaster.
+
+201
+00:09:12,660 --> 00:09:17,190
+And I think, you know, most
+podcast platforms do not really
+
+202
+00:09:17,350 --> 00:09:20,501
+support interactivity in the way
+that a lot of other platforms,
+
+203
+00:09:20,621 --> 00:09:22,986
+a lot of other digital media
+does.
+
+204
+00:09:23,126 --> 00:09:27,182
+Right Like, social media really
+is built on that interactivity
+
+205
+00:09:27,482 --> 00:09:29,969
+that's what it's for is for us
+to have that, you know,
+
+206
+00:09:30,009 --> 00:09:32,325
+connection to somebody and being
+able to go back and forth with
+
+207
+00:09:32,345 --> 00:09:32,524
+them.
+
+208
+00:09:32,524 --> 00:09:37,000
+And YouTube also really
+prioritizes interactivity
+
+209
+00:09:37,279 --> 00:09:39,865
+between the creator and the
+audience.
+
+210
+00:09:39,865 --> 00:09:45,303
+And I would say that, you know,
+a live event affords that type
+
+211
+00:09:45,323 --> 00:09:49,152
+of interactivity in a way that
+we don't really get in other
+
+212
+00:09:49,192 --> 00:09:50,214
+spaces in podcasting.
+
+213
+00:09:50,214 --> 00:09:53,721
+So maybe that's where part of
+this is coming from and also
+
+214
+00:09:53,782 --> 00:09:55,488
+maybe that's part of the push on
+YouTube.
+
+215
+00:09:55,488 --> 00:09:59,850
+Right Like, youtube has a
+comment section that is usually
+
+216
+00:09:59,950 --> 00:10:04,769
+very robust and oftentimes
+creators are in that comment
+
+217
+00:10:04,788 --> 00:10:05,991
+section responding to people.
+
+218
+00:10:05,991 --> 00:10:09,149
+It's more of a conversation
+compared to a lot of other
+
+219
+00:10:09,831 --> 00:10:10,874
+podcast platforms.
+
+220
+00:10:10,874 --> 00:10:13,984
+I know that there are lots of
+other podcast platforms that do
+
+221
+00:10:14,043 --> 00:10:16,480
+have the ability to allow people
+to leave comments or to leave
+
+222
+00:10:16,500 --> 00:10:20,087
+reviews, but that type of
+interactivity is not something
+
+223
+00:10:20,107 --> 00:10:23,683
+that's been prioritized or
+emphasized across other podcast
+
+224
+00:10:23,703 --> 00:10:26,010
+platforms, so maybe that's part
+of it.
+
+225
+00:10:26,759 --> 00:10:29,086
+Speaker 2: Yeah, I think there
+are three elements.
+
+226
+00:10:29,086 --> 00:10:32,013
+Live gives you that feeling of
+being in the room with the
+
+227
+00:10:32,039 --> 00:10:33,163
+people, even if you're not.
+
+228
+00:10:33,163 --> 00:10:36,730
+I think YouTubers, you said,
+have comments, but I think the
+
+229
+00:10:36,812 --> 00:10:41,013
+chat live chat actually takes it
+one stage further, and I think
+
+230
+00:10:41,092 --> 00:10:44,124
+super chats give you that
+monetization that you can gain
+
+231
+00:10:44,224 --> 00:10:45,889
+from those live events.
+
+232
+00:10:45,889 --> 00:10:50,908
+Overall, though, if you were
+talking to a client for Pacific
+
+233
+00:10:50,948 --> 00:10:54,053
+Content or Lower Street, what
+would you be saying, right?
+
+234
+00:10:54,053 --> 00:10:57,710
+Would you be saying yes, 100%,
+you have to have a YouTube
+
+235
+00:10:57,730 --> 00:10:58,231
+strategy.
+
+236
+00:10:58,231 --> 00:11:01,048
+You cannot miss out because
+it's now the dominant platform.
+
+237
+00:11:01,048 --> 00:11:04,788
+Or would you say horses, for,
+for courses, you're a crime
+
+238
+00:11:04,828 --> 00:11:07,503
+thriller, don't really need to
+see the video, because that's
+
+239
+00:11:07,523 --> 00:11:10,169
+then tv, because that becomes a
+much bigger thing.
+
+240
+00:11:10,169 --> 00:11:14,047
+So is it just a talking heads
+platform for podcasters, right?
+
+241
+00:11:14,047 --> 00:11:15,289
+What's your thoughts there?
+
+242
+00:11:16,091 --> 00:11:18,105
+Speaker 3: I would say first of
+all, yes, always.
+
+243
+00:11:18,105 --> 00:11:18,547
+Youtube.
+
+244
+00:11:18,547 --> 00:11:21,557
+Having a youtube strategy is
+always part of the conversation,
+
+245
+00:11:21,557 --> 00:11:25,089
+regardless doesn't matter who
+the client is or what the type
+
+246
+00:11:25,149 --> 00:11:25,691
+of project is.
+
+247
+00:11:25,691 --> 00:11:27,628
+There needs to be some strategy
+around YouTube.
+
+248
+00:11:27,628 --> 00:11:31,323
+So that could be that we just,
+you know, are publishing on
+
+249
+00:11:31,344 --> 00:11:31,966
+YouTube music.
+
+250
+00:11:31,966 --> 00:11:35,140
+That could be that we have a
+static image and we're
+
+251
+00:11:35,160 --> 00:11:36,166
+publishing episodes there.
+
+252
+00:11:37,301 --> 00:11:39,864
+Sometimes the YouTube strategy
+like, as you said, if it's a
+
+253
+00:11:39,903 --> 00:11:42,544
+true crime show, we're not
+producing full-length video
+
+254
+00:11:42,585 --> 00:11:43,567
+episodes necessarily.
+
+255
+00:11:43,567 --> 00:11:50,101
+And so, yeah, like that's often
+the case, I would say probably
+
+256
+00:11:50,121 --> 00:11:51,424
+the majority of the time, we're
+pushing people towards that as a
+
+257
+00:11:51,424 --> 00:11:51,605
+strategy.
+
+258
+00:11:51,605 --> 00:11:53,590
+But YouTube needs to be part of
+the story, no matter what.
+
+259
+00:11:53,590 --> 00:11:56,807
+I think you would be foolish to
+miss out on.
+
+260
+00:11:56,807 --> 00:12:00,359
+You know a third of listeners
+potentially discovering your
+
+261
+00:12:00,379 --> 00:12:04,369
+show that way, and we know like
+YouTube is much more robust for
+
+262
+00:12:04,408 --> 00:12:05,150
+discoverability.
+
+263
+00:12:05,150 --> 00:12:10,929
+So I think it would be bad
+advice to say to ignore YouTube
+
+264
+00:12:10,970 --> 00:12:11,431
+altogether.
+
+265
+00:12:11,431 --> 00:12:16,086
+That being said, as you say,
+like some podcast formats don't
+
+266
+00:12:16,147 --> 00:12:18,413
+lend themselves to full length
+video episodes.
+
+267
+00:12:18,413 --> 00:12:22,328
+Sometimes it makes sense to
+make video clips instead of full
+
+268
+00:12:22,328 --> 00:12:23,150
+length video episodes.
+
+269
+00:12:23,150 --> 00:12:25,808
+You know you can still record
+video for all of your interviews
+
+270
+00:12:25,808 --> 00:12:25,808
+.
+
+271
+00:12:25,808 --> 00:12:28,740
+You just maybe aren't editing
+it together as a full-length
+
+272
+00:12:28,820 --> 00:12:29,181
+episode.
+
+273
+00:12:29,181 --> 00:12:31,567
+Maybe you're just releasing,
+you know, a portion of an
+
+274
+00:12:31,606 --> 00:12:35,644
+interview or like a segment of
+the episode or just a clip
+
+275
+00:12:35,825 --> 00:12:38,129
+that's being used on TikTok and
+on YouTube Shorts.
+
+276
+00:12:38,129 --> 00:12:42,225
+That's also a legitimate and
+really good strategy.
+
+277
+00:12:42,225 --> 00:12:44,730
+For a lot of our clients it
+does really depend.
+
+278
+00:12:45,192 --> 00:12:50,129
+I would say a big factor in
+deciding how we approach this
+
+279
+00:12:50,168 --> 00:12:53,100
+would be who's your target
+audience and what is their
+
+280
+00:12:53,140 --> 00:12:55,706
+consumption habits.
+
+281
+00:12:55,706 --> 00:12:58,812
+For example, when it comes to
+Lower Street, we produce a lot
+
+282
+00:12:58,832 --> 00:12:59,721
+of B2B content.
+
+283
+00:12:59,721 --> 00:13:02,825
+A lot of the time, that content
+is targeting CEOs and
+
+284
+00:13:02,865 --> 00:13:03,365
+executives.
+
+285
+00:13:03,365 --> 00:13:07,370
+We know that CEOs and
+executives are listening and
+
+286
+00:13:07,650 --> 00:13:10,875
+they're consuming podcasts far
+less on YouTube than the average
+
+287
+00:13:10,875 --> 00:13:11,436
+population.
+
+288
+00:13:11,436 --> 00:13:12,846
+They're very busy.
+
+289
+00:13:12,846 --> 00:13:14,525
+They're multitasking.
+
+290
+00:13:14,525 --> 00:13:17,067
+They're listening to podcasts
+while they're exercising or
+
+291
+00:13:17,107 --> 00:13:20,379
+while they're traveling or while
+they're in the car or on plane
+
+292
+00:13:20,418 --> 00:13:20,720
+rides.
+
+293
+00:13:20,720 --> 00:13:23,207
+They don't have time to sit
+down and watch full length video
+
+294
+00:13:23,207 --> 00:13:24,642
+episodes on plane rides.
+
+295
+00:13:24,642 --> 00:13:25,985
+They don't have time to sit
+down and watch full length video
+
+296
+00:13:25,985 --> 00:13:26,226
+episodes.
+
+297
+00:13:26,246 --> 00:13:27,873
+So does it make sense to produce
+these like pretty costly full
+
+298
+00:13:27,893 --> 00:13:30,062
+length video episodes when your
+target audience isn't going to
+
+299
+00:13:30,104 --> 00:13:31,067
+be sitting down and watching
+them?
+
+300
+00:13:31,368 --> 00:13:32,230
+It doesn't really make sense.
+
+301
+00:13:32,230 --> 00:13:35,788
+That's not that that strategy
+maybe isn't the best strategy
+
+302
+00:13:35,828 --> 00:13:38,525
+here and actually we should be
+producing shows that are maybe a
+
+303
+00:13:38,525 --> 00:13:40,798
+little bit more tightly edited,
+because we know that these
+
+304
+00:13:40,839 --> 00:13:42,804
+people don't have a lot of time
+and we want to respect their
+
+305
+00:13:42,825 --> 00:13:45,792
+time, and that also doesn't lend
+itself to full-length video
+
+306
+00:13:45,812 --> 00:13:46,192
+episodes.
+
+307
+00:13:46,192 --> 00:13:50,634
+So in that case I would say we
+would steer them away from
+
+308
+00:13:50,674 --> 00:13:51,980
+producing full-length video
+episodes.
+
+309
+00:13:51,980 --> 00:13:54,964
+On the other hand, if I was
+working with a client who was
+
+310
+00:13:55,024 --> 00:14:00,611
+making a B2C podcast and their
+target audience was 18 to
+
+311
+00:14:01,173 --> 00:14:05,424
+25-year-old men, I would
+definitely be thinking about
+
+312
+00:14:05,725 --> 00:14:09,202
+producing a full-length video
+podcast, you know, a more chat
+
+313
+00:14:09,222 --> 00:14:11,570
+style show, because that's kind
+of content that they're familiar
+
+314
+00:14:11,570 --> 00:14:11,789
+with.
+
+315
+00:14:11,789 --> 00:14:13,706
+That's what they recognize as a
+podcast.
+
+316
+00:14:13,706 --> 00:14:16,499
+You know there's going to be
+better opportunities for cross
+
+317
+00:14:16,538 --> 00:14:18,624
+promotion with other podcasts
+with a show like that.
+
+318
+00:14:18,624 --> 00:14:22,301
+So these are all things that we
+would think about and
+
+319
+00:14:22,341 --> 00:14:24,668
+discussions we would have in the
+early days to sort of decide on
+
+320
+00:14:24,668 --> 00:14:25,370
+the strategy there.
+
+321
+00:14:26,080 --> 00:14:29,322
+Speaker 2: Yeah, I fully agree
+with your thought process around
+
+322
+00:14:29,322 --> 00:14:33,626
+shorts, reels, tiktoks, because
+there was a great report out
+
+323
+00:14:33,706 --> 00:14:38,331
+recently about, fundamentally,
+the follow model is maybe not
+
+324
+00:14:38,350 --> 00:14:41,234
+the model that we should be
+looking at now, because early
+
+325
+00:14:41,274 --> 00:14:49,860
+discovery from algorithms
+YouTube's algorithm and also
+
+326
+00:14:49,880 --> 00:14:51,284
+TikTok's algorithm means that
+new content is being delivered
+
+327
+00:14:51,304 --> 00:14:52,469
+to people even if you're not a
+follower, and you're getting
+
+328
+00:14:52,489 --> 00:14:53,854
+great discovery in that
+mechanism.
+
+329
+00:14:53,854 --> 00:14:56,086
+Now, look, let's get off
+YouTube.
+
+330
+00:14:56,086 --> 00:14:59,769
+Enough YouTube, let's move on
+to the other beast, spotify.
+
+331
+00:14:59,769 --> 00:15:03,951
+Now they recently came out
+saying they want to do video.
+
+332
+00:15:03,951 --> 00:15:07,707
+We all know that and Daniel X
+has been very bullish on it.
+
+333
+00:15:08,399 --> 00:15:11,748
+The numbers have started to come
+out around how they're going to
+
+334
+00:15:11,748 --> 00:15:13,753
+monetize video content.
+
+335
+00:15:13,753 --> 00:15:19,552
+So we know that if you upload
+video to your audio RSS account,
+
+336
+00:15:19,552 --> 00:15:23,390
+they will replace the audio
+episode with the video episode
+
+337
+00:15:23,860 --> 00:15:26,408
+and then you can't go back to
+the audio.
+
+338
+00:15:26,408 --> 00:15:31,150
+They both YouTube and Spotify
+ask you to remove dynamic ad
+
+339
+00:15:31,211 --> 00:15:34,321
+insertions, so we know that
+that's no longer so.
+
+340
+00:15:34,321 --> 00:15:37,909
+We've seen now that some people
+are coming out and I know you
+
+341
+00:15:37,950 --> 00:15:39,961
+reshared one of the posts as
+well I think that's how I
+
+342
+00:15:40,003 --> 00:15:43,671
+discovered it, actually which
+was a person telling their
+
+343
+00:15:43,711 --> 00:15:46,804
+client they've lost a thousand
+dollars because they didn't get
+
+344
+00:15:46,885 --> 00:15:50,480
+anything from the Spotify ad
+network, but they were getting
+
+345
+00:15:50,559 --> 00:15:56,087
+money from the video side, so is
+it just early days or is it
+
+346
+00:15:56,148 --> 00:15:57,792
+something that we should be
+aware of that?
+
+347
+00:15:57,792 --> 00:16:02,208
+Actually, the amount of money
+that you may gain from a video
+
+348
+00:16:02,269 --> 00:16:05,283
+strategy on Spotify is always
+going to be lower than their
+
+349
+00:16:05,927 --> 00:16:07,091
+audio driven strategy.
+
+350
+00:16:07,111 --> 00:16:09,576
+Speaker 3: Yeah, I don't know
+that it's always going to be
+
+351
+00:16:09,616 --> 00:16:09,856
+lower.
+
+352
+00:16:09,856 --> 00:16:13,520
+I think it is fair to say that
+it is early days.
+
+353
+00:16:13,520 --> 00:16:17,565
+You know, like to be fair to
+Spotify it is, it is early days.
+
+354
+00:16:17,565 --> 00:16:20,808
+It will take time for
+advertisers to jump in and for
+
+355
+00:16:20,828 --> 00:16:23,110
+them to be able to fill all of
+the inventory that they have
+
+356
+00:16:23,150 --> 00:16:23,692
+available to them.
+
+357
+00:16:23,692 --> 00:16:33,301
+You know advertising you could
+opt into advertising through
+
+358
+00:16:33,321 --> 00:16:34,908
+anchor and there was a good
+period of time where their
+
+359
+00:16:34,927 --> 00:16:36,534
+inventory was going empty or it
+was like mostly being filled
+
+360
+00:16:36,634 --> 00:16:40,942
+with ads for anchor um internal
+ads from Spotify.
+
+361
+00:16:40,942 --> 00:16:45,938
+So you know it takes time for
+advertisers to jump on board and
+
+362
+00:16:45,938 --> 00:16:48,304
+for them to sell through all of
+that inventory and I think that
+
+363
+00:16:48,304 --> 00:16:48,986
+that's fair.
+
+364
+00:16:50,235 --> 00:16:54,121
+I guess my bigger concern with
+Spotify's strategy this is going
+
+365
+00:16:54,121 --> 00:16:57,168
+to be pretty critical of
+Spotify, but it kind of goes
+
+366
+00:16:57,207 --> 00:16:57,648
+twofold.
+
+367
+00:16:57,648 --> 00:17:08,538
+So I would say that I have
+concerns about the fact that
+
+368
+00:17:08,617 --> 00:17:10,520
+this pivot to video is being
+tied to Spotify's recent
+
+369
+00:17:10,621 --> 00:17:12,545
+positive earnings reports that
+have come out.
+
+370
+00:17:12,545 --> 00:17:16,758
+I think that that's a huge
+mistake to correlate the two and
+
+371
+00:17:16,758 --> 00:17:17,559
+to conflate the two.
+
+372
+00:17:17,559 --> 00:17:19,364
+I don't see them as being
+related.
+
+373
+00:17:19,364 --> 00:17:22,682
+Spotify had huge cuts and they
+let go of a lot of people and
+
+374
+00:17:22,702 --> 00:17:25,875
+they made really big, drastic
+decisions on their spending and
+
+375
+00:17:26,277 --> 00:17:28,826
+that, I think, has impacted
+their overall bottom line
+
+376
+00:17:29,647 --> 00:17:30,250
+drastically.
+
+377
+00:17:30,250 --> 00:17:33,060
+But because it's happened sort
+of at the same time as this
+
+378
+00:17:33,134 --> 00:17:36,632
+pivot to video, the two are sort
+of being connected and that's
+
+379
+00:17:36,672 --> 00:17:37,074
+the narrative.
+
+380
+00:17:37,074 --> 00:17:39,521
+We're being told that, like
+this is the right strategy for
+
+381
+00:17:39,582 --> 00:17:40,726
+Spotify to lean into video.
+
+382
+00:17:41,556 --> 00:17:42,458
+I'm not seeing that.
+
+383
+00:17:42,458 --> 00:17:43,220
+I'm just not.
+
+384
+00:17:43,220 --> 00:17:46,047
+I'm not seeing that in people's
+consumption day to day.
+
+385
+00:17:46,047 --> 00:17:50,383
+I don't know anyone who
+consumes video on Spotify, so I
+
+386
+00:17:50,442 --> 00:17:52,267
+struggle with that being
+correlated.
+
+387
+00:17:52,267 --> 00:17:54,797
+The second thing that I would
+say about Spotify that I have
+
+388
+00:17:54,817 --> 00:18:01,128
+concerns around is I think
+Spotify is really, rather than
+
+389
+00:18:01,777 --> 00:18:05,230
+listening to creators and
+hearing what the concerns are
+
+390
+00:18:05,270 --> 00:18:09,601
+for creators and then addressing
+those needs, they're constantly
+
+391
+00:18:09,601 --> 00:18:13,689
+chasing somebody else and
+copying other people's models.
+
+392
+00:18:13,689 --> 00:18:17,605
+You know, like we saw this with
+their pivot to short form video
+
+393
+00:18:17,605 --> 00:18:17,605
+.
+
+394
+00:18:17,605 --> 00:18:19,721
+They wanted to start doing
+short form video to compete with
+
+395
+00:18:19,721 --> 00:18:20,124
+TikTok.
+
+396
+00:18:20,124 --> 00:18:22,380
+That has been pretty much a
+flop.
+
+397
+00:18:22,380 --> 00:18:24,365
+I think it's fair to say A
+hundred percent yeah.
+
+398
+00:18:24,826 --> 00:18:27,392
+Yeah, people have not consumed
+that kind of content within
+
+399
+00:18:27,432 --> 00:18:27,694
+Spotify.
+
+400
+00:18:27,694 --> 00:18:33,098
+You know we've seen this with,
+I mean you could argue, even
+
+401
+00:18:33,118 --> 00:18:34,259
+podcasting in general.
+
+402
+00:18:34,259 --> 00:18:37,342
+Spotify, like getting into the
+podcasting game in general, was
+
+403
+00:18:37,922 --> 00:18:42,144
+trying to copy somebody else's
+model and they have, overall,
+
+404
+00:18:42,404 --> 00:18:46,028
+not really proven to be able to
+pull it off because they're not,
+
+405
+00:18:46,028 --> 00:18:50,830
+they're not really looking to
+fix a problem that already
+
+406
+00:18:50,891 --> 00:18:53,573
+exists, they're just copying
+somebody else's model.
+
+407
+00:18:53,573 --> 00:18:57,321
+I think that there's
+opportunity to fix problems that
+
+408
+00:18:57,321 --> 00:18:59,907
+exist within podcasting on
+podcast platforms.
+
+409
+00:18:59,907 --> 00:19:03,488
+I think if we you know where I
+see Spotify having a lot of
+
+410
+00:19:03,528 --> 00:19:06,136
+opportunity would be a
+marketplace and being able to
+
+411
+00:19:06,176 --> 00:19:09,746
+sell ads for creators, for
+smaller creators, so smaller
+
+412
+00:19:09,766 --> 00:19:12,138
+creators can opt in and then
+they fill their inventory with
+
+413
+00:19:12,239 --> 00:19:13,040
+ads automatically.
+
+414
+00:19:13,040 --> 00:19:17,076
+You know Spotify could really
+take the reins and do that for
+
+415
+00:19:17,436 --> 00:19:18,358
+on the audio ad side.
+
+416
+00:19:18,398 --> 00:19:22,086
+So the Spotify podcast ad
+network, like I see there's a
+
+417
+00:19:22,146 --> 00:19:24,586
+huge amount of potential there
+because that's gap, that's in
+
+418
+00:19:24,605 --> 00:19:25,530
+the industry that we have.
+
+419
+00:19:25,530 --> 00:19:28,238
+You know that's an area that
+there's not a lot of other
+
+420
+00:19:28,298 --> 00:19:30,082
+opportunities for that for
+creators.
+
+421
+00:19:30,082 --> 00:19:35,877
+But I mean, on the video side,
+it's like you're so far behind
+
+422
+00:19:36,298 --> 00:19:40,928
+where YouTube is, like why even
+try to become the new YouTube?
+
+423
+00:19:40,928 --> 00:19:45,107
+I don't know, it just seems
+like there are other problems
+
+424
+00:19:45,148 --> 00:19:46,815
+and gaps in the industry that
+they could be filling.
+
+425
+00:19:46,815 --> 00:19:49,843
+For creators, and it would be
+much faster to be able to
+
+426
+00:19:50,163 --> 00:19:52,737
+accelerate their growth if they
+were to fill those gaps rather
+
+427
+00:19:52,777 --> 00:19:56,924
+than just chasing the you know
+what's popular now.
+
+428
+00:19:57,786 --> 00:19:59,796
+Speaker 2: Yeah, I think there's
+a couple of things in there I
+
+429
+00:19:59,836 --> 00:20:02,060
+agree with and a couple I
+probably disagree with.
+
+430
+00:20:02,060 --> 00:20:06,740
+So the first thing I think is
+that Spotify had to go and find
+
+431
+00:20:06,819 --> 00:20:07,561
+new revenue streams.
+
+432
+00:20:07,561 --> 00:20:09,926
+I think you're right Conflating
+the two.
+
+433
+00:20:09,926 --> 00:20:14,417
+Returning to profitability may
+have been through cuts, but I
+
+434
+00:20:14,478 --> 00:20:17,589
+think they also know that if
+they're going to beat the market
+
+435
+00:20:17,589 --> 00:20:21,299
+, they have to find new revenue
+streams I agree with that.
+
+436
+00:20:21,721 --> 00:20:24,366
+Speaker 3: I I also would say
+their audiobooks have that.
+
+437
+00:20:24,366 --> 00:20:26,778
+That pivot has been pretty
+successful, I think, for them.
+
+438
+00:20:26,940 --> 00:20:29,306
+Speaker 2: You know, I think a
+lot of people are listening to
+
+439
+00:20:29,365 --> 00:20:32,222
+audiobooks and, well, maybe not
+revenue wise yeah, I don know if
+
+440
+00:20:32,222 --> 00:20:34,500
+the numbers to back that up,
+but, again, with the audiobook
+
+441
+00:20:34,520 --> 00:20:38,566
+strategy, I believe that that
+was a separate revenue stream
+
+442
+00:20:38,997 --> 00:20:41,023
+that they were bringing to the
+play Totally.
+
+443
+00:20:41,023 --> 00:20:43,557
+That was different to the music
+revenue stream, and, again,
+
+444
+00:20:43,656 --> 00:20:46,400
+they were hoping that podcasts
+the ad revenue stream would be
+
+445
+00:20:46,460 --> 00:20:47,343
+another revenue stream.
+
+446
+00:20:47,343 --> 00:20:49,916
+I think video is just another
+revenue stream, and I think
+
+447
+00:20:49,936 --> 00:20:51,519
+video is just another revenue
+stream, and I think, like we
+
+448
+00:20:51,538 --> 00:20:54,020
+talked about YouTube, live,
+james and I believe that Spotify
+
+449
+00:20:54,020 --> 00:20:57,585
+will get into live in a big way
+, but I think live more with
+
+450
+00:20:57,684 --> 00:21:02,108
+music concerts being able to go
+and see the Bruno Mars concert
+
+451
+00:21:02,128 --> 00:21:04,711
+because it's sold out, but you
+can watch it online, or guess
+
+452
+00:21:04,771 --> 00:21:07,536
+what you can watch?
+
+453
+00:21:07,536 --> 00:21:09,039
+You know, the weekend I can't
+get to Canada, but I can watch
+
+454
+00:21:09,582 --> 00:21:12,981
+them from the UK, right, so I
+think that could be a big
+
+455
+00:21:13,022 --> 00:21:13,483
+marketplace.
+
+456
+00:21:13,835 --> 00:21:16,382
+One of the things I often say,
+though, is if you remove the
+
+457
+00:21:16,502 --> 00:21:20,077
+music element from Spotify,
+would it make a good podcast
+
+458
+00:21:20,179 --> 00:21:20,740
+platform?
+
+459
+00:21:20,740 --> 00:21:22,663
+Would it be a standalone, good
+app?
+
+460
+00:21:22,663 --> 00:21:23,404
+What do you think?
+
+461
+00:21:23,404 --> 00:21:26,696
+No, no, exactly.
+
+462
+00:21:26,696 --> 00:21:28,701
+I don't think it's a great
+client, right.
+
+463
+00:21:29,182 --> 00:21:30,846
+And that, I think, is their
+problem.
+
+464
+00:21:30,846 --> 00:21:33,363
+I think they haven't got a good
+ui.
+
+465
+00:21:33,363 --> 00:21:36,381
+I think they're stuck with
+their music ui that they've
+
+466
+00:21:36,402 --> 00:21:40,156
+tried to adapt to a podcast, ui
+that they're trying to adapt to
+
+467
+00:21:40,176 --> 00:21:40,999
+a video, ui.
+
+468
+00:21:40,999 --> 00:21:44,326
+Um, I think it's too expensive
+in not well, it's not too
+
+469
+00:21:44,375 --> 00:21:44,635
+expensive.
+
+470
+00:21:44,635 --> 00:21:47,844
+They've got enough money, but
+it's too risky for them to do a
+
+471
+00:21:47,903 --> 00:21:50,577
+complete ui change and I think
+they've bolted it.
+
+472
+00:21:50,577 --> 00:21:54,577
+But I think the one thing they
+have to do is they have to try
+
+473
+00:21:54,597 --> 00:21:56,182
+and go after these new revenue
+streams.
+
+474
+00:21:56,182 --> 00:21:58,207
+I think they have to go after
+video.
+
+475
+00:21:58,375 --> 00:21:59,778
+Speaker 3: I do agree with you.
+
+476
+00:21:59,778 --> 00:22:01,403
+I don't agree that it needs to
+be video.
+
+477
+00:22:01,403 --> 00:22:04,798
+I agree that they need to
+diversify their revenue streams.
+
+478
+00:22:04,798 --> 00:22:08,645
+I think the chase to video is
+not.
+
+479
+00:22:08,645 --> 00:22:12,019
+I think that's not how people
+consume things on Spotify.
+
+480
+00:22:12,019 --> 00:22:12,923
+It's not how people think of
+Spotify.
+
+481
+00:22:12,923 --> 00:22:14,430
+So I think that's not how
+people consume things on Spotify
+
+482
+00:22:14,430 --> 00:22:14,430
+.
+
+483
+00:22:14,430 --> 00:22:15,575
+It's how people think of
+Spotify.
+
+484
+00:22:15,575 --> 00:22:19,903
+So I think it's too vast of a
+pivot for it's not considering
+
+485
+00:22:20,025 --> 00:22:21,647
+user behavior and user
+consumption.
+
+486
+00:22:22,395 --> 00:22:24,385
+I think that when you were
+talking about the UI for
+
+487
+00:22:24,425 --> 00:22:27,017
+podcasts, it's funny because I
+think actually Spotify had a lot
+
+488
+00:22:27,017 --> 00:22:29,864
+of opportunities with
+podcasting to make that into
+
+489
+00:22:29,903 --> 00:22:30,747
+something really great.
+
+490
+00:22:30,747 --> 00:22:35,859
+Like Spotify became such a huge
+app for music because they have
+
+491
+00:22:35,859 --> 00:22:38,446
+a lot of strengths that could
+then be applied to podcasting.
+
+492
+00:22:38,446 --> 00:22:41,420
+You know, for example,
+spotify's algorithms and
+
+493
+00:22:41,460 --> 00:22:45,297
+recommendation tools were far,
+far, far ahead of everybody else
+
+494
+00:22:45,297 --> 00:22:48,345
+, at least back in the day maybe
+not so much nowadays, but back
+
+495
+00:22:48,384 --> 00:22:52,443
+in the day and they were using
+AI for recommendations like far
+
+496
+00:22:52,463 --> 00:22:53,226
+before everybody else.
+
+497
+00:22:53,226 --> 00:22:57,763
+They were like way advanced on
+those things and that hasn't
+
+498
+00:22:57,784 --> 00:23:00,489
+translated into podcasting.
+
+499
+00:23:00,489 --> 00:23:03,422
+Like we don't see really great
+recommendations coming for
+
+500
+00:23:03,462 --> 00:23:05,067
+podcast listening on Spotify's
+app.
+
+501
+00:23:05,067 --> 00:23:07,500
+Actually, I think it's gone
+down in quality.
+
+502
+00:23:07,500 --> 00:23:09,446
+I think it used to be even
+better than it is now.
+
+503
+00:23:09,446 --> 00:23:10,619
+You used to get like pretty
+good recommendations on the
+
+504
+00:23:10,580 --> 00:23:12,186
+podcast homepage on Spotify and
+I think it used to be even
+
+505
+00:23:12,146 --> 00:23:12,368
+better than it is now.
+
+506
+00:23:12,368 --> 00:23:12,972
+You used to get like pretty
+good recommendations on the
+
+507
+00:23:12,932 --> 00:23:15,942
+podcast homepage on Spotify and
+I think it was human curated at
+
+508
+00:23:16,001 --> 00:23:17,921
+one time and now it's now it's
+not.
+
+509
+00:23:18,402 --> 00:23:20,821
+I don't know, and I think it
+differs from country to country
+
+510
+00:23:20,842 --> 00:23:20,922
+too.
+
+511
+00:23:20,922 --> 00:23:22,941
+I think in the States it's
+better than it is in Canada
+
+512
+00:23:23,000 --> 00:23:24,705
+probably, and probably better
+than it is in the UK.
+
+513
+00:23:24,705 --> 00:23:29,201
+But why hasn't there been any
+kind of effort put into
+
+514
+00:23:29,422 --> 00:23:32,969
+discoverability for podcasts on
+the Spotify app?
+
+515
+00:23:32,969 --> 00:23:35,961
+Because that is something that
+they are known for and we're
+
+516
+00:23:36,181 --> 00:23:39,155
+we're known to be very, very
+good at and it's a big problem
+
+517
+00:23:39,215 --> 00:23:39,958
+in podcasting.
+
+518
+00:23:39,958 --> 00:23:43,945
+Like, if you could solve that
+problem, you know, then you
+
+519
+00:23:43,986 --> 00:23:46,538
+could, you could really make a
+case for why people should be
+
+520
+00:23:46,618 --> 00:23:50,327
+using Spotify to listen to
+podcasts, but there's been no
+
+521
+00:23:50,454 --> 00:23:51,538
+effort put into that.
+
+522
+00:23:51,538 --> 00:23:52,801
+So I don't know.
+
+523
+00:23:52,801 --> 00:23:55,019
+I I do agree with you on the
+diversifying thing.
+
+524
+00:23:55,019 --> 00:23:56,247
+Like they did need to diversify
+.
+
+525
+00:23:56,247 --> 00:23:57,272
+You can't just stick to music.
+
+526
+00:23:57,272 --> 00:23:57,855
+I get that.
+
+527
+00:23:58,457 --> 00:24:01,962
+Speaker 2: I'm not sure that
+that video is the way to do that
+
+528
+00:24:01,962 --> 00:24:06,656
+necessarily I think the problem
+they've got is and I've said it
+
+529
+00:24:06,656 --> 00:24:11,468
+on uh on news weekly with james
+on several occasions they have
+
+530
+00:24:11,488 --> 00:24:12,919
+a pricey elasticity problem.
+
+531
+00:24:12,919 --> 00:24:15,804
+There is a point, a snap point,
+at which the price for their
+
+532
+00:24:15,844 --> 00:24:19,115
+subscription will become
+detrimental to renewal.
+
+533
+00:24:19,115 --> 00:24:23,125
+So if I said to you, are you
+happy to pay 19.99, are you
+
+534
+00:24:23,145 --> 00:24:27,156
+happy to pay 25.99, 35.99, 50
+quid, right, there will be a
+
+535
+00:24:27,196 --> 00:24:30,305
+point which you go, I'm not
+really that sure I want to pay
+
+536
+00:24:30,345 --> 00:24:30,726
+that anymore.
+
+537
+00:24:30,726 --> 00:24:32,116
+So I don't know where that
+point is.
+
+538
+00:24:32,116 --> 00:24:36,869
+But because they're taking the
+video revenue that they give to
+
+539
+00:24:36,930 --> 00:24:39,036
+creators out of that
+subscription model.
+
+540
+00:24:39,036 --> 00:24:44,747
+If they are to give creators a
+greater revenue share, then they
+
+541
+00:24:44,747 --> 00:24:47,338
+have to increase that price
+elasticity and their
+
+542
+00:24:47,358 --> 00:24:48,181
+subscription costs.
+
+543
+00:24:48,181 --> 00:24:49,724
+So I don't know what's going to
+happen.
+
+544
+00:24:49,826 --> 00:24:52,859
+And in that sense, the one thing
+that's missing from all the
+
+545
+00:24:52,961 --> 00:24:56,669
+detail and data that they give
+us is how much do you pay?
+
+546
+00:24:56,669 --> 00:25:00,237
+Is it a per minute watching
+payment?
+
+547
+00:25:00,237 --> 00:25:03,122
+Is it a percentage completed
+payment?
+
+548
+00:25:03,122 --> 00:25:07,388
+So if you watch a video, is it
+10, 50?
+
+549
+00:25:07,388 --> 00:25:10,119
+Do you have to watch 100 before
+a payment is made?
+
+550
+00:25:10,119 --> 00:25:11,523
+We don't know.
+
+551
+00:25:11,523 --> 00:25:15,796
+Know, for example, I think it's
+30 seconds or more is
+
+552
+00:25:15,855 --> 00:25:18,882
+considered a music play, and
+then that goes to their data mix
+
+553
+00:25:18,882 --> 00:25:21,544
+right, and that's what forms
+part of the payment to musicians
+
+554
+00:25:21,544 --> 00:25:24,522
+, but we don't know if that's
+true with podcasting.
+
+555
+00:25:24,522 --> 00:25:26,758
+Yet we don't know Because
+they're not paying for the
+
+556
+00:25:26,838 --> 00:25:30,237
+podcast, which would be lovely,
+but they're paying for the video
+
+557
+00:25:30,237 --> 00:25:32,020
+element of the podcast, which
+would be lovely, but they're
+
+558
+00:25:32,040 --> 00:25:32,923
+paying for the video element of
+the podcast.
+
+559
+00:25:32,923 --> 00:25:33,644
+So it's very weird.
+
+560
+00:25:33,664 --> 00:25:36,130
+And I think also with YouTube,
+you know, they came out with
+
+561
+00:25:36,170 --> 00:25:41,019
+this one billion plays and James
+and I looked at the numbers and
+
+562
+00:25:41,019 --> 00:25:42,903
+John McDermott, a friend of the
+show, also looked at the
+
+563
+00:25:42,923 --> 00:25:44,007
+numbers and there was a number
+of.
+
+564
+00:25:44,007 --> 00:25:45,638
+We're not quite sure.
+
+565
+00:25:45,638 --> 00:25:47,243
+That's quite good because it's.
+
+566
+00:25:47,243 --> 00:25:49,563
+You know how long is a play
+before it gets registered?
+
+567
+00:25:49,563 --> 00:25:57,997
+Is it a logged in, logged out
+play?
+
+568
+00:25:57,997 --> 00:25:58,538
+So there's lots of things.
+
+569
+00:25:58,538 --> 00:25:59,682
+Okay, look, annalise, given
+that you're not a betting lady,
+
+570
+00:25:59,701 --> 00:26:01,247
+I'm assuming, but if you were a
+betting lady, would you say that
+
+571
+00:26:01,247 --> 00:26:03,614
+spotify or youtube, by the end
+of 2025 is going to be the
+
+572
+00:26:03,653 --> 00:26:04,214
+biggest player?
+
+573
+00:26:04,214 --> 00:26:05,236
+Who's going to win?
+
+574
+00:26:05,395 --> 00:26:09,298
+I think it'll be youtube and is
+that your podcast client of
+
+575
+00:26:09,358 --> 00:26:10,460
+choice yourself?
+
+576
+00:26:10,460 --> 00:26:12,382
+That wouldn't be my choice.
+
+577
+00:26:12,501 --> 00:26:15,284
+Speaker 3: No, Well, personally
+I use Pocket Casts.
+
+578
+00:26:15,284 --> 00:26:20,248
+I like supporting a smaller
+podcast player.
+
+579
+00:26:20,248 --> 00:26:23,790
+I have used Spotify in the past
+, particularly when they had
+
+580
+00:26:23,851 --> 00:26:25,092
+gated podcasts.
+
+581
+00:26:25,092 --> 00:26:28,723
+I did listen to a lot of Gimlet
+shows on Spotify back in the
+
+582
+00:26:28,743 --> 00:26:28,904
+day.
+
+583
+00:26:28,904 --> 00:26:32,176
+That was also when I paid for
+Spotify premium, so I was in
+
+584
+00:26:32,196 --> 00:26:32,779
+there a lot more.
+
+585
+00:26:36,654 --> 00:26:37,659
+Speaker 2: I don't pay for
+Spotify premium anymore so I
+
+586
+00:26:37,679 --> 00:26:38,481
+don't use spotify basically at
+all.
+
+587
+00:26:38,501 --> 00:26:39,707
+Speaker 3: I mean, you're not in
+your parents account like every
+
+588
+00:26:39,707 --> 00:26:43,760
+other, every other young person
+my parents don't even pay for
+
+589
+00:26:43,780 --> 00:26:46,855
+spotify, they use like google
+music or so I don't know right
+
+590
+00:26:46,875 --> 00:26:48,538
+it doesn't exist anymore,
+something like that.
+
+591
+00:26:49,259 --> 00:26:54,008
+Um no, I use Tidal now, actually
+, which I chose them because
+
+592
+00:26:54,028 --> 00:26:57,863
+they have a higher payout to
+creators, so that's why I
+
+593
+00:26:57,883 --> 00:27:00,717
+switched to Tidal and it's the
+same price also, I would say,
+
+594
+00:27:02,122 --> 00:27:05,192
+and it has the same music, and I
+didn't like the UI for
+
+595
+00:27:05,353 --> 00:27:07,960
+listening to podcasts on Spotify
+anyways, so I didn't feel bad
+
+596
+00:27:07,980 --> 00:27:08,942
+about leaving that behind.
+
+597
+00:27:08,942 --> 00:27:12,803
+I did use Apple Podcasts for a
+long time as well and I liked
+
+598
+00:27:13,075 --> 00:27:13,717
+Apple podcasts.
+
+599
+00:27:13,717 --> 00:27:14,839
+I do like Apple podcasts.
+
+600
+00:27:14,839 --> 00:27:18,468
+I like the homepage of Apple
+podcasts and that there's
+
+601
+00:27:18,515 --> 00:27:21,746
+editorial recommendations on
+Apple and I actually find those
+
+602
+00:27:21,786 --> 00:27:24,654
+to be much more they're human
+edited.
+
+603
+00:27:24,654 --> 00:27:28,584
+I know Pocket Cast is similarly
+, there's a human doing the
+
+604
+00:27:28,785 --> 00:27:35,496
+editorial decisions, but it's
+Apple, is country specific, so I
+
+605
+00:27:35,496 --> 00:27:36,921
+find I get a lot more
+recommendations that are more
+
+606
+00:27:36,941 --> 00:27:38,204
+specific to me in Apple, which I
+like.
+
+607
+00:27:38,204 --> 00:27:42,259
+So I use Apple Podcasts on my
+desktop and I check it pretty
+
+608
+00:27:42,298 --> 00:27:45,259
+regularly for new shows and
+that's how I discover a new
+
+609
+00:27:45,278 --> 00:27:46,182
+podcast a lot of the time.
+
+610
+00:27:46,182 --> 00:27:50,135
+But for day-to-day playing I
+use Pocket Casts, because I
+
+611
+00:27:50,155 --> 00:27:51,682
+found Apple was really glitchy.
+
+612
+00:27:52,535 --> 00:27:53,092
+Speaker 2: Okay, nice.
+
+613
+00:27:53,092 --> 00:27:53,875
+Now look one of the other
+things that day-to-day playing,
+
+614
+00:27:53,832 --> 00:27:54,394
+I use pocket casts because I
+found apple was really glitchy.
+
+615
+00:27:54,394 --> 00:27:54,467
+Okay, nice.
+
+616
+00:27:54,467 --> 00:27:56,904
+Now look one of the other
+things that you've been sharing
+
+617
+00:27:58,048 --> 00:28:01,577
+and talking about is something
+called an attention diet.
+
+618
+00:28:01,577 --> 00:28:05,750
+Now, I think that came from a
+friend of pacific ex-pacific,
+
+619
+00:28:05,830 --> 00:28:07,516
+actually steven pratt, friend of
+the show.
+
+620
+00:28:07,516 --> 00:28:10,262
+What is an attention diet and
+why do we need one?
+
+621
+00:28:11,326 --> 00:28:14,957
+Speaker 3: Yeah, this was
+Steve's idea and the basic
+
+622
+00:28:14,998 --> 00:28:17,946
+framework is he was recommending
+that we all think about our
+
+623
+00:28:17,987 --> 00:28:20,913
+attention diet, sort of like you
+think about your, your food
+
+624
+00:28:20,953 --> 00:28:23,568
+diet, your daily, you know food
+pyramid.
+
+625
+00:28:23,568 --> 00:28:23,990
+What are you?
+
+626
+00:28:23,990 --> 00:28:25,273
+What are you eating every day?
+
+627
+00:28:25,273 --> 00:28:26,426
+Are you getting enough
+vegetables?
+
+628
+00:28:26,426 --> 00:28:27,794
+Are you getting enough grains?
+
+629
+00:28:27,794 --> 00:28:28,699
+Are you getting enough protein?
+
+630
+00:28:28,699 --> 00:28:32,228
+So basically, the idea is he
+was recommending we think about
+
+631
+00:28:32,449 --> 00:28:34,191
+the health of our attention diet
+.
+
+632
+00:28:34,191 --> 00:28:36,255
+So do we have a healthy
+attention diet?
+
+633
+00:28:36,255 --> 00:28:38,657
+Are we spending our time on
+things that are actually helping
+
+634
+00:28:38,657 --> 00:28:42,555
+us to grow or are we, you know,
+mindlessly scrolling for hours
+
+635
+00:28:42,654 --> 00:28:43,196
+on TikTok?
+
+636
+00:28:43,196 --> 00:28:46,428
+I am very guilty of that, so I
+should probably try to build a
+
+637
+00:28:46,468 --> 00:28:47,951
+healthier attention diet.
+
+638
+00:28:47,951 --> 00:28:50,096
+So that was sort of the concept
+that he had.
+
+639
+00:28:50,096 --> 00:28:52,749
+He was recommending, you know,
+we start tracking our
+
+640
+00:28:52,848 --> 00:28:55,492
+consumption of, and where we're
+giving our attention to, and
+
+641
+00:28:55,673 --> 00:28:57,496
+think about how we can turn that
+into something that might be a
+
+642
+00:28:57,536 --> 00:29:00,640
+little bit more healthy for for
+us in terms of our consumption,
+
+643
+00:29:01,346 --> 00:29:03,713
+the idea that we sort of took
+from that.
+
+644
+00:29:03,713 --> 00:29:07,108
+So my colleague Hannah, who is
+head of audience development at
+
+645
+00:29:07,148 --> 00:29:10,712
+Lower Street, she saw this
+article and really liked it and
+
+646
+00:29:10,733 --> 00:29:14,137
+then had the idea to think about
+how we can apply this to our
+
+647
+00:29:14,238 --> 00:29:18,346
+clients and their needs that
+they might have and think about
+
+648
+00:29:18,385 --> 00:29:21,654
+it in the framework of like,
+what is our listeners attention
+
+649
+00:29:21,694 --> 00:29:22,036
+diet?
+
+650
+00:29:22,155 --> 00:29:26,201
+So every time we go to launch a
+new project, we spend a good
+
+651
+00:29:26,221 --> 00:29:28,749
+amount of time thinking about
+the listener profile of that
+
+652
+00:29:28,769 --> 00:29:29,490
+we're trying to target.
+
+653
+00:29:29,490 --> 00:29:32,144
+And that includes thinking
+about you know what are their
+
+654
+00:29:32,184 --> 00:29:33,645
+habits, what are their.
+
+655
+00:29:33,645 --> 00:29:35,768
+You know challenges that they
+might have Thinking about.
+
+656
+00:29:35,768 --> 00:29:36,867
+You know what are their habits,
+what are their.
+
+657
+00:29:36,867 --> 00:29:38,148
+You know challenges that they
+might have.
+
+658
+00:29:38,148 --> 00:29:39,650
+Obviously, some demographic,
+any demographic insights we
+
+659
+00:29:39,670 --> 00:29:42,951
+could pull, but a big piece of
+that puzzle that we need to
+
+660
+00:29:42,991 --> 00:29:45,554
+start thinking about even more
+is what is their attention diet,
+
+661
+00:29:45,554 --> 00:29:47,315
+what are they spending their
+time with already?
+
+662
+00:29:47,315 --> 00:29:49,455
+And we do this a little bit
+already.
+
+663
+00:29:49,455 --> 00:29:51,518
+We have done this in the past a
+little bit already when we
+
+664
+00:29:51,537 --> 00:29:53,699
+think about what other podcasts
+are they listening to.
+
+665
+00:29:53,699 --> 00:29:56,901
+So we would do like sort of a
+competitive analysis of you know
+
+666
+00:29:56,901 --> 00:30:04,724
+what other podcasts are maybe
+targeting this audience, what?
+
+667
+00:30:04,724 --> 00:30:05,930
+What are they spending their
+time listening to already?
+
+668
+00:30:05,950 --> 00:30:07,255
+And the goal there is to make
+something that is both unique
+
+669
+00:30:07,275 --> 00:30:09,584
+but also familiar, so something
+that is going to be filling a
+
+670
+00:30:09,624 --> 00:30:13,730
+gap in in the market If you just
+go to market with the same show
+
+671
+00:30:13,730 --> 00:30:16,555
+that's already out there, then
+why would anybody pivot and
+
+672
+00:30:16,615 --> 00:30:17,836
+switch to listen to your show?
+
+673
+00:30:17,836 --> 00:30:19,137
+Right, it doesn't make sense.
+
+674
+00:30:19,137 --> 00:30:23,211
+Um, but you also want to make
+something that feels familiar
+
+675
+00:30:23,251 --> 00:30:24,776
+enough that they're going to
+want to click play.
+
+676
+00:30:24,776 --> 00:30:27,329
+It's kind of like when we were
+talking about, you know, the
+
+677
+00:30:27,671 --> 00:30:29,013
+YouTube strategy.
+
+678
+00:30:29,013 --> 00:30:32,828
+If I'm making a show for 18
+year old men, I'm probably going
+
+679
+00:30:32,828 --> 00:30:35,515
+to make a video podcast,
+because I know that that's what
+
+680
+00:30:35,555 --> 00:30:38,942
+they recognize as a podcast and
+so that can help us to figure
+
+681
+00:30:38,962 --> 00:30:42,970
+out like a marketing strategy
+and develop a show altogether.
+
+682
+00:30:43,852 --> 00:30:48,500
+So, yeah, so we were already
+using that sort of mentality,
+
+683
+00:30:49,046 --> 00:30:51,317
+but then applying this idea of
+an attention diet sort of
+
+684
+00:30:51,519 --> 00:30:53,405
+broadens it even further,
+because then we're thinking
+
+685
+00:30:53,425 --> 00:30:56,811
+about things like you know, are
+they spending a lot of time
+
+686
+00:30:57,173 --> 00:30:58,055
+watching Netflix?
+
+687
+00:30:58,494 --> 00:31:02,067
+Is this a demographic that is
+still reading Forbes every day?
+
+688
+00:31:02,670 --> 00:31:06,076
+Is this a group of people who
+spends a lot of time listening
+
+689
+00:31:06,096 --> 00:31:10,393
+to music and do they subscribe
+to a paid Spotify account?
+
+690
+00:31:10,894 --> 00:31:13,807
+All of those things are really
+helpful for thinking about, not
+
+691
+00:31:13,846 --> 00:31:16,271
+just you know, what is the show
+that we're going to build, but
+
+692
+00:31:16,372 --> 00:31:20,078
+also how can we get our podcast
+in front of this audience.
+
+693
+00:31:20,078 --> 00:31:23,075
+You know, would it be helpful
+to have a feature in Forbes to
+
+694
+00:31:23,115 --> 00:31:23,979
+promote the podcast?
+
+695
+00:31:23,979 --> 00:31:24,682
+Um?
+
+696
+00:31:24,682 --> 00:31:26,406
+Is that going to get in front
+of this audience?
+
+697
+00:31:26,406 --> 00:31:30,977
+Is it helpful to you know,
+build a show that is easy to put
+
+698
+00:31:30,977 --> 00:31:33,914
+on in the background on YouTube
+, on your TV?
+
+699
+00:31:33,914 --> 00:31:37,247
+Um, because we know that this
+audience has their TV on.
+
+700
+00:31:37,247 --> 00:31:40,038
+You know they there may be,
+like I know we used to.
+
+701
+00:31:40,038 --> 00:31:42,828
+We always say like two screens,
+but I know now we're talking
+
+702
+00:31:42,848 --> 00:31:44,133
+about like three screen
+audiences.
+
+703
+00:31:44,133 --> 00:31:47,289
+Maybe they're like a three
+screen zoomer, and we want to
+
+704
+00:31:47,309 --> 00:31:48,974
+have something that they can put
+on in the background on their
+
+705
+00:31:48,994 --> 00:31:49,155
+TV.
+
+706
+00:31:49,155 --> 00:31:52,451
+Those are, all you know,
+important things to consider
+
+707
+00:31:52,590 --> 00:31:55,356
+when we're developing a show and
+figuring out how to market it.
+
+708
+00:31:55,356 --> 00:32:00,650
+So, yeah, so that's how we've
+applied this idea of this
+
+709
+00:32:00,670 --> 00:32:02,476
+attention diet to our our
+podcast process with our clients
+
+710
+00:32:02,476 --> 00:32:02,476
+.
+
+711
+00:32:02,496 --> 00:32:03,720
+Speaker 2: Nice, nice Now.
+
+712
+00:32:03,720 --> 00:32:05,244
+You were in New York recently.
+
+713
+00:32:05,244 --> 00:32:07,648
+You were on Airfest Um.
+
+714
+00:32:07,648 --> 00:32:09,491
+What were your takeaways?
+
+715
+00:32:10,113 --> 00:32:15,526
+Speaker 3: Um, so I think
+probably my big you know it's
+
+716
+00:32:15,546 --> 00:32:18,009
+funny cause, like, after these
+conferences, people like to sort
+
+717
+00:32:18,009 --> 00:32:22,737
+of get a gauge for, like, are
+things feeling positive or are
+
+718
+00:32:22,777 --> 00:32:24,779
+things feeling negative in the
+industry?
+
+719
+00:32:24,779 --> 00:32:29,232
+I would say that for once, I
+don't think I walked away
+
+720
+00:32:29,272 --> 00:32:31,458
+feeling either way about it.
+
+721
+00:32:31,458 --> 00:32:35,009
+If I'm totally honest, I got
+the impression that in New York
+
+722
+00:32:35,069 --> 00:32:38,354
+City right now, people
+podcasting is not their priority
+
+723
+00:32:38,354 --> 00:32:38,354
+.
+
+724
+00:32:38,354 --> 00:32:43,446
+People have a lot of other
+things on their mind and are
+
+725
+00:32:43,467 --> 00:32:46,574
+maybe a little checked out of
+podcasting right now.
+
+726
+00:32:46,574 --> 00:32:50,230
+So that's the vibe in America
+that I was picking up on anyway
+
+727
+00:32:50,250 --> 00:32:53,746
+In terms of conversations that I
+was having around podcasting,
+
+728
+00:32:53,766 --> 00:32:57,551
+though I would say that, like I
+think that amongst people who
+
+729
+00:32:57,612 --> 00:33:00,676
+work in the industry, there is a
+bit of a frustration with this
+
+730
+00:33:01,317 --> 00:33:02,960
+constant push towards video.
+
+731
+00:33:03,664 --> 00:33:05,727
+That's not because people are
+not thinking about video or
+
+732
+00:33:05,747 --> 00:33:07,929
+they're not willing to pivot to
+video or they're not willing to
+
+733
+00:33:07,969 --> 00:33:10,352
+explore video or anything like
+that.
+
+734
+00:33:10,352 --> 00:33:13,674
+There's a frustration that
+podcasting is becoming
+
+735
+00:33:13,714 --> 00:33:19,059
+synonymous with a video talk
+show, because there is so many
+
+736
+00:33:19,160 --> 00:33:23,008
+other formats that a podcast
+could take and it could be so
+
+737
+00:33:23,028 --> 00:33:24,924
+much more creative and so much
+more interesting than that, and
+
+738
+00:33:24,944 --> 00:33:28,334
+I think people are feeling sort
+of a lack of creativity in the
+
+739
+00:33:28,375 --> 00:33:30,832
+industry right now and that's
+very frustrating.
+
+740
+00:33:30,832 --> 00:33:33,586
+The other conversation that I
+was having a lot was around
+
+741
+00:33:33,626 --> 00:33:37,128
+video clips and the value of
+video clips, and I would say
+
+742
+00:33:37,169 --> 00:33:41,451
+like I think that there's sort
+of an understanding amongst most
+
+743
+00:33:41,451 --> 00:33:44,634
+of the people that I spoke to
+that video clips are worth it.
+
+744
+00:33:44,634 --> 00:33:48,538
+Because of what you said about
+you know, discoverability and
+
+745
+00:33:48,557 --> 00:33:51,119
+the algorithm putting them in
+front of people who have never,
+
+746
+00:33:51,339 --> 00:33:55,002
+who don't follow you, who have
+never been connected to you at
+
+747
+00:33:55,063 --> 00:33:58,327
+all, who don't follow you or who
+never been connected to you at
+
+748
+00:33:58,347 --> 00:33:58,407
+all.
+
+749
+00:33:58,407 --> 00:33:59,991
+I think that there's a lot of
+value there and also, a lot of
+
+750
+00:34:00,031 --> 00:34:02,096
+times, video clips don't
+necessarily lead to new
+
+751
+00:34:02,116 --> 00:34:06,310
+downloads, but they serve sort
+of another purpose and that
+
+752
+00:34:06,351 --> 00:34:10,545
+people can consume clips without
+ever going to listen to full
+
+753
+00:34:10,565 --> 00:34:13,855
+length episodes of the podcast
+and that that's still valuable
+
+754
+00:34:14,014 --> 00:34:14,836
+and that's still okay.
+
+755
+00:34:14,836 --> 00:34:16,583
+Think, like, when I look at my
+own consumption, that's
+
+756
+00:34:16,557 --> 00:34:17,454
+definitely the case, that that's
+still valuable and that's still
+
+757
+00:34:17,454 --> 00:34:17,509
+okay.
+
+758
+00:34:17,483 --> 00:34:18,952
+I think like I, when I look at
+my own consumption, that's
+
+759
+00:34:19,012 --> 00:34:21,416
+definitely the case, like
+there's a lot of podcasts where
+
+760
+00:34:21,557 --> 00:34:23,929
+I love seeing their clips show
+up on my for you page.
+
+761
+00:34:24,471 --> 00:34:26,385
+I will never go listen to the
+full length episode of that
+
+762
+00:34:26,425 --> 00:34:27,168
+podcast.
+
+763
+00:34:27,168 --> 00:34:29,858
+It's just not the type of
+podcast that I would typically
+
+764
+00:34:29,898 --> 00:34:32,768
+consume and I don't want to
+listen to like a whole two,
+
+765
+00:34:32,827 --> 00:34:34,271
+three hour long episode of it.
+
+766
+00:34:34,271 --> 00:34:37,617
+But I really love the clips and
+it introduced me to new
+
+767
+00:34:37,637 --> 00:34:41,425
+creators and I still you know,
+I'm introduced to this world of
+
+768
+00:34:41,445 --> 00:34:45,554
+the podcast Um, and I would
+follow them on social media.
+
+769
+00:34:45,554 --> 00:34:48,628
+But like I'm not interested in
+listening to the full length
+
+770
+00:34:48,648 --> 00:34:52,077
+episodes, I think there's a lot
+of value there still, and so if
+
+771
+00:34:52,125 --> 00:34:56,155
+we only measure it in terms of
+like as a, as a discoverability
+
+772
+00:34:56,195 --> 00:34:59,536
+tool or as a marketing tool, I
+don't know that clips have a
+
+773
+00:34:59,556 --> 00:35:00,983
+whole lot of value in terms of
+that.
+
+774
+00:35:00,983 --> 00:35:02,748
+I don't think that they
+necessarily generate a lot of
+
+775
+00:35:02,789 --> 00:35:06,367
+downloads, but I still do think
+that they do hold a lot of value
+
+776
+00:35:06,367 --> 00:35:09,614
+for creators and for brands and
+for podcasters.
+
+777
+00:35:09,614 --> 00:35:13,672
+So that was another sort of
+takeaway, I guess, from from
+
+778
+00:35:13,692 --> 00:35:14,074
+that time.
+
+779
+00:35:14,635 --> 00:35:16,864
+Speaker 2: I think shorts do
+help with brand awareness
+
+780
+00:35:16,945 --> 00:35:19,914
+because I think it's through
+osmosis over time.
+
+781
+00:35:19,914 --> 00:35:24,509
+I think if you're repetition,
+repetition, repetition, you
+
+782
+00:35:24,548 --> 00:35:27,159
+eventually get oh, maybe I'll
+click and listen.
+
+783
+00:35:27,159 --> 00:35:29,405
+I don't think it's an immediate
+download return.
+
+784
+00:35:29,405 --> 00:35:32,652
+I also think that you know in
+the world that we are.
+
+785
+00:35:32,652 --> 00:35:35,246
+I think what you've said
+through the whole of this
+
+786
+00:35:35,306 --> 00:35:38,173
+interview, which has been quite
+interesting, is discoverability
+
+787
+00:35:38,213 --> 00:35:40,389
+is being a big issue and it
+still always is.
+
+788
+00:35:40,389 --> 00:35:43,474
+I mean, james thinks I believe
+that there isn't a big
+
+789
+00:35:43,715 --> 00:35:44,657
+discoverability issue.
+
+790
+00:35:44,657 --> 00:35:45,541
+I think there is.
+
+791
+00:35:45,541 --> 00:35:50,952
+That's where we differ and I
+think we're learning that shorts
+
+792
+00:35:50,952 --> 00:35:55,119
+are a great way for a new
+customer discoverability,
+
+793
+00:35:55,661 --> 00:35:57,824
+introduction to something
+through an algorithm.
+
+794
+00:35:57,824 --> 00:36:01,579
+But I think we're seeing
+youtube's algorithm as another
+
+795
+00:36:01,619 --> 00:36:05,851
+form of good discoverability and
+whether whether we can build
+
+796
+00:36:05,911 --> 00:36:11,184
+community from the shorts
+leading to long form podcasts,
+
+797
+00:36:11,224 --> 00:36:14,695
+leading to community, so
+repeatable customers.
+
+798
+00:36:14,695 --> 00:36:18,206
+That's an interesting part and
+I think we're seeing a bigger
+
+799
+00:36:18,228 --> 00:36:20,432
+push towards people talk about
+community.
+
+800
+00:36:20,432 --> 00:36:24,590
+We talk about fandoms, we talk
+about monetization of fandoms
+
+801
+00:36:24,650 --> 00:36:25,952
+and how that can happen now.
+
+802
+00:36:25,952 --> 00:36:28,606
+So I think that's where I think
+we are in 25.
+
+803
+00:36:28,606 --> 00:36:32,735
+And I think I find Spotify may
+be in the squeezed middle.
+
+804
+00:36:32,735 --> 00:36:35,414
+I think they could be the
+squeezed middle, which is
+
+805
+00:36:35,836 --> 00:36:39,748
+they're not YouTube and they're
+not really video, but they're
+
+806
+00:36:39,768 --> 00:36:40,652
+not really shorts.
+
+807
+00:36:40,652 --> 00:36:43,349
+As we said, they didn't really
+have a TikTok strategy that
+
+808
+00:36:43,409 --> 00:36:43,831
+worked.
+
+809
+00:36:44,467 --> 00:36:49,536
+I think, as you said, purpose of
+Spotify for most users is music
+
+810
+00:36:49,536 --> 00:36:50,588
+, not podcasting.
+
+811
+00:36:50,588 --> 00:36:51,527
+For some reason, there isn't.
+
+812
+00:36:51,527 --> 00:36:55,565
+I think there was supposed to
+be an easy transition between if
+
+813
+00:36:55,565 --> 00:36:58,126
+you talk about the attention
+diet I'm listening to music, I'm
+
+814
+00:36:58,126 --> 00:36:59,452
+now going to switch over to my
+podcast.
+
+815
+00:36:59,452 --> 00:37:01,032
+I'm now going to go back to my
+audio book.
+
+816
+00:37:01,032 --> 00:37:03,713
+Now I'm going to go and watch a
+live event, if they did that.
+
+817
+00:37:03,713 --> 00:37:06,157
+Now I'm going to do something
+else and staying within the
+
+818
+00:37:06,197 --> 00:37:07,405
+garden wall of Spotify.
+
+819
+00:37:07,606 --> 00:37:09,572
+But I don't feel that that's
+happening.
+
+820
+00:37:09,572 --> 00:37:12,887
+I do feel that Apple is missing
+in action.
+
+821
+00:37:12,887 --> 00:37:14,327
+I just feel that they're just
+lost.
+
+822
+00:37:14,327 --> 00:37:16,190
+I have no idea what Apple is
+doing.
+
+823
+00:37:16,190 --> 00:37:18,931
+Hello Apple, 164,000 of you.
+
+824
+00:37:18,931 --> 00:37:22,134
+I don't know what you're all
+doing, but someone wake up the
+
+825
+00:37:22,175 --> 00:37:23,856
+donut because no one's at home.
+
+826
+00:37:23,856 --> 00:37:27,518
+I really don't know what
+Apple's doing and they hate me
+
+827
+00:37:27,559 --> 00:37:30,800
+for saying that, but generally I
+just believe they're missing
+
+828
+00:37:30,840 --> 00:37:32,302
+every opportunity and I don't
+know what they're doing.
+
+829
+00:37:32,302 --> 00:37:42,748
+But okay, look the last part I
+wanted to cover.
+
+830
+00:37:42,748 --> 00:37:44,271
+It's international women in
+podcasting, right, and what does
+
+831
+00:37:44,271 --> 00:37:44,653
+that mean?
+
+832
+00:37:44,653 --> 00:37:45,836
+What does that mean for you as
+a woman.
+
+833
+00:37:45,836 --> 00:37:47,021
+What does that mean for us as
+an industry?
+
+834
+00:37:47,021 --> 00:37:49,266
+Where do men fit within that
+conversation?
+
+835
+00:37:50,550 --> 00:37:52,695
+Speaker 3: So let me go back to
+one of the points that you made.
+
+836
+00:37:52,695 --> 00:37:55,086
+That was around discoverability
+, that you said that you think
+
+837
+00:37:55,106 --> 00:37:57,492
+that there is a problem and
+James said that there isn't, and
+
+838
+00:37:57,492 --> 00:38:01,349
+I think I agree with you that I
+do think discoverability is a
+
+839
+00:38:01,369 --> 00:38:01,570
+problem.
+
+840
+00:38:01,570 --> 00:38:04,284
+I think it's always been a
+problem in podcasting and we
+
+841
+00:38:04,324 --> 00:38:07,472
+haven't solved that problem yet,
+but I think that it used to be
+
+842
+00:38:07,492 --> 00:38:11,585
+the case that discoverability
+was the issue and that if people
+
+843
+00:38:11,585 --> 00:38:14,387
+took a little extra time to dig
+, you could find really, really
+
+844
+00:38:14,407 --> 00:38:15,489
+amazing, great content.
+
+845
+00:38:15,489 --> 00:38:17,351
+I'm not saying that that's not
+true today.
+
+846
+00:38:17,351 --> 00:38:20,012
+I know that there's a lot of
+amazing podcasts being made, but
+
+847
+00:38:20,012 --> 00:38:22,315
+I think that we are slipping
+into a space where there is also
+
+848
+00:38:22,315 --> 00:38:23,115
+a content problem.
+
+849
+00:38:23,115 --> 00:38:27,619
+The quality of the content that
+I'm seeing come out today it's
+
+850
+00:38:27,659 --> 00:38:30,601
+not the same as it was five
+years ago.
+
+851
+00:38:30,601 --> 00:38:31,442
+It's just not.
+
+852
+00:38:31,442 --> 00:38:35,188
+We've seen like huge budget
+cuts.
+
+853
+00:38:35,188 --> 00:38:38,516
+We've seen pivots towards
+quantity over quality, really
+
+854
+00:38:39,126 --> 00:38:41,396
+because there's an understanding
+that if I can just throw a
+
+855
+00:38:41,416 --> 00:38:44,512
+bunch of ad markers into this
+podcast and pump out content
+
+856
+00:38:44,632 --> 00:38:46,882
+every other day, that I'm going
+to make more money than I would
+
+857
+00:38:46,923 --> 00:38:50,072
+if I were to invest in quality
+content that got a lot more
+
+858
+00:38:50,112 --> 00:38:56,210
+downloads over a much fewer
+episodes and I think that, like
+
+859
+00:38:56,231 --> 00:38:58,847
+when I I talk to, when I have
+friends, that friends reach out
+
+860
+00:38:58,887 --> 00:39:00,273
+all the time and are like what
+are you listening to?
+
+861
+00:39:00,273 --> 00:39:01,014
+What should I listen to?
+
+862
+00:39:01,014 --> 00:39:03,731
+I don't have recommendations
+like I used to have for them.
+
+863
+00:39:03,731 --> 00:39:07,228
+So I think that there's a real
+risk in that and I bring this up
+
+864
+00:39:07,228 --> 00:39:12,679
+now because I think with that
+has sort of come there's there's
+
+865
+00:39:12,679 --> 00:39:15,010
+a huge diversity problem in
+podcasting.
+
+866
+00:39:15,010 --> 00:39:19,186
+That it's always been there
+again, but it is getting much
+
+867
+00:39:19,226 --> 00:39:19,487
+worse.
+
+868
+00:39:19,487 --> 00:39:22,516
+And being in New York, I think
+that was really highlighted for
+
+869
+00:39:22,576 --> 00:39:22,695
+me.
+
+870
+00:39:23,286 --> 00:39:28,494
+I think there are definitely on
+the gender side of things.
+
+871
+00:39:28,494 --> 00:39:33,769
+Podcasting has always been much
+more male dominated, you know
+
+872
+00:39:33,809 --> 00:39:37,878
+there was it sort of started as
+like a tech product and it was
+
+873
+00:39:38,045 --> 00:39:42,780
+definitely gated and very
+difficult to get into if you
+
+874
+00:39:42,800 --> 00:39:43,260
+were a woman.
+
+875
+00:39:43,260 --> 00:39:45,847
+Back, even when I started
+getting into podcasting about 10
+
+876
+00:39:45,847 --> 00:39:49,918
+years ago, it was very hard to
+find anybody who would help me
+
+877
+00:39:49,998 --> 00:39:52,309
+to learn in the space as a woman
+.
+
+878
+00:39:52,309 --> 00:39:55,054
+There wasn't a lot of welcome
+spaces for me.
+
+879
+00:39:55,054 --> 00:39:59,088
+There was a lot of jargon that
+was being thrown around without
+
+880
+00:39:59,128 --> 00:40:03,516
+any sort of, you know, attempt
+to sort of let me into that
+
+881
+00:40:03,577 --> 00:40:07,072
+space, and it took a lot of
+persistence to really push
+
+882
+00:40:07,132 --> 00:40:09,706
+through it, to even figure out
+how to set up an RSS feed,
+
+883
+00:40:09,766 --> 00:40:12,550
+frankly, which is crazy back
+then.
+
+884
+00:40:12,550 --> 00:40:16,438
+So you know, I think there's
+always been that sort of as a
+
+885
+00:40:16,478 --> 00:40:20,733
+through line in podcasting and
+that's something we should be
+
+886
+00:40:20,793 --> 00:40:22,476
+working towards fixing for sure.
+
+887
+00:40:22,476 --> 00:40:23,746
+I think we've come a long way.
+
+888
+00:40:23,746 --> 00:40:26,351
+I think podcasting has gotten a
+lot more accessible for women.
+
+889
+00:40:27,394 --> 00:40:30,793
+But if we zoom out beyond just
+our industry and see how people
+
+890
+00:40:30,833 --> 00:40:34,327
+perceive us, they perceive
+podcasting as being a space for
+
+891
+00:40:34,889 --> 00:40:38,547
+for white dudes sitting around a
+microphone right, that's what
+
+892
+00:40:38,568 --> 00:40:40,195
+podcasting is to a lot of people
+.
+
+893
+00:40:40,195 --> 00:40:41,641
+That's, that's problematic.
+
+894
+00:40:41,641 --> 00:40:44,954
+And I would say, like, beyond
+women, like there is a huge lack
+
+895
+00:40:44,954 --> 00:40:48,545
+of people of color who are on
+microphones right now and
+
+896
+00:40:48,565 --> 00:40:49,407
+podcasting and it's.
+
+897
+00:40:49,407 --> 00:40:54,038
+It's alarming to me, like at On
+Air Fest, I really felt that
+
+898
+00:40:54,177 --> 00:40:54,378
+I'm not.
+
+899
+00:40:54,378 --> 00:40:57,108
+This isn't a dig.
+
+900
+00:40:57,108 --> 00:40:58,652
+At On Air Fest, it's just's
+just.
+
+901
+00:40:58,652 --> 00:41:01,179
+You know, looking around the
+room, um, it's gotten worse,
+
+902
+00:41:01,199 --> 00:41:02,382
+we're going in the wrong
+direction.
+
+903
+00:41:02,402 --> 00:41:04,731
+I would say, um, and that is
+alarming.
+
+904
+00:41:04,731 --> 00:41:07,300
+And I think again, I think that
+comes with the lack of budgets,
+
+905
+00:41:07,300 --> 00:41:11,289
+um, huge budget cuts,
+unfortunately.
+
+906
+00:41:11,289 --> 00:41:13,831
+You end up with women and
+people of color.
+
+907
+00:41:13,831 --> 00:41:15,594
+Their shows get cut from those
+budgets.
+
+908
+00:41:15,594 --> 00:41:18,657
+So, yeah, I think that's part
+of the problem.
+
+909
+00:41:18,657 --> 00:41:21,666
+I also I would say, like, as
+I'm saying this, I think that
+
+910
+00:41:21,706 --> 00:41:25,184
+there's a little bit of a
+misconception too, that you know
+
+911
+00:41:25,184 --> 00:41:28,492
+, when you have the people in
+charge be primarily white men
+
+912
+00:41:28,592 --> 00:41:31,447
+who are making these decisions,
+they view podcasts that are
+
+913
+00:41:31,467 --> 00:41:35,635
+hosted by women and are about
+women's issues as being niche or
+
+914
+00:41:35,635 --> 00:41:40,291
+like not scalable, and that's
+why they get cut early on or
+
+915
+00:41:40,311 --> 00:41:43,070
+they never get made in the first
+place, and that's just not the
+
+916
+00:41:43,090 --> 00:41:44,134
+case at all.
+
+917
+00:41:44,134 --> 00:41:49,635
+So, yeah, I think there's also
+probably a little bit of that
+
+918
+00:41:49,675 --> 00:41:50,056
+happening.
+
+919
+00:41:51,525 --> 00:41:53,427
+Speaker 2: I think budgets has a
+role to play.
+
+920
+00:41:53,427 --> 00:41:59,918
+I think the market opportunity,
+as you said, for the female-led
+
+921
+00:41:59,918 --> 00:42:02,083
+podcasts or people of color
+podcasts.
+
+922
+00:42:02,083 --> 00:42:04,815
+But there are more women than
+men in the world.
+
+923
+00:42:04,815 --> 00:42:05,597
+That that is.
+
+924
+00:42:05,617 --> 00:42:08,652
+Speaker 3: That is a known fact
+also, women make all of the
+
+925
+00:42:08,693 --> 00:42:10,903
+purchasing decisions for their
+families, but women are the
+
+926
+00:42:10,945 --> 00:42:11,748
+primary consumers.
+
+927
+00:42:11,748 --> 00:42:14,760
+So if we're talking about like
+potential for revenue, I mean,
+
+928
+00:42:14,820 --> 00:42:18,132
+for god's sakes, how many brands
+are targeting women primarily,
+
+929
+00:42:18,193 --> 00:42:21,643
+especially millennial women, uh,
+who are taking care of their
+
+930
+00:42:21,663 --> 00:42:23,789
+children and their parents at
+this stage?
+
+931
+00:42:23,789 --> 00:42:26,436
+They're the sandwich generation
+and they're making all of the
+
+932
+00:42:26,476 --> 00:42:28,690
+purchasing decisions for not
+just themselves, but for their
+
+933
+00:42:28,710 --> 00:42:29,893
+children and for their parents.
+
+934
+00:42:29,893 --> 00:42:35,150
+So when you talk about who is
+most monetizable, it's women as
+
+935
+00:42:35,210 --> 00:42:35,871
+consumers.
+
+936
+00:42:35,871 --> 00:42:38,916
+So it's a huge missed
+opportunity from a revenue
+
+937
+00:42:38,956 --> 00:42:39,556
+perspective.
+
+938
+00:42:40,038 --> 00:42:42,882
+Speaker 2: And also podcasts are
+wonderful for multitasking,
+
+939
+00:42:42,942 --> 00:42:43,141
+right.
+
+940
+00:42:43,141 --> 00:42:47,612
+So the audio podcast capability
+look, I'm doing the shopping,
+
+941
+00:42:47,753 --> 00:42:51,461
+I'm at the gym, I'm picking up
+the kids, I'm whatever they may
+
+942
+00:42:51,481 --> 00:42:54,336
+be and I don't mean to be
+stereotypical on my way to work
+
+943
+00:42:54,376 --> 00:42:55,039
+as well, right?
+
+944
+00:42:55,039 --> 00:42:58,452
+So let's not just say it's
+those roles, but those are
+
+945
+00:42:58,512 --> 00:43:03,018
+opportunity times where audio in
+the ear works very well, where
+
+946
+00:43:03,119 --> 00:43:07,465
+video does not work very well
+because you haven't got the time
+
+947
+00:43:07,465 --> 00:43:08,166
+to sit and watch.
+
+948
+00:43:08,166 --> 00:43:14,181
+I think the other thing, though
+and again I think it's a gender
+
+949
+00:43:14,181 --> 00:43:17,956
+thing that I've observed, I
+mean in my time, you know, as a
+
+950
+00:43:18,016 --> 00:43:20,730
+young boy, a boy will put his
+hand up in class when a girl
+
+951
+00:43:20,769 --> 00:43:21,110
+won't.
+
+952
+00:43:21,110 --> 00:43:23,175
+A young boy will climb that
+tree.
+
+953
+00:43:23,175 --> 00:43:27,610
+When a girl won't, or is not
+won't, is told not to even right
+
+954
+00:43:27,610 --> 00:43:28,913
+, let alone won't.
+
+955
+00:43:28,913 --> 00:43:32,302
+So my daughter will tell me
+well, you know, I wanted to
+
+956
+00:43:32,342 --> 00:43:34,572
+climb the tree, but I was told
+not to climb the tree because
+
+957
+00:43:34,614 --> 00:43:37,398
+I'm a girl, and so those things
+happen.
+
+958
+00:43:37,398 --> 00:43:41,648
+So I wonder whether sitting
+behind a mic is that typical
+
+959
+00:43:41,668 --> 00:43:43,172
+male bravado.
+
+960
+00:43:43,172 --> 00:43:43,914
+Yeah, I'll just do it.
+
+961
+00:43:43,914 --> 00:43:46,340
+I don't know if I'm good or bad
+, I don't really care, I have no
+
+962
+00:43:46,340 --> 00:43:50,221
+issue, whereas the female
+podcaster may think more
+
+963
+00:43:50,260 --> 00:43:52,588
+carefully about that I do know.
+
+964
+00:43:52,588 --> 00:43:55,615
+For example, men will go for
+jobs when they're underqualified
+
+965
+00:43:55,615 --> 00:43:58,972
+and qualify into the job,
+whereas women will wait till
+
+966
+00:43:58,992 --> 00:44:02,052
+they're overqualified for a job
+before they take it as an
+
+967
+00:44:02,112 --> 00:44:02,554
+example.
+
+968
+00:44:02,554 --> 00:44:06,085
+So I don't know if those
+stereotypes play into podcasting
+
+969
+00:44:06,085 --> 00:44:06,085
+.
+
+970
+00:44:06,467 --> 00:44:10,817
+I think video plays worse into
+it because, again, the
+
+971
+00:44:10,876 --> 00:44:14,864
+expectation on the female is to
+be made up to have, you know,
+
+972
+00:44:14,949 --> 00:44:16,994
+her makeup, her hair and
+everything else done.
+
+973
+00:44:16,994 --> 00:44:20,402
+I could rock up half bearded
+and nobody would probably care,
+
+974
+00:44:20,583 --> 00:44:20,762
+right?
+
+975
+00:44:20,762 --> 00:44:25,164
+So, although I'd like to point
+out to those people who can't
+
+976
+00:44:25,224 --> 00:44:28,436
+see, I am fully clean shaven
+today, just in case.
+
+977
+00:44:28,436 --> 00:44:30,637
+But I think those, those are
+the things.
+
+978
+00:44:30,637 --> 00:44:35,724
+And then again, you know it's
+difficult, but does
+
+979
+00:44:35,864 --> 00:44:39,255
+International Women's Day, going
+back to the question, does that
+
+980
+00:44:39,255 --> 00:44:41,541
+help raise the bar?
+
+981
+00:44:41,541 --> 00:44:45,960
+Do you find that you're getting
+more female voices now because
+
+982
+00:44:46,221 --> 00:44:46,963
+of the awareness?
+
+983
+00:44:46,963 --> 00:44:49,197
+Because it's been going for a
+few years now, it's not just
+
+984
+00:44:49,297 --> 00:44:49,719
+this year.
+
+985
+00:44:49,719 --> 00:44:52,976
+So do you think, from the
+conversations you might have had
+
+986
+00:44:52,976 --> 00:44:56,101
+with some of your friends, that
+it's been a positive thing?
+
+987
+00:44:56,663 --> 00:44:58,675
+Speaker 3: Big question I think
+all of your points I totally
+
+988
+00:44:58,695 --> 00:44:58,896
+agree with.
+
+989
+00:44:58,896 --> 00:44:59,942
+I don't know, I mean, I don't
+think it's a bad thing.
+
+990
+00:44:59,942 --> 00:45:01,208
+Big question I think all of
+your points are I totally agree
+
+991
+00:45:01,228 --> 00:45:01,307
+with.
+
+992
+00:45:01,307 --> 00:45:03,635
+I don't know, I mean, I don't
+think it's a bad thing.
+
+993
+00:45:04,858 --> 00:45:05,820
+Speaker 2: No, no, it's not a
+bad thing.
+
+994
+00:45:05,820 --> 00:45:07,936
+Look, raising the awareness is
+not a bad thing.
+
+995
+00:45:07,936 --> 00:45:11,626
+But my, my question is look, we
+can talk about black lives
+
+996
+00:45:11,686 --> 00:45:14,197
+matter, and I think black lives
+matter doesn't make any
+
+997
+00:45:14,277 --> 00:45:15,581
+difference, Right?
+
+998
+00:45:44,590 --> 00:45:44,951
+Speaker 3: I just don't.
+
+999
+00:45:44,951 --> 00:45:46,371
+I think, at the end of the day,
+you can have DEI, black Lives
+
+1000
+00:45:46,391 --> 00:45:47,472
+Matter and many other
+initiatives and I don't.
+
+1001
+00:45:47,472 --> 00:45:48,815
+I don't know that it makes a
+huge difference, but at the same
+
+1002
+00:45:48,815 --> 00:45:49,896
+time, it is one time a year
+where you do have to like.
+
+1003
+00:45:49,896 --> 00:45:52,239
+For example, I was putting
+together a playlist of podcasts
+
+1004
+00:45:52,418 --> 00:45:55,061
+that we one of the blog posts I
+wrote recently was like podcasts
+
+1005
+00:45:55,061 --> 00:45:57,164
+that we want to recommend to
+our clients that they listen to.
+
+1006
+00:45:57,164 --> 00:46:00,608
+We want to recommend to our
+clients that they listen to.
+
+1007
+00:46:00,608 --> 00:46:03,992
+In putting together that list,
+because of some of these
+
+1008
+00:46:04,012 --> 00:46:05,217
+initiatives like DEI and like
+you know, because we have these
+
+1009
+00:46:05,237 --> 00:46:06,644
+conversations about, you know,
+why don't we have enough women
+
+1010
+00:46:06,664 --> 00:46:08,492
+in power, why don't we have
+enough people of color in
+
+1011
+00:46:08,532 --> 00:46:09,253
+positions of power.
+
+1012
+00:46:09,253 --> 00:46:12,641
+Because of that I'm I'm hyper
+aware of like.
+
+1013
+00:46:12,641 --> 00:46:16,255
+I don't want to put together a
+list of a bunch of white dudes
+
+1014
+00:46:16,356 --> 00:46:16,735
+talking.
+
+1015
+00:46:16,735 --> 00:46:19,481
+I'd like a list that has a
+little bit more diversity, that
+
+1016
+00:46:19,501 --> 00:46:25,052
+represents and also that
+represents more than just my
+
+1017
+00:46:25,072 --> 00:46:26,175
+listening right Like that
+represents podcasts that are
+
+1018
+00:46:26,195 --> 00:46:29,081
+targeted towards other people as
+well and might not be made for
+
+1019
+00:46:29,141 --> 00:46:33,817
+me specifically, but in making
+that list, it was really hard to
+
+1020
+00:46:33,817 --> 00:46:38,331
+find podcasts that are made by
+non-white people Harder than I
+
+1021
+00:46:38,351 --> 00:46:40,155
+would say it ever has been.
+
+1022
+00:46:40,155 --> 00:46:44,032
+My listening has gotten like
+far less diverse than it used to
+
+1023
+00:46:44,032 --> 00:46:44,172
+be.
+
+1024
+00:46:45,034 --> 00:46:48,583
+Um, and and I think having that
+awareness is like kind of the
+
+1025
+00:46:48,603 --> 00:46:51,804
+first step to fixing the problem
+like I don't know how, unless
+
+1026
+00:46:51,844 --> 00:46:56,356
+you're aware of that and you're
+thinking about those things, are
+
+1027
+00:46:56,356 --> 00:46:58,442
+you making efforts to sort of
+fix it?
+
+1028
+00:46:58,442 --> 00:47:02,670
+Because, like, as you said,
+because so often it is the boys
+
+1029
+00:47:02,791 --> 00:47:06,117
+that are the first to jump in
+and the first to sort of like
+
+1030
+00:47:06,177 --> 00:47:10,873
+volunteer to be the hosts, and
+it might take a little extra
+
+1031
+00:47:10,954 --> 00:47:15,123
+work to find a woman who is, has
+the confidence to step up to
+
+1032
+00:47:15,163 --> 00:47:17,356
+the mic and wants to do that and
+wants to take on that role.
+
+1033
+00:47:17,356 --> 00:47:18,840
+And it might take a little.
+
+1034
+00:47:18,840 --> 00:47:20,659
+You know, maybe you have to
+take a chance on somebody who
+
+1035
+00:47:20,699 --> 00:47:23,333
+has a little less experience, or
+maybe you have to, you know, do
+
+1036
+00:47:23,333 --> 00:47:25,380
+a little extra training to make
+that happen.
+
+1037
+00:47:25,380 --> 00:47:28,751
+And if you don't, if you
+weren't aware of these things,
+
+1038
+00:47:28,791 --> 00:47:31,980
+if you weren't like seeking it
+out actively, then how do you
+
+1039
+00:47:32,019 --> 00:47:32,400
+fix it?
+
+1040
+00:47:32,400 --> 00:47:35,074
+You know, like I just feel like
+we'll just fall back into the
+
+1041
+00:47:35,094 --> 00:47:36,498
+same cycles over and over again.
+
+1042
+00:47:36,599 --> 00:47:40,289
+So I know what you mean and I
+don't totally disagree with you.
+
+1043
+00:47:40,289 --> 00:47:43,697
+Like I, you know International
+Women's Day kind of comes around
+
+1044
+00:47:43,697 --> 00:47:46,773
+every year and like I agree
+that I don't see it making a
+
+1045
+00:47:46,833 --> 00:47:47,775
+huge difference.
+
+1046
+00:47:47,775 --> 00:47:54,474
+Like a lot of it is sort of
+like silly corporate bullshit.
+
+1047
+00:47:54,474 --> 00:47:56,798
+Frankly, that's like not
+actually moving the needle.
+
+1048
+00:47:56,798 --> 00:48:00,257
+But at the same time, if it
+does, kind of if trying to put
+
+1049
+00:48:00,289 --> 00:48:03,478
+together your list for
+International Women's Day of
+
+1050
+00:48:03,577 --> 00:48:06,331
+inspiring women that you're
+going to post on LinkedIn just
+
+1051
+00:48:06,351 --> 00:48:09,699
+to get some likes and show that
+you're, you know, holier than
+
+1052
+00:48:09,721 --> 00:48:10,992
+thou because you care about
+women.
+
+1053
+00:48:10,992 --> 00:48:13,338
+If, in putting together that
+list, you realize that it's
+
+1054
+00:48:13,438 --> 00:48:17,056
+really hard to find women to
+highlight because there aren't
+
+1055
+00:48:17,135 --> 00:48:19,862
+enough in these positions or you
+don't have enough in your
+
+1056
+00:48:19,882 --> 00:48:23,396
+company, maybe that's a wake up
+call that you need to then
+
+1057
+00:48:23,717 --> 00:48:25,141
+actively try to fix that, you
+know.
+
+1058
+00:48:25,789 --> 00:48:28,052
+Speaker 2: Yeah, Maybe it's an
+awareness day Just to bring that
+
+1059
+00:48:28,052 --> 00:48:30,460
+awareness to light to the
+conversation.
+
+1060
+00:48:30,460 --> 00:48:35,195
+Annalise, I think we could talk
+lots more, but I think the time
+
+1061
+00:48:35,195 --> 00:48:37,869
+will go on and James will be
+editing this very heavily.
+
+1062
+00:48:37,869 --> 00:48:40,998
+Anyway, Look, thank you so much
+.
+
+1063
+00:48:40,998 --> 00:48:44,835
+Thank you for your insights
+into the thoughts on YouTube,
+
+1064
+00:48:44,896 --> 00:48:50,572
+Spotify, short form branded
+content, lots that we covered,
+
+1065
+00:48:50,853 --> 00:48:51,717
+so thank you very much.
+
+1066
+00:48:51,717 --> 00:48:55,630
+Now are you going to be at
+Chicago for podcast movement?
+
+1067
+00:48:55,630 --> 00:48:57,938
+Are you going to be in London
+for the London podcast show?
+
+1068
+00:48:57,938 --> 00:48:58,900
+Where can people find you?
+
+1069
+00:49:00,269 --> 00:49:02,275
+Speaker 3: So I would love to be
+at both of those, those, but
+
+1070
+00:49:02,436 --> 00:49:05,931
+actually I am heading off on
+maternity leave as a
+
+1071
+00:49:05,972 --> 00:49:06,773
+congratulations.
+
+1072
+00:49:06,773 --> 00:49:08,096
+So thank you very much.
+
+1073
+00:49:08,096 --> 00:49:12,231
+So, yeah, I will be on a bit of
+a break from about a year, but
+
+1074
+00:49:12,291 --> 00:49:15,257
+I will be back in full swing
+again 2026.
+
+1075
+00:49:15,416 --> 00:49:19,364
+Speaker 2: So yeah, well, look
+congratulations and look when
+
+1076
+00:49:19,409 --> 00:49:19,911
+you come back.
+
+1077
+00:49:19,911 --> 00:49:21,076
+I look forward to meeting up
+with you.
+
+1078
+00:49:21,076 --> 00:49:21,938
+Thanks a lot.

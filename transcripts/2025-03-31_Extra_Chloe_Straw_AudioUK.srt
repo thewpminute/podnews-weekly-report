@@ -1,0 +1,1975 @@
+  1
+00:00:00,580 --> 00:00:02,305
+Announcer : The Pub News Weekly
+Review.
+
+2
+00:00:02,305 --> 00:00:05,932
+With Buzzsprout Podcast hosting
+made easy.
+
+3
+00:00:07,501 --> 00:00:09,365
+Sam Sethi: I'm joined today by
+Chloe Straw.
+
+4
+00:00:09,365 --> 00:00:12,471
+Chloe is the CEO of Audio UK.
+
+5
+00:00:12,471 --> 00:00:13,593
+Chloe hello, how are you?
+
+6
+00:00:14,380 --> 00:00:15,204
+Chloe Straw: Hi, sam, I'm good.
+
+7
+00:00:15,204 --> 00:00:15,926
+Thanks for having me.
+
+8
+00:00:16,260 --> 00:00:16,942
+Sam Sethi: It's our pleasure.
+
+9
+00:00:16,942 --> 00:00:18,464
+Now look Audio UK.
+
+10
+00:00:18,464 --> 00:00:19,949
+Let's crack through that first.
+
+11
+00:00:19,949 --> 00:00:21,492
+What is Audio UK?
+
+12
+00:00:22,120 --> 00:00:25,016
+Chloe Straw: So we've recently
+slightly updated our kind of
+
+13
+00:00:25,056 --> 00:00:28,144
+mission statement and that's
+very much because the way that
+
+14
+00:00:28,184 --> 00:00:32,612
+the audio industry has changed
+so rapidly over the last kind of
+
+15
+00:00:32,612 --> 00:00:33,033
+10 years.
+
+16
+00:00:33,033 --> 00:00:37,511
+So we are an industry body and
+we're dedicated to advancing the
+
+17
+00:00:37,511 --> 00:00:38,253
+audio sector.
+
+18
+00:00:38,253 --> 00:00:41,701
+So that includes podcasts,
+radio, audio books, and that's
+
+19
+00:00:41,761 --> 00:00:44,332
+by fostering innovation,
+innovation supporting creators
+
+20
+00:00:44,512 --> 00:00:47,101
+and businesses and driving
+sustainable growth.
+
+21
+00:00:47,101 --> 00:00:51,871
+So we've got about 130 members,
+we're member funded and I think
+
+22
+00:00:51,871 --> 00:00:55,527
+we have about 50 in london, 50
+out of london, across the uk,
+
+23
+00:00:56,048 --> 00:01:00,621
+and they include businesses like
+sony, goldhanger, audio always,
+
+24
+00:01:00,621 --> 00:01:05,212
+persephonica, novel, so a huge
+range of amazing different
+
+25
+00:01:05,292 --> 00:01:05,733
+businesses.
+
+26
+00:01:06,219 --> 00:01:09,667
+Sam Sethi: And when you say all
+these people are members, what
+
+27
+00:01:09,746 --> 00:01:13,254
+is it that you are then giving
+them Guidance?
+
+28
+00:01:13,254 --> 00:01:14,944
+Are you giving them regulation?
+
+29
+00:01:14,944 --> 00:01:17,671
+What is it that Audio UK
+provides then?
+
+30
+00:01:18,700 --> 00:01:21,786
+Chloe Straw: So we do a huge
+amount of different work and it
+
+31
+00:01:21,947 --> 00:01:25,192
+represents the huge range of
+different members that we have.
+
+32
+00:01:25,192 --> 00:01:30,209
+So within those lists we might
+have one person who is an
+
+33
+00:01:30,290 --> 00:01:32,962
+audiobook producer, and they
+churn out audiobooks every
+
+34
+00:01:33,001 --> 00:01:34,305
+single week in their home studio
+.
+
+35
+00:01:34,305 --> 00:01:37,540
+And then obviously you have
+Goalhanger, who are absolutely
+
+36
+00:01:37,581 --> 00:01:41,310
+massive and have five out of the
+top 10 Apple podcasts in the
+
+37
+00:01:41,349 --> 00:01:42,111
+charts every week.
+
+38
+00:01:42,111 --> 00:01:45,521
+So in the way that our members
+have a lot of different needs,
+
+39
+00:01:45,841 --> 00:01:47,605
+we provide a lot of different
+services.
+
+40
+00:01:47,605 --> 00:01:51,581
+So one of the biggest things
+that we concentrate on is
+
+41
+00:01:51,701 --> 00:01:55,489
+growing the industry and growing
+, I guess, the amount of money
+
+42
+00:01:55,590 --> 00:01:57,260
+coming into the industry for our
+members.
+
+43
+00:01:57,260 --> 00:02:00,468
+Our members are largely
+independent, and by that I mean
+
+44
+00:02:00,748 --> 00:02:03,284
+we don't have the BBC as a
+member, we don't have Global as
+
+45
+00:02:03,323 --> 00:02:06,777
+a member, but we do have some of
+the kind of biggest independent
+
+46
+00:02:06,777 --> 00:02:10,106
+podcast companies, and so I
+guess what we do I split into
+
+47
+00:02:10,568 --> 00:02:11,651
+almost two sides.
+
+48
+00:02:11,651 --> 00:02:15,129
+There's the tangible benefits
+and the less tangible benefits.
+
+49
+00:02:15,129 --> 00:02:18,645
+In terms of industry growth,
+one of our main things this year
+
+50
+00:02:18,645 --> 00:02:21,969
+is we're doing a huge amount of
+policy work, which doesn't
+
+51
+00:02:22,010 --> 00:02:25,074
+sound that exciting but is
+really really important, of
+
+52
+00:02:25,094 --> 00:02:27,498
+policy work which doesn't sound
+that exciting but is really
+
+53
+00:02:27,519 --> 00:02:32,122
+really important and the main
+crux of that without turning
+
+54
+00:02:32,143 --> 00:02:33,566
+this into a policy podcast is
+around getting audio podcasting
+
+55
+00:02:33,586 --> 00:02:34,608
+recognised as a creative
+industry.
+
+56
+00:02:34,608 --> 00:02:37,212
+So there's something at
+government level called the
+
+57
+00:02:37,340 --> 00:02:38,645
+Creative Industries Council.
+
+58
+00:02:38,645 --> 00:02:42,338
+It has a huge amount of input
+into where the money goes for
+
+59
+00:02:42,359 --> 00:02:46,086
+the creative industries,
+representation abroad and all
+
+60
+00:02:46,145 --> 00:02:48,850
+different levels of development
+around the creative industries,
+
+61
+00:02:49,512 --> 00:02:54,691
+and as it stands there is no
+seat for audio in any form on
+
+62
+00:02:54,711 --> 00:02:58,841
+the Creative Industries Council,
+which seems completely mad to
+
+63
+00:02:58,901 --> 00:02:59,122
+me.
+
+64
+00:02:59,122 --> 00:03:02,526
+And so one of the big things
+that I've been working on with
+
+65
+00:03:02,567 --> 00:03:05,972
+Hannah, who's our policy and
+regulation lead, is lobbying
+
+66
+00:03:06,111 --> 00:03:09,641
+around a seat on the Creative
+Industries Council and from that
+
+67
+00:03:09,641 --> 00:03:14,010
+flows things like creative
+audio, tax relief for podcasting
+
+68
+00:03:14,010 --> 00:03:18,650
+and audiobooks, more IP funding
+for development and IP export
+
+69
+00:03:18,729 --> 00:03:19,192
+overseas.
+
+70
+00:03:19,192 --> 00:03:22,927
+So I guess if you're one of our
+bigger members then you are
+
+71
+00:03:23,008 --> 00:03:25,312
+able to directly feed into those
+conversations.
+
+72
+00:03:25,800 --> 00:03:29,031
+I think one of the things I love
+about Audio UK is I keep in
+
+73
+00:03:29,111 --> 00:03:33,463
+fairly constant contact with a
+lot of the founders and CEOs and
+
+74
+00:03:33,463 --> 00:03:35,048
+MDs of our companies.
+
+75
+00:03:35,048 --> 00:03:38,062
+So we're always very open to
+talking to our members about
+
+76
+00:03:38,102 --> 00:03:41,734
+various issues and that gives
+them a really kind of direct
+
+77
+00:03:42,034 --> 00:03:44,745
+avenue into those massive
+industry decisions.
+
+78
+00:03:44,745 --> 00:03:48,045
+So it's very much about growing
+the industry Tangible benefits.
+
+79
+00:03:48,045 --> 00:03:50,192
+We provide a lot of business
+support.
+
+80
+00:03:50,192 --> 00:03:54,408
+So we've just partnered with a
+new insurance provider on behalf
+
+81
+00:03:54,408 --> 00:03:56,441
+of our members called Riskbox,
+which is great.
+
+82
+00:03:56,441 --> 00:03:59,568
+We have a long running
+partnership with Minton Co, who
+
+83
+00:03:59,608 --> 00:04:02,562
+provide as soon as you join up
+at any business level, you get
+
+84
+00:04:02,622 --> 00:04:06,112
+access to 30 free legal contract
+templates.
+
+85
+00:04:06,112 --> 00:04:10,967
+We have a partnership with HR
+companies all of those things
+
+86
+00:04:11,046 --> 00:04:14,413
+that you might be really focused
+as a business on, like what's
+
+87
+00:04:14,432 --> 00:04:16,983
+the creative, what's an idea,
+but all the kind of
+
+88
+00:04:17,103 --> 00:04:18,649
+infrastructure of running a
+business.
+
+89
+00:04:18,649 --> 00:04:21,199
+We also offer that to all of
+our members.
+
+90
+00:04:21,199 --> 00:04:25,310
+So, and many other things
+training, audio production,
+
+91
+00:04:25,350 --> 00:04:28,206
+awards, which we're going to
+call the APAs from now on and,
+
+92
+00:04:28,466 --> 00:04:30,552
+yeah, so many different things.
+
+93
+00:04:31,259 --> 00:04:33,586
+Sam Sethi: Okay, so a couple of
+questions there.
+
+94
+00:04:33,586 --> 00:04:35,290
+One is what's the website?
+
+95
+00:04:35,290 --> 00:04:36,480
+So let's get that out of the
+way.
+
+96
+00:04:36,480 --> 00:04:37,843
+Where would they go to find out
+more?
+
+97
+00:04:38,504 --> 00:04:40,449
+Chloe Straw: AudioUKorguk.
+
+98
+00:04:40,449 --> 00:04:42,721
+Our LinkedIn's a bit more
+exciting, but if you want to
+
+99
+00:04:42,742 --> 00:04:45,127
+find out about joining us, then
+go to the website.
+
+100
+00:04:45,569 --> 00:04:47,934
+Sam Sethi: And the other one is
+I don't know if you saw, but in
+
+101
+00:04:48,014 --> 00:04:52,303
+this week's news, india has
+announced a $1 billion
+
+102
+00:04:52,343 --> 00:04:54,769
+investment into its local
+creator economy.
+
+103
+00:04:54,769 --> 00:04:58,601
+So it sounds very similar to
+what you were just describing
+
+104
+00:04:59,062 --> 00:05:01,766
+with what Audio UK would want
+from the UK government.
+
+105
+00:05:01,766 --> 00:05:08,156
+So in Mumbai, neil Mohan, the
+CEO of YouTube, basically spoke,
+
+106
+00:05:08,156 --> 00:05:11,880
+and then the Indian government
+minister has announced that
+
+107
+00:05:11,901 --> 00:05:16,401
+they're putting in $1 billion
+not rupees, thankfully and the
+
+108
+00:05:16,420 --> 00:05:19,264
+goal is to enable creators to
+scale their productions, upgrade
+
+109
+00:05:19,264 --> 00:05:20,759
+tech and tap into the global
+markets.
+
+110
+00:05:20,759 --> 00:05:24,004
+That sounds exactly what you
+were just describing for what
+
+111
+00:05:24,105 --> 00:05:26,057
+Audio UK wants the UK government
+to do.
+
+112
+00:05:26,819 --> 00:05:29,401
+Chloe Straw: Yeah, I mean,
+that's very much what we need to
+
+113
+00:05:29,401 --> 00:05:33,245
+happen, I think, if I have a
+fascinating spreadsheet which
+
+114
+00:05:33,326 --> 00:05:36,127
+looks at kind of the different
+benefits that other creative
+
+115
+00:05:36,148 --> 00:05:36,848
+industries get.
+
+116
+00:05:36,848 --> 00:05:41,552
+So film, tv, gaming, animation,
+theatre they get a huge amount
+
+117
+00:05:41,593 --> 00:05:45,016
+of government support, where
+historically, we got a bit of
+
+118
+00:05:45,055 --> 00:05:47,278
+money into training, but that
+stopped in 2018.
+
+119
+00:05:47,278 --> 00:05:47,778
+2018.
+
+120
+00:05:47,778 --> 00:05:50,223
+We're actually partnering with
+the BBC on training.
+
+121
+00:05:50,223 --> 00:05:53,269
+We're relaunching AudioTrain,
+which will be great, but I feel
+
+122
+00:05:53,288 --> 00:05:55,632
+like the government should be
+putting money into training for
+
+123
+00:05:55,692 --> 00:05:56,274
+audio as well.
+
+124
+00:05:56,899 --> 00:06:01,273
+Absolutely, we put in a proposal
+for the spring spending review
+
+125
+00:06:01,452 --> 00:06:05,262
+around a fund for IP development
+and export.
+
+126
+00:06:05,262 --> 00:06:08,971
+So, obviously, as we all know,
+one of the things that we want
+
+127
+00:06:09,011 --> 00:06:11,980
+to do is make sure that UK
+podcasting is successful
+
+128
+00:06:12,461 --> 00:06:15,252
+internationally and we're able
+to tap into those international
+
+129
+00:06:15,293 --> 00:06:18,702
+markets as well, and that's
+another of our key focuses is
+
+130
+00:06:18,783 --> 00:06:21,930
+how do we bring in more
+international investment?
+
+131
+00:06:21,930 --> 00:06:26,204
+The kind of IP fund focuses on
+that at a local level as well as
+
+132
+00:06:26,204 --> 00:06:27,125
+at a global level.
+
+133
+00:06:27,125 --> 00:06:31,012
+And also, the audio tax relief
+is very much around.
+
+134
+00:06:31,012 --> 00:06:36,067
+So many of our member companies
+use UK teams to make podcasts
+
+135
+00:06:36,107 --> 00:06:39,112
+for the US and if we had a tax
+relief, you know it would just
+
+136
+00:06:39,581 --> 00:06:40,502
+supercharge that.
+
+137
+00:06:40,502 --> 00:06:43,411
+So, yeah, we just want to grow
+the industry, bring in more
+
+138
+00:06:43,430 --> 00:06:43,632
+money.
+
+139
+00:06:43,632 --> 00:06:46,045
+We'd love a billion dollars for
+the podcast.
+
+140
+00:06:46,947 --> 00:06:48,632
+Sam Sethi: Wouldn't we just yes.
+
+141
+00:06:48,959 --> 00:06:50,805
+Chloe Straw: Maybe a bit less
+than that at the moment.
+
+142
+00:06:50,805 --> 00:06:53,350
+But you know anything, I'd take
+anything right now, and then
+
+143
+00:06:53,370 --> 00:06:54,392
+we'll work up to a billion.
+
+144
+00:06:54,519 --> 00:06:56,625
+Sam Sethi: We'll see if Rachel's
+got a few shekel behind her
+
+145
+00:06:56,665 --> 00:06:57,047
+couch.
+
+146
+00:06:57,047 --> 00:06:58,290
+You know she might find some.
+
+147
+00:06:58,290 --> 00:07:02,168
+Now, this event that you've got
+coming up it's on the 23rd of
+
+148
+00:07:02,288 --> 00:07:02,569
+April.
+
+149
+00:07:02,569 --> 00:07:03,653
+Tell me more about it.
+
+150
+00:07:04,199 --> 00:07:06,845
+Chloe Straw: So that's another
+real focus for us this year
+
+151
+00:07:06,925 --> 00:07:07,326
+actually.
+
+152
+00:07:07,326 --> 00:07:12,918
+So, aside from policy events so
+on, we obviously work with a
+
+153
+00:07:12,997 --> 00:07:16,485
+lot of the biggest and finest
+production businesses,
+
+154
+00:07:16,625 --> 00:07:18,750
+production houses and networks
+in the UK.
+
+155
+00:07:18,750 --> 00:07:22,043
+As I've mentioned, that's one
+of the things I absolutely love
+
+156
+00:07:22,084 --> 00:07:22,927
+about Audio UK.
+
+157
+00:07:22,927 --> 00:07:26,923
+It's the ability to bring all
+these incredible businesses
+
+158
+00:07:27,002 --> 00:07:30,391
+together, and one thing that we
+do is we have a podcast leaders
+
+159
+00:07:30,411 --> 00:07:30,672
+lunch.
+
+160
+00:07:30,672 --> 00:07:33,627
+So it's for Audio UK member
+companies.
+
+161
+00:07:33,627 --> 00:07:35,576
+They don't necessarily have to
+be the biggest.
+
+162
+00:07:35,576 --> 00:07:38,324
+Obviously the biggest come
+along, but it's the CEOs and the
+
+163
+00:07:38,324 --> 00:07:42,492
+MDs and the co-founders of
+those businesses who come along,
+
+164
+00:07:42,492 --> 00:07:46,896
+and something that I love about
+the industry is that they're
+
+165
+00:07:46,935 --> 00:07:50,305
+obviously all competitors, but
+they're also very happy to share
+
+166
+00:07:50,305 --> 00:07:53,591
+insights, which I love because
+I love partnerships.
+
+167
+00:07:53,591 --> 00:07:56,521
+I think good things happen out
+of partnerships, and so we run
+
+168
+00:07:56,560 --> 00:07:59,007
+these leaders lunches every
+quarter or so.
+
+169
+00:07:59,007 --> 00:08:02,346
+We obviously put on lunch, get
+everyone who we can together to
+
+170
+00:08:02,386 --> 00:08:05,678
+come along and discuss
+opportunities and challenges
+
+171
+00:08:05,718 --> 00:08:06,540
+within the industry.
+
+172
+00:08:07,060 --> 00:08:10,704
+And one of the biggest
+challenges and opportunities
+
+173
+00:08:10,764 --> 00:08:14,625
+that came up was around
+advertising in podcasting in the
+
+174
+00:08:14,625 --> 00:08:19,449
+UK, and I mean you know this as
+well, if not better, than I do.
+
+175
+00:08:19,449 --> 00:08:23,713
+You know podcasting in the UK,
+in terms of ad spend, still has
+
+176
+00:08:23,773 --> 00:08:27,696
+a long way to go in terms of
+being recognised as a really
+
+177
+00:08:28,216 --> 00:08:30,377
+good place to put your money.
+
+178
+00:08:30,377 --> 00:08:34,424
+As a really good place to put
+your money.
+
+179
+00:08:34,424 --> 00:08:35,288
+We all know that it's a great
+place.
+
+180
+00:08:35,288 --> 00:08:36,432
+We know that the statistics are
+good.
+
+181
+00:08:36,432 --> 00:08:37,577
+We know that audience
+engagement is good.
+
+182
+00:08:37,577 --> 00:08:39,703
+We know that the kind of return
+on investment is good.
+
+183
+00:08:39,703 --> 00:08:44,116
+The kind of structure and
+convincing the ad agencies and
+
+184
+00:08:44,136 --> 00:08:48,346
+the media buyers of that still
+needs a lot more work, and I
+
+185
+00:08:48,566 --> 00:08:51,751
+spend a lot of time with
+statistics because I love data
+
+186
+00:08:52,133 --> 00:08:55,466
+and so we know the obvious
+comparison is the US and the UK,
+
+187
+00:08:55,466 --> 00:08:59,623
+both primarily English speaking
+countries, and I think my most
+
+188
+00:08:59,702 --> 00:09:02,789
+recent calculation is if you
+look at the podcast ad spend per
+
+189
+00:09:02,789 --> 00:09:06,886
+person in the UK, it's 1.2
+pounds per person and if you
+
+190
+00:09:06,907 --> 00:09:09,412
+look at it in the US, it's $7
+per person.
+
+191
+00:09:09,412 --> 00:09:12,986
+So it's not just that the US is
+bigger because population size
+
+192
+00:09:13,048 --> 00:09:16,783
+it's bigger per person, and so
+one of the priorities that came
+
+193
+00:09:16,863 --> 00:09:22,350
+out of those lunches was around
+how do we convince advertisers
+
+194
+00:09:23,231 --> 00:09:25,836
+that podcasting is a good place
+to put their money?
+
+195
+00:09:25,836 --> 00:09:28,869
+We know it, but there's
+obviously a bit of a disconnect
+
+196
+00:09:28,928 --> 00:09:29,169
+there.
+
+197
+00:09:29,169 --> 00:09:32,683
+Know it, but there's obviously
+a bit of a disconnect there, and
+
+198
+00:09:32,683 --> 00:09:34,326
+obviously there's great work
+being done already by ACAST, by
+
+199
+00:09:34,386 --> 00:09:37,313
+Megaphone Goalhanger, do their
+own outreach around that.
+
+200
+00:09:37,313 --> 00:09:40,326
+A lot of the businesses that we
+work with do outreach around
+
+201
+00:09:40,366 --> 00:09:44,623
+that, but I think it's really
+powerful to bring all of these
+
+202
+00:09:44,682 --> 00:09:48,010
+businesses together and get the
+brands and advertisers together
+
+203
+00:09:48,150 --> 00:09:51,647
+to hear from such an incredible
+bunch of businesses At the same
+
+204
+00:09:51,706 --> 00:09:53,311
+time as we'd come up with that.
+
+205
+00:09:54,092 --> 00:09:57,441
+I know Meera Kumar quite well,
+who's obviously a fantastic
+
+206
+00:09:57,480 --> 00:10:02,451
+producer, and she brought a
+similar idea to me, and the
+
+207
+00:10:02,490 --> 00:10:05,625
+beauty of Meera is, if it had
+been left to me because I have
+
+208
+00:10:05,907 --> 00:10:08,658
+40,000 things to do at any one
+point it probably would have
+
+209
+00:10:08,719 --> 00:10:08,980
+stayed.
+
+210
+00:10:08,980 --> 00:10:12,128
+Oh, that's a good idea,
+shouldn't we do that Whilst I
+
+211
+00:10:12,308 --> 00:10:16,399
+answer all my emails, and she
+came to me with the idea and has
+
+212
+00:10:16,399 --> 00:10:19,908
+been really instrumental in
+just driving it forward, which
+
+213
+00:10:19,990 --> 00:10:20,751
+is fantastic.
+
+214
+00:10:20,751 --> 00:10:24,903
+We also have Martin who runs
+Podmasters helping out and a few
+
+215
+00:10:24,903 --> 00:10:25,546
+other people.
+
+216
+00:10:25,546 --> 00:10:28,674
+So, yeah, I think the main
+point of it is around
+
+217
+00:10:29,597 --> 00:10:33,082
+demystifying advertising, and I
+think the reason we wanted to is
+
+218
+00:10:33,082 --> 00:10:33,724
+around demystifying advertising
+.
+
+219
+00:10:33,724 --> 00:10:34,945
+And I think the reason we
+wanted to do it is because in
+
+220
+00:10:34,965 --> 00:10:38,229
+advertising there's so many
+different stakeholders, isn't
+
+221
+00:10:38,269 --> 00:10:38,448
+there?
+
+222
+00:10:38,448 --> 00:10:41,613
+There's kind of the platforms,
+the production houses, the
+
+223
+00:10:41,712 --> 00:10:52,000
+agencies, the media buyers so
+many different things and I
+
+224
+00:10:52,020 --> 00:10:53,546
+think again, one of the
+strengths of Audio UK and one of
+
+225
+00:10:53,546 --> 00:10:55,010
+the things that I love about it
+is the ability to hear straight
+
+226
+00:10:55,010 --> 00:10:55,533
+from the horse's mouth.
+
+227
+00:10:55,533 --> 00:10:56,998
+So we are bringing these brands
+and advertisers together with
+
+228
+00:10:57,038 --> 00:11:01,153
+the production houses and the
+networks who sell their content,
+
+229
+00:11:01,153 --> 00:11:04,481
+make their content, distribute
+their content, and we want to
+
+230
+00:11:04,542 --> 00:11:08,749
+talk to them about why it's so
+brilliant and just do a really
+
+231
+00:11:08,788 --> 00:11:13,095
+good job of showing them why
+podcasting should be on their
+
+232
+00:11:13,480 --> 00:11:15,083
+buying plan for the next year.
+
+233
+00:11:15,745 --> 00:11:18,049
+I think it's a difficult task.
+
+234
+00:11:18,049 --> 00:11:21,403
+We are different from the US in
+how we're set up.
+
+235
+00:11:21,403 --> 00:11:23,769
+I was reading a really
+interesting report recently and
+
+236
+00:11:23,909 --> 00:11:28,205
+one of the points around it is
+that podcasting still sits under
+
+237
+00:11:28,205 --> 00:11:32,610
+audio in terms of ad buying,
+and I think, if you look at
+
+238
+00:11:32,671 --> 00:11:37,360
+America, podcasting is sort of
+its own branch of buying, and I
+
+239
+00:11:37,441 --> 00:11:40,349
+think that's something that's
+really interesting for us to
+
+240
+00:11:40,710 --> 00:11:41,292
+look at.
+
+241
+00:11:41,292 --> 00:11:47,982
+For me, this is a really good
+first step in tackling and you
+
+242
+00:11:48,003 --> 00:11:50,424
+know, it's not just us doing it,
+a lot of people are doing it,
+
+243
+00:11:50,546 --> 00:11:54,640
+and it's not just us doing it, a
+lot of people are doing it but
+
+244
+00:11:54,660 --> 00:11:55,908
+if we all tackle the need for
+more money to come into podcast
+
+245
+00:11:55,927 --> 00:11:56,913
+advertising and sponsorships.
+
+246
+00:11:56,913 --> 00:11:59,227
+I think it can only be a good
+thing.
+
+247
+00:12:00,480 --> 00:12:04,100
+Sam Sethi: I think, given what
+you said, I heartily agree that
+
+248
+00:12:04,322 --> 00:12:06,610
+the differences between the US
+and UK markets.
+
+249
+00:12:06,610 --> 00:12:08,807
+There's a couple of things in
+my head.
+
+250
+00:12:08,807 --> 00:12:12,309
+One is I think Rocky Thomas
+from Soundstack had said it when
+
+251
+00:12:12,309 --> 00:12:15,003
+she was presenting over in
+Venice recently we don't make
+
+252
+00:12:15,124 --> 00:12:19,129
+podcasting buying for media
+companies easy.
+
+253
+00:12:19,129 --> 00:12:22,427
+We don't talk their language,
+so somehow we've got to
+
+254
+00:12:22,467 --> 00:12:24,638
+translate Swahili into their
+language and they've got to
+
+255
+00:12:24,658 --> 00:12:26,186
+translate whatever they do into
+ours.
+
+256
+00:12:26,186 --> 00:12:28,845
+So there's an education element
+, and so I think your event will
+
+257
+00:12:28,845 --> 00:12:30,443
+be good as a first step in that
+.
+
+258
+00:12:30,443 --> 00:12:33,663
+I also think and I don't say it
+lightly I think there is a
+
+259
+00:12:34,004 --> 00:12:36,403
+laziness within the industry,
+not so much the podcasting, but
+
+260
+00:12:36,423 --> 00:12:38,240
+I think in the media industry
+buying.
+
+261
+00:12:38,240 --> 00:12:41,068
+It's like let's not rock the
+boat, let's do what we do.
+
+262
+00:12:41,068 --> 00:12:41,630
+It's easy.
+
+263
+00:12:41,630 --> 00:12:44,181
+So there's an element of that.
+
+264
+00:12:44,181 --> 00:12:47,663
+And then I think there is also
+one thing I think the podcasting
+
+265
+00:12:47,663 --> 00:12:52,126
+industry can do, which is to
+provide better metrics back to
+
+266
+00:12:52,226 --> 00:12:52,827
+the advertisers.
+
+267
+00:12:52,927 --> 00:12:55,129
+I think TV and radio don't do a
+good job.
+
+268
+00:12:55,129 --> 00:12:58,072
+Things like Raja, I think, are
+weird and I think some of the
+
+269
+00:12:58,511 --> 00:12:59,273
+measurement systems.
+
+270
+00:12:59,273 --> 00:13:02,274
+It's like one person in
+Scarborough heard your station,
+
+271
+00:13:02,294 --> 00:13:03,916
+so a million people were
+listening to you today.
+
+272
+00:13:03,916 --> 00:13:05,596
+It's like that's not true.
+
+273
+00:13:05,596 --> 00:13:08,307
+You can't just extrapolate
+right, but that's what the
+
+274
+00:13:08,326 --> 00:13:10,504
+industry does and everyone takes
+that number as a given.
+
+275
+00:13:10,504 --> 00:13:15,178
+But I think within podcasting
+we can do a better job and I'm
+
+276
+00:13:15,198 --> 00:13:17,730
+currently working with a bunch
+of geeks on something called
+
+277
+00:13:17,750 --> 00:13:22,256
+performance data, which is first
+party data back Now companies
+
+278
+00:13:22,277 --> 00:13:24,705
+like YouTube, spotify, apple
+have that first party data.
+
+279
+00:13:24,705 --> 00:13:26,942
+How long did Chloe listen to
+this podcast?
+
+280
+00:13:26,942 --> 00:13:28,164
+Did she hear the ad?
+
+281
+00:13:28,164 --> 00:13:29,541
+When did she drop off?
+
+282
+00:13:29,541 --> 00:13:32,682
+All those things can be given
+back to advertisers.
+
+283
+00:13:32,682 --> 00:13:34,947
+That radio and TV cannot do.
+
+284
+00:13:35,715 --> 00:13:39,484
+And I think that's the sort of
+messaging I would hope is
+
+285
+00:13:39,504 --> 00:13:40,788
+getting back to those media
+buyers.
+
+286
+00:13:40,788 --> 00:13:44,576
+Actually, the old adage of I
+spend my marketing, I just don't
+
+287
+00:13:44,576 --> 00:13:46,581
+know which half is effective
+and which is not.
+
+288
+00:13:46,581 --> 00:13:49,820
+I think with podcasting I think
+we can address that, but that
+
+289
+00:13:49,860 --> 00:13:51,745
+was the promise of digital
+online anyway.
+
+290
+00:13:51,745 --> 00:13:55,586
+Now this event if anyone wants
+to come along, I'm assuming it's
+
+291
+00:13:55,586 --> 00:13:58,135
+invite only, so how would they
+come along?
+
+292
+00:13:59,076 --> 00:14:02,562
+Chloe Straw: Yeah, so we have
+made it just for brands and
+
+293
+00:14:02,923 --> 00:14:06,927
+advertisers because we need to
+provide that value for the
+
+294
+00:14:07,109 --> 00:14:08,850
+businesses who are presenting.
+
+295
+00:14:08,850 --> 00:14:14,220
+So if you would like to come
+along, then you can drop Katie,
+
+296
+00:14:14,321 --> 00:14:16,447
+who does our marketing, an email
+.
+
+297
+00:14:16,447 --> 00:14:18,177
+So she is.
+
+298
+00:14:18,177 --> 00:14:20,424
+It's got to be an easier way to
+do this, but again there's not.
+
+299
+00:14:20,424 --> 00:14:26,615
+Perhaps you could put a link in
+the transcript way to do this,
+
+300
+00:14:26,636 --> 00:14:27,258
+but again there's not.
+
+301
+00:14:27,258 --> 00:14:30,125
+Perhaps you could put a link in
+the transcript.
+
+302
+00:14:30,164 --> 00:14:31,346
+Sam Sethi: Uh, k-a-t-i-e bannum
+which is dot b-a-n-h-a-m at
+
+303
+00:14:31,366 --> 00:14:34,674
+audio ukorguk we'll put it in
+the show notes for you as well.
+
+304
+00:14:34,674 --> 00:14:39,083
+Now, outside of talking to
+government and trying to change
+
+305
+00:14:39,163 --> 00:14:43,359
+policy and running events, what
+else does audio uk do?
+
+306
+00:14:43,799 --> 00:14:46,506
+Chloe Straw: so, yeah, I must
+give a big shout out to the apas
+
+307
+00:14:46,506 --> 00:14:48,921
+, which are our annual awards
+ceremony.
+
+308
+00:14:48,921 --> 00:14:51,696
+Katie messaged me beforehand
+was like make sure you mention
+
+309
+00:14:51,716 --> 00:14:55,984
+the apas, chloe, so they're at
+the bfi in november.
+
+310
+00:14:55,984 --> 00:14:58,467
+I think it's november.
+
+311
+00:14:58,467 --> 00:15:00,440
+Actually, I don't want to give,
+I'll get the date wrong, which
+
+312
+00:15:00,500 --> 00:15:01,342
+is classically me.
+
+313
+00:15:01,342 --> 00:15:03,981
+So I was going to give you an
+exclusive date reveal somewhere
+
+314
+00:15:04,022 --> 00:15:04,605
+in november.
+
+315
+00:15:04,705 --> 00:15:05,226
+Sam Sethi: It's around.
+
+316
+00:15:05,226 --> 00:15:06,130
+Then We'll let you know.
+
+317
+00:15:06,613 --> 00:15:08,158
+Chloe Straw: On a Wednesday
+towards the end.
+
+318
+00:15:08,158 --> 00:15:10,043
+I should have briefed myself a
+bit better on that.
+
+319
+00:15:10,043 --> 00:15:10,706
+Apologies about that.
+
+320
+00:15:10,706 --> 00:15:11,876
+So we do that.
+
+321
+00:15:12,256 --> 00:15:14,000
+As you say, we do a lot of
+events.
+
+322
+00:15:14,000 --> 00:15:19,136
+So I would absolutely say
+please join Audio UK If you are
+
+323
+00:15:19,197 --> 00:15:21,701
+not sure if you're eligible to
+be a member.
+
+324
+00:15:21,701 --> 00:15:24,488
+We're broadening the membership
+more and more.
+
+325
+00:15:24,488 --> 00:15:29,428
+As I say, our key driver is
+very much about growing this
+
+326
+00:15:29,509 --> 00:15:33,139
+industry, about bringing more
+money into it for our businesses
+
+327
+00:15:33,139 --> 00:15:33,139
+.
+
+328
+00:15:33,139 --> 00:15:36,135
+We all do it for the love, but
+you need to earn the money to
+
+329
+00:15:36,176 --> 00:15:37,197
+keep going as well.
+
+330
+00:15:37,197 --> 00:15:41,888
+But we are primarily member
+funded and so the more people
+
+331
+00:15:41,927 --> 00:15:42,976
+that join, the merrier.
+
+332
+00:15:42,976 --> 00:15:47,182
+We have a join us button on our
+website and as part of that,
+
+333
+00:15:47,443 --> 00:15:49,692
+everything that I've spoken
+about, we are doing an
+
+334
+00:15:49,753 --> 00:15:52,880
+increasing amount of events
+because we find that members get
+
+335
+00:15:52,880 --> 00:15:55,105
+a huge amount of benefit from
+that.
+
+336
+00:15:55,748 --> 00:15:59,841
+So we recently ran an event with
+PACT, who are the TV and film
+
+337
+00:15:59,860 --> 00:16:04,869
+equivalent of us, which was a TV
+versus podcasting networking
+
+338
+00:16:04,908 --> 00:16:05,229
+event.
+
+339
+00:16:05,229 --> 00:16:08,860
+Obviously, as we all know,
+podcasting is not just audio,
+
+340
+00:16:08,961 --> 00:16:12,118
+it's every single different IP
+extension you could possibly
+
+341
+00:16:12,298 --> 00:16:12,801
+know about.
+
+342
+00:16:12,801 --> 00:16:15,734
+And what was really nice about
+that event was we brought PAT
+
+343
+00:16:15,754 --> 00:16:18,077
+members together with Audio UK
+members.
+
+344
+00:16:18,077 --> 00:16:19,780
+They were able to network.
+
+345
+00:16:19,780 --> 00:16:24,908
+We had a presentation from
+Karina at Buzz16 and from Tony
+
+346
+00:16:24,928 --> 00:16:29,241
+Pastor at Goalhanger and it was
+just a great time for, you know,
+
+347
+00:16:29,241 --> 00:16:31,835
+people might have a podcast
+idea but they don't know how to
+
+348
+00:16:31,894 --> 00:16:36,346
+exploit the TV IP extension, or
+people in TV might want to learn
+
+349
+00:16:36,346 --> 00:16:37,427
+more about podcasting.
+
+350
+00:16:37,427 --> 00:16:40,984
+So we're trying to do more and
+more of those events that grow
+
+351
+00:16:41,065 --> 00:16:45,557
+people's businesses and more of
+those events that grow people's
+
+352
+00:16:45,576 --> 00:16:46,739
+businesses, grow their
+opportunities.
+
+353
+00:16:46,759 --> 00:16:47,220
+I'm a huge collaborator.
+
+354
+00:16:47,220 --> 00:16:51,226
+We are relaunching our audio
+train platform this year, which
+
+355
+00:16:51,287 --> 00:16:55,400
+is very much about providing
+open access training to the
+
+356
+00:16:55,501 --> 00:16:58,948
+whole podcast, audio radio,
+audiobook industry.
+
+357
+00:16:58,948 --> 00:17:02,721
+It's in the early stages but
+will very much be around a kind
+
+358
+00:17:02,763 --> 00:17:06,676
+of series of training videos
+from industry experts.
+
+359
+00:17:06,676 --> 00:17:10,306
+So if you want to know how to
+story edit, you want to know how
+
+360
+00:17:10,306 --> 00:17:12,863
+to monetize your podcast, you
+want to know how to market your
+
+361
+00:17:12,903 --> 00:17:15,375
+podcast, you want to know about
+audio drama, there should be a
+
+362
+00:17:15,394 --> 00:17:16,537
+video for everything.
+
+363
+00:17:16,537 --> 00:17:21,507
+So I'm very excited about that
+and we also are generally at
+
+364
+00:17:21,887 --> 00:17:24,242
+most of the events we get around
+quite a lot.
+
+365
+00:17:24,242 --> 00:17:28,942
+So the uni pod fest is coming
+up on the 4th of april see you
+
+366
+00:17:29,423 --> 00:17:30,046
+yeah, great.
+
+367
+00:17:30,226 --> 00:17:33,395
+And bernard, uh, ashton pong,
+who is the vice chair and
+
+368
+00:17:33,476 --> 00:17:36,723
+obviously founder of unedited,
+he and I are doing a workshop
+
+369
+00:17:36,903 --> 00:17:39,416
+and so, yeah, we'll see you
+there and I'm really excited
+
+370
+00:17:39,577 --> 00:17:41,141
+about the podcast show.
+
+371
+00:17:41,141 --> 00:17:44,066
+Um, I do love the podcast show.
+
+372
+00:17:44,066 --> 00:17:47,699
+It's an opportunity to see all
+your work, friends, and it's
+
+373
+00:17:47,739 --> 00:17:49,884
+increasingly international,
+which is important for us.
+
+374
+00:17:49,884 --> 00:17:53,778
+So we've announced our first
+panel there, which is called
+
+375
+00:17:53,798 --> 00:17:58,648
+2025 to 2035 predictions for the
+future of podcasting.
+
+376
+00:17:59,315 --> 00:18:00,661
+Sam Sethi: Seat one, row one,
+I'll be there.
+
+377
+00:18:00,934 --> 00:18:03,241
+Chloe Straw: I know I mean it's
+a little bit tongue inin-cheek,
+
+378
+00:18:03,343 --> 00:18:04,385
+but I'm looking forward to it.
+
+379
+00:18:04,795 --> 00:18:05,678
+Sam Sethi: Mystic Chloe.
+
+380
+00:18:05,678 --> 00:18:06,982
+That's the new title.
+
+381
+00:18:07,474 --> 00:18:09,601
+Chloe Straw: I want the audience
+to put their predictions in,
+
+382
+00:18:09,981 --> 00:18:12,696
+but I'm chairing that and then
+there's going to be Megan
+
+383
+00:18:12,717 --> 00:18:17,747
+Bradshaw from Amazon Music,
+Tiffany Ashtay from Acast and
+
+384
+00:18:17,906 --> 00:18:20,798
+Jessica Cordova Kramer from
+Lemonada Media.
+
+385
+00:18:20,798 --> 00:18:23,484
+So I think incredible amount of
+knowledge there.
+
+386
+00:18:23,484 --> 00:18:26,617
+And we've already made the joke
+that we're going to have a
+
+387
+00:18:26,659 --> 00:18:30,207
+swear jar if anyone says video,
+because obviously there's so
+
+388
+00:18:30,315 --> 00:18:34,203
+much out there, like every time
+on LinkedIn, I'm so happy to
+
+389
+00:18:34,263 --> 00:18:37,479
+read about it, but it's like is
+video the future of podcasting?
+
+390
+00:18:37,479 --> 00:18:40,105
+And we think we know that video
+has got a part in it now.
+
+391
+00:18:40,105 --> 00:18:44,444
+So our promise to you on that
+panel is, if we say video, we
+
+392
+00:18:44,486 --> 00:18:46,579
+have to put a pound in the jar.
+
+393
+00:18:46,701 --> 00:18:48,346
+Sam Sethi: I tell you, the
+drinks that evening are going to
+
+394
+00:18:48,346 --> 00:18:49,330
+be amazing.
+
+395
+00:18:49,792 --> 00:18:52,241
+Chloe Straw: And we've also got
+a couple more that I'm really
+
+396
+00:18:52,342 --> 00:18:55,953
+excited about, but I can't
+announce yet, so hopefully they
+
+397
+00:18:55,973 --> 00:18:58,602
+should come and yeah, all the
+other things.
+
+398
+00:18:58,602 --> 00:19:02,914
+But, as I say, we're real
+focused on pushing really hard
+
+399
+00:19:03,035 --> 00:19:06,837
+to grow this industry that we
+love, whether that's through
+
+400
+00:19:07,220 --> 00:19:10,124
+bringing more money in from
+advertising, through getting a
+
+401
+00:19:10,163 --> 00:19:12,638
+seat on the Creative Industries
+Council, we're just sort of
+
+402
+00:19:13,140 --> 00:19:14,826
+hammering away at the moment.
+
+403
+00:19:15,414 --> 00:19:17,522
+Sam Sethi: Hopefully, more
+people will hear this and join.
+
+404
+00:19:17,522 --> 00:19:21,592
+More people will also ping you
+to come along to your event.
+
+405
+00:19:21,592 --> 00:19:25,996
+Yes, and we will all see you,
+hopefully at the London Podcast
+
+406
+00:19:26,016 --> 00:19:26,196
+Show.
+
+407
+00:19:26,196 --> 00:19:27,862
+Chloe Straw, thank you so much.
+
+408
+00:19:28,624 --> 00:19:31,157
+Announcer : Thanks for having me
+Get updated every day.
+
+409
+00:19:31,157 --> 00:19:34,826
+Subscribe to our newsletter at
+podnewsnet.
+
+410
+00:19:35,527 --> 00:19:38,319
+Chloe Straw: Tell your friends
+and grow the show and support us
+
+411
+00:19:38,319 --> 00:19:40,065
+and support us, the Pod News.
+
+412
+00:19:40,164 --> 00:19:42,298
+Announcer : Weekly Review will
+return next week.
+
+413
+00:19:42,298 --> 00:19:43,442
+Keep listening.

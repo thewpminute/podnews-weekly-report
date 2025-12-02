@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Trends - Podnews Weekly Report 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #a855f7 100%);
+        }
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            padding: 1.5rem;
+        }
+        @media (max-width: 640px) {
+            .card { padding: 1rem; }
+        }
+        .legend-item {
+            cursor: pointer;
+            transition: all 0.2s ease;
+            user-select: none;
+        }
+        .legend-item:hover {
+            transform: scale(1.02);
+        }
+        .legend-item.disabled {
+            opacity: 0.4;
+        }
+        .legend-item.disabled .legend-color {
+            background-color: #d1d5db !important;
+        }
+        .tab-btn {
+            transition: all 0.2s ease;
+        }
+        .tab-btn.active {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            box-shadow: 0 4px 6px -1px rgb(79 70 229 / 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute inset-0" style="background: url(&quot;data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E&quot;);"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10 relative z-10">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+                <a href="index.html">
+                    <img src="https://storage.buzzsprout.com/h0w7hpcbjj7237mrrbhi6dshp83v?.jpg"
+                         alt="Podnews Weekly"
+                         class="w-20 h-20 md:w-24 md:h-24 rounded-2xl shadow-2xl flex-shrink-0 ring-4 ring-white/20 hover:ring-white/40 transition-all">
+                </a>
+                <div class="space-y-2">
+                    <nav class="flex items-center justify-center sm:justify-start gap-2 text-sm">
+                        <a href="index.html" class="text-white/80 hover:text-white transition-colors font-medium">Dashboard</a>
+                        <svg class="w-4 h-4 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                        <span class="text-white font-semibold">Weekly Trends</span>
+                    </nav>
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight">
+                        Weekly Trends
+                    </h1>
+                    <p class="text-base md:text-lg text-purple-100 font-medium">An AI Research Experiment Presented by <a href="https://thepodcastsetup.com" target="_blank" rel="noopener noreferrer" class="text-white hover:text-purple-100 underline underline-offset-2 transition-colors">The Podcast Setup</a> <span class="text-purple-300">|</span> Listen to <a href="https://weekly.podnews.net" target="_blank" rel="noopener noreferrer" class="text-white hover:text-purple-100 underline underline-offset-2 transition-colors">Podnews Weekly</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative bottom wave -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="w-full h-8 md:h-12">
+                <path d="M0 60V20C240 50 480 0 720 20C960 40 1200 10 1440 30V60H0Z" fill="#f9fafb"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Category Tabs -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-4 relative z-10">
+        <div class="bg-white rounded-xl shadow-lg p-2 inline-flex gap-2 flex-wrap">
+            <button onclick="switchCategory('hosting')" id="tab-hosting" class="tab-btn px-4 py-2 rounded-lg font-medium text-sm active">
+                Podcast Hosting
+            </button>
+            <button onclick="switchCategory('apps')" id="tab-apps" class="tab-btn px-4 py-2 rounded-lg font-medium text-sm text-gray-600 hover:bg-gray-100">
+                Podcast Apps
+            </button>
+            <button onclick="switchCategory('brands')" id="tab-brands" class="tab-btn px-4 py-2 rounded-lg font-medium text-sm text-gray-600 hover:bg-gray-100">
+                Brands & Platforms
+            </button>
+            <button onclick="switchCategory('people')" id="tab-people" class="tab-btn px-4 py-2 rounded-lg font-medium text-sm text-gray-600 hover:bg-gray-100">
+                People
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="card">
+            <div class="flex flex-col lg:flex-row gap-6">
+                <!-- Chart Area -->
+                <div class="flex-1">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 id="chart-title" class="text-xl font-bold text-gray-800">Podcast Hosting Trends</h2>
+                        <div class="flex items-center gap-4">
+                            <div class="text-sm text-gray-500" id="date-range"></div>
+                            <button onclick="showEmbedCode()" class="flex items-center gap-1 text-sm text-gray-500 hover:text-purple-600 transition-colors" title="Get embed code">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                                </svg>
+                                <span class="hidden sm:inline">Embed</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="h-[400px] sm:h-[500px]">
+                        <canvas id="trendsChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Legend Panel -->
+                <div class="lg:w-64 flex-shrink-0">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="font-semibold text-gray-700">Toggle Visibility</h3>
+                        <div class="flex gap-2">
+                            <button onclick="showAll()" class="text-xs px-2 py-1 bg-purple-100 text-purple-700 rounded hover:bg-purple-200 transition-colors">
+                                All
+                            </button>
+                            <button onclick="hideAll()" class="text-xs px-2 py-1 bg-gray-100 text-gray-600 rounded hover:bg-gray-200 transition-colors">
+                                None
+                            </button>
+                        </div>
+                    </div>
+                    <div id="legend-container" class="space-y-2 max-h-[450px] overflow-y-auto pr-2">
+                        <!-- Legend items will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Card -->
+        <div class="mt-6 bg-purple-50 border border-purple-100 rounded-xl p-4">
+            <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="font-medium text-purple-900">How to use this chart</h4>
+                    <p class="text-sm text-purple-700 mt-1">
+                        Click on any entity in the legend to toggle its visibility. Use the category tabs above to switch between
+                        Hosting, Apps, Brands, and People trends. Each data point represents the total mentions for that week across all episodes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <img src="https://storage.buzzsprout.com/h0w7hpcbjj7237mrrbhi6dshp83v?.jpg"
+                         alt="Podnews Weekly"
+                         class="w-10 h-10 rounded-lg">
+                    <div>
+                        <p class="text-white font-medium">Podnews Weekly Report 2025</p>
+                        <p class="text-sm">An AI Research Experiment by <a href="https://thepodcastsetup.com" target="_blank" rel="noopener" class="text-purple-400 hover:text-purple-300">The Podcast Setup</a></p>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-sm">
+                    <div class="flex items-center gap-6">
+                        <a href="index.html" class="hover:text-white transition-colors">Dashboard</a>
+                        <a href="about.html" class="hover:text-white transition-colors">About</a>
+                        <a href="https://weekly.podnews.net" target="_blank" rel="noopener" class="hover:text-white transition-colors">Listen to Podnews Weekly</a>
+                    </div>
+                    <span class="text-gray-500 text-xs">Not affiliated with Podnews Weekly, James Cridland, or Sam Sethi</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let reportData = null;
+        let currentChart = null;
+        let currentCategory = 'hosting';
+        let visibleEntities = new Set();
+
+        // Extended color palette for up to 15 entities
+        const colorPalette = [
+            'rgb(139, 92, 246)',   // purple
+            'rgb(59, 130, 246)',   // blue
+            'rgb(34, 197, 94)',    // green
+            'rgb(239, 68, 68)',    // red
+            'rgb(249, 115, 22)',   // orange
+            'rgb(236, 72, 153)',   // pink
+            'rgb(20, 184, 166)',   // teal
+            'rgb(234, 179, 8)',    // yellow
+            'rgb(99, 102, 241)',   // indigo
+            'rgb(168, 85, 247)',   // violet
+            'rgb(14, 165, 233)',   // sky
+            'rgb(244, 63, 94)',    // rose
+            'rgb(132, 204, 22)',   // lime
+            'rgb(6, 182, 212)',    // cyan
+            'rgb(245, 158, 11)'    // amber
+        ];
+
+        const categoryTitles = {
+            'hosting': 'Podcast Hosting Trends',
+            'apps': 'Podcast Apps Trends',
+            'brands': 'Brands & Platforms Trends',
+            'people': 'People Mentioned Trends'
+        };
+
+        async function loadData() {
+            try {
+                const response = await fetch('podnews_2025_report.json');
+                reportData = await response.json();
+
+                // Check URL params for initial category
+                const urlParams = new URLSearchParams(window.location.search);
+                const category = urlParams.get('category');
+                if (category && ['hosting', 'apps', 'brands', 'people'].includes(category)) {
+                    currentCategory = category;
+                }
+
+                initializeChart();
+            } catch (error) {
+                console.error('Error loading data:', error);
+                document.querySelector('main').innerHTML = `
+                    <div class="card text-center py-12">
+                        <p class="text-red-600">Error loading report data. Make sure podnews_2025_report.json exists.</p>
+                    </div>
+                `;
+            }
+        }
+
+        function initializeChart() {
+            if (!reportData.weekly_entity_trends) {
+                document.querySelector('main').innerHTML = `
+                    <div class="card text-center py-12">
+                        <p class="text-gray-600">Weekly trend data not available. Please run the analysis script to generate trend data.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            // Update tab state
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+                btn.classList.add('text-gray-600', 'hover:bg-gray-100');
+            });
+            const activeTab = document.getElementById(`tab-${currentCategory}`);
+            activeTab.classList.add('active');
+            activeTab.classList.remove('text-gray-600', 'hover:bg-gray-100');
+
+            renderChart();
+        }
+
+        function switchCategory(category) {
+            currentCategory = category;
+
+            // Update URL without reload
+            const url = new URL(window.location);
+            url.searchParams.set('category', category);
+            window.history.pushState({}, '', url);
+
+            initializeChart();
+        }
+
+        function renderChart() {
+            const trends = reportData.weekly_entity_trends;
+            const categoryData = trends[currentCategory];
+            const topEntities = trends.top_entities[currentCategory];
+
+            // Update title
+            document.getElementById('chart-title').textContent = categoryTitles[currentCategory];
+
+            // Get all weeks and sort them
+            const allWeeks = new Set();
+            Object.keys(categoryData).forEach(week => allWeeks.add(week));
+            const weeks = Array.from(allWeeks).sort();
+
+            // Update date range display
+            if (weeks.length > 0) {
+                document.getElementById('date-range').textContent = `${weeks[0]} to ${weeks[weeks.length - 1]}`;
+            }
+
+            // Initialize visible entities (all visible by default)
+            visibleEntities = new Set(topEntities);
+
+            // Create labels from week strings (format: YYYY-WXX)
+            const labels = weeks.map(w => {
+                const parts = w.split('-W');
+                if (parts.length === 2) {
+                    const year = parts[0];
+                    const week = parts[1];
+                    return `W${week}`;
+                }
+                return w;
+            });
+
+            // Create datasets
+            const datasets = topEntities.map((entity, index) => {
+                const data = weeks.map(week => {
+                    return categoryData[week]?.[entity] || 0;
+                });
+
+                return {
+                    label: entity,
+                    data: data,
+                    borderColor: colorPalette[index % colorPalette.length],
+                    backgroundColor: colorPalette[index % colorPalette.length].replace('rgb', 'rgba').replace(')', ', 0.1)'),
+                    borderWidth: 2,
+                    fill: false,
+                    tension: 0.3,
+                    pointRadius: 3,
+                    pointHoverRadius: 6,
+                    hidden: false
+                };
+            });
+
+            // Destroy existing chart if any
+            if (currentChart) {
+                currentChart.destroy();
+            }
+
+            // Create new chart
+            const ctx = document.getElementById('trendsChart').getContext('2d');
+            currentChart = new Chart(ctx, {
+                type: 'line',
+                data: { labels, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false
+                    },
+                    plugins: {
+                        legend: {
+                            display: false // We use custom legend
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: (items) => {
+                                    if (items.length > 0) {
+                                        const weekIndex = items[0].dataIndex;
+                                        return weeks[weekIndex];
+                                    }
+                                    return '';
+                                },
+                                label: (ctx) => `${ctx.dataset.label}: ${ctx.raw} mentions`
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Mentions'
+                            }
+                        },
+                        x: {
+                            title: {
+                                display: true,
+                                text: 'Week'
+                            }
+                        }
+                    }
+                }
+            });
+
+            // Render custom legend
+            renderLegend(topEntities);
+        }
+
+        function renderLegend(entities) {
+            const container = document.getElementById('legend-container');
+            container.innerHTML = entities.map((entity, index) => {
+                const color = colorPalette[index % colorPalette.length];
+                const isVisible = visibleEntities.has(entity);
+                return `
+                    <div class="legend-item flex items-center gap-2 p-2 rounded-lg hover:bg-gray-50 ${isVisible ? '' : 'disabled'}"
+                         onclick="toggleEntity('${entity.replace(/'/g, "\\'")}', ${index})">
+                        <div class="legend-color w-4 h-4 rounded flex-shrink-0" style="background-color: ${color}"></div>
+                        <span class="text-sm text-gray-700 truncate">${entity}</span>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleEntity(entity, index) {
+            if (visibleEntities.has(entity)) {
+                visibleEntities.delete(entity);
+                currentChart.setDatasetVisibility(index, false);
+            } else {
+                visibleEntities.add(entity);
+                currentChart.setDatasetVisibility(index, true);
+            }
+            currentChart.update();
+
+            // Update legend styling
+            const legendItems = document.querySelectorAll('.legend-item');
+            legendItems[index].classList.toggle('disabled');
+        }
+
+        function showAll() {
+            const trends = reportData.weekly_entity_trends;
+            const topEntities = trends.top_entities[currentCategory];
+
+            topEntities.forEach((entity, index) => {
+                visibleEntities.add(entity);
+                currentChart.setDatasetVisibility(index, true);
+            });
+            currentChart.update();
+
+            document.querySelectorAll('.legend-item').forEach(item => {
+                item.classList.remove('disabled');
+            });
+        }
+
+        function hideAll() {
+            const trends = reportData.weekly_entity_trends;
+            const topEntities = trends.top_entities[currentCategory];
+
+            topEntities.forEach((entity, index) => {
+                visibleEntities.delete(entity);
+                currentChart.setDatasetVisibility(index, false);
+            });
+            currentChart.update();
+
+            document.querySelectorAll('.legend-item').forEach(item => {
+                item.classList.add('disabled');
+            });
+        }
+
+        // Handle browser back/forward
+        window.addEventListener('popstate', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const category = urlParams.get('category') || 'hosting';
+            if (category !== currentCategory) {
+                currentCategory = category;
+                initializeChart();
+            }
+        });
+
+        // Embed code functionality
+        function getEmbedCode(chartType, height) {
+            const baseUrl = window.location.href.replace(/\/[^\/]*$/, '');
+            const embedUrl = `${baseUrl}/embed.html?chart=${chartType}`;
+            return `<iframe src="${embedUrl}" width="100%" height="${height}" frameborder="0" style="border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);"></iframe>`;
+        }
+
+        function updateEmbedCode() {
+            const chartType = currentCategory + '-trends';
+            const heightInput = document.getElementById('embed-height');
+            const height = Math.max(200, Math.min(1200, parseInt(heightInput.value) || 600));
+            const code = getEmbedCode(chartType, height);
+            document.getElementById('embed-code').value = code;
+        }
+
+        function showEmbedCode() {
+            const chartType = currentCategory + '-trends';
+
+            // Create modal
+            const modal = document.createElement('div');
+            modal.id = 'embed-modal';
+            modal.className = 'fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4';
+            modal.innerHTML = `
+                <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-auto shadow-2xl">
+                    <div class="p-6 border-b border-gray-100">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-xl font-bold text-gray-800">Embed ${categoryTitles[currentCategory]} Chart</h3>
+                            <button onclick="closeEmbedModal()" class="text-gray-400 hover:text-gray-600 transition-colors">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Height (pixels)</label>
+                            <input type="number" id="embed-height" value="600" min="200" max="1200" step="50"
+                                class="w-32 px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-purple-500"
+                                onchange="updateEmbedCode()" oninput="updateEmbedCode()">
+                            <span class="text-xs text-gray-400 ml-2">Min: 200, Max: 1200</span>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Iframe Embed Code</label>
+                            <div class="relative">
+                                <textarea id="embed-code" readonly
+                                    class="w-full h-24 p-3 bg-gray-50 border border-gray-200 rounded-lg font-mono text-sm text-gray-700 resize-none focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+                                <button onclick="copyEmbedCode()"
+                                    class="absolute top-2 right-2 px-3 py-1.5 bg-purple-600 text-white text-xs font-medium rounded-lg hover:bg-purple-700 transition-colors flex items-center gap-1">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                                    </svg>
+                                    <span id="copy-btn-text">Copy</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="bg-purple-50 rounded-xl p-4">
+                            <h4 class="font-medium text-purple-800 mb-2">Preview</h4>
+                            <div class="bg-white rounded-lg overflow-hidden border border-purple-100">
+                                <iframe src="embed.html?chart=${chartType}" width="100%" height="200" frameborder="0"></iframe>
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-500 space-y-1">
+                            <p><strong>Width:</strong> 100% (responsive)</p>
+                            <p>The embed includes attribution to Podnews Weekly and a link to the full report.</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.body.appendChild(modal);
+            updateEmbedCode();
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeEmbedModal();
+            });
+        }
+
+        function closeEmbedModal() {
+            const modal = document.getElementById('embed-modal');
+            if (modal) modal.remove();
+        }
+
+        function copyEmbedCode() {
+            const textarea = document.getElementById('embed-code');
+            textarea.select();
+            document.execCommand('copy');
+
+            const btnText = document.getElementById('copy-btn-text');
+            btnText.textContent = 'Copied!';
+            setTimeout(() => {
+                btnText.textContent = 'Copy';
+            }, 2000);
+        }
+
+        // Initialize
+        loadData();
+    </script>
+</body>
+</html>

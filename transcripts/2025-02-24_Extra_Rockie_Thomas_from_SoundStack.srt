@@ -1,0 +1,3322 @@
+  1
+00:00:01,040 --> 00:00:04,548
+Speaker 1: The Pod News Weekly
+Review with Buzzsprout.
+
+2
+00:00:04,548 --> 00:00:07,873
+Start podcasting, keep
+podcasting.
+
+3
+00:00:09,560 --> 00:00:11,909
+Speaker 2: We've got a power
+supporter joining us.
+
+4
+00:00:11,909 --> 00:00:13,194
+Her name's Rocky Thomas.
+
+5
+00:00:13,194 --> 00:00:16,705
+She is the Chief Strategy
+Officer over at Soundstack.
+
+6
+00:00:16,705 --> 00:00:17,969
+Rocky hello, how are you?
+
+7
+00:00:18,620 --> 00:00:19,320
+Speaker 3: I'm doing well.
+
+8
+00:00:19,320 --> 00:00:20,560
+I'm very excited to be here.
+
+9
+00:00:20,560 --> 00:00:22,042
+I'm a big fan of what you guys
+do, so thank you for having me
+
+10
+00:00:22,062 --> 00:00:22,262
+to be here.
+
+11
+00:00:22,262 --> 00:00:24,083
+I'm a big fan of what you guys
+do, so thank you for having me.
+
+12
+00:00:24,783 --> 00:00:25,463
+Speaker 2: Oh, it's a pleasure.
+
+13
+00:00:25,463 --> 00:00:27,865
+Thank you Now, rocky.
+
+14
+00:00:27,865 --> 00:00:31,467
+I want to start off with a few
+basic questions.
+
+15
+00:00:31,467 --> 00:00:34,549
+Okay, so, who or what is
+Soundstack?
+
+16
+00:00:34,549 --> 00:00:35,411
+Let's start there.
+
+17
+00:00:35,890 --> 00:00:36,871
+Speaker 3: Yeah, absolutely so.
+
+18
+00:00:36,871 --> 00:00:40,393
+Soundstack is what we call a
+full stack audio and service
+
+19
+00:00:40,414 --> 00:00:40,853
+provider.
+
+20
+00:00:40,853 --> 00:00:45,716
+We really focus on everything
+from linear streaming to podcast
+
+21
+00:00:45,716 --> 00:00:46,158
+creators.
+
+22
+00:00:46,158 --> 00:00:53,463
+We provide hosting, analytics,
+ad tech, distribution.
+
+23
+00:00:53,463 --> 00:00:54,627
+We even have our own content
+management solution for
+
+24
+00:00:54,646 --> 00:00:54,866
+podcasters.
+
+25
+00:00:54,866 --> 00:00:57,896
+We love all audio, so we do
+everything from end to end spec.
+
+26
+00:00:58,060 --> 00:01:00,008
+Speaker 2: So how long have you
+been with Soundstack?
+
+27
+00:01:01,040 --> 00:01:03,826
+Speaker 3: So I started out with
+Soundstack in 2018.
+
+28
+00:01:03,826 --> 00:01:07,579
+Prior to that, I was one of the
+first employees at AdsWiz, and
+
+29
+00:01:07,620 --> 00:01:12,052
+then I've been in this industry
+streaming since 1998.
+
+30
+00:01:12,052 --> 00:01:14,888
+And I always like to joke I was
+10 when I started doing this
+
+31
+00:01:17,165 --> 00:01:20,695
+and actually my first I guess my
+experience with streaming was
+
+32
+00:01:20,715 --> 00:01:23,484
+streaming some local radio
+stations on Mark Cuban's company
+
+33
+00:01:23,484 --> 00:01:24,087
+back in the day.
+
+34
+00:01:24,087 --> 00:01:32,704
+Oh yeah, broadcastcom made me
+learn how to hate the real media
+
+35
+00:01:32,704 --> 00:01:32,986
+server, kodak.
+
+36
+00:01:32,986 --> 00:01:34,111
+And then, through my entire
+career, I started doing ad
+
+37
+00:01:34,131 --> 00:01:36,138
+insertion client side in 2000
+with a company called Silicon
+
+38
+00:01:36,159 --> 00:01:40,451
+Valley and really have been in
+the tech side of the audio
+
+39
+00:01:40,471 --> 00:01:43,882
+business, did a stint in TV for
+four years during the recession,
+
+40
+00:01:43,882 --> 00:01:47,243
+realized I'm not quite pretty
+enough or speak slow enough for
+
+41
+00:01:47,284 --> 00:01:49,689
+that industry, so I came back
+over to audio.
+
+42
+00:01:50,171 --> 00:01:52,164
+So it's been a great career.
+
+43
+00:01:52,164 --> 00:01:57,438
+What I love about digital audio
+is I have a music degree and it
+
+44
+00:01:57,438 --> 00:01:58,902
+just really speaks to me.
+
+45
+00:01:58,902 --> 00:02:02,709
+So it's great when one of your
+passions is also a career for
+
+46
+00:02:02,750 --> 00:02:05,091
+you, and I love how much it
+changes.
+
+47
+00:02:05,091 --> 00:02:08,006
+I know it drives a lot of
+people crazy, but it is
+
+48
+00:02:08,067 --> 00:02:10,051
+constantly iterating, which
+makes it really exciting.
+
+49
+00:02:11,379 --> 00:02:14,888
+Speaker 2: Now you mentioned
+AdWords, but you also worked
+
+50
+00:02:14,948 --> 00:02:17,013
+with the IAB in the early days
+as well.
+
+51
+00:02:17,013 --> 00:02:17,841
+What were you doing there?
+
+52
+00:02:18,383 --> 00:02:19,786
+Speaker 3: So that's kind of a
+funny story.
+
+53
+00:02:19,786 --> 00:02:23,082
+So I started out with the audio
+committees and really trying.
+
+54
+00:02:23,082 --> 00:02:25,454
+I'm a big fan of creating
+standards in the industry
+
+55
+00:02:25,514 --> 00:02:27,623
+because I think when we all
+speak the same language and
+
+56
+00:02:27,663 --> 00:02:31,399
+nomenclature it just makes it a
+lot easier for people to buy,
+
+57
+00:02:31,479 --> 00:02:33,366
+people to understand what's
+going on and how we could really
+
+58
+00:02:33,366 --> 00:02:34,370
+develop this industry.
+
+59
+00:02:34,370 --> 00:02:38,729
+And so it was funny because
+Sarah Van Mosel and I decided to
+
+60
+00:02:38,729 --> 00:02:41,865
+approach the IEB to start
+podcasting committees and kind
+
+61
+00:02:41,905 --> 00:02:43,751
+of branch off a little bit from
+the audio side.
+
+62
+00:02:43,751 --> 00:02:50,004
+And so she took the business
+side and she's like you're geeky
+
+63
+00:02:50,004 --> 00:02:50,466
+, go take the tech labs.
+
+64
+00:02:50,466 --> 00:02:51,248
+And I'm like oh, this will be
+great.
+
+65
+00:02:51,248 --> 00:02:53,798
+After two years of a lot of
+great discussion between a lot
+
+66
+00:02:53,818 --> 00:02:56,585
+of the people who are still in
+there, we finally came to a
+
+67
+00:02:56,604 --> 00:02:58,468
+consensus of our first standard.
+
+68
+00:02:58,468 --> 00:03:02,485
+And wow, it was tough Because
+it wasn't that anybody was
+
+69
+00:03:02,544 --> 00:03:03,929
+really doing anything wrong.
+
+70
+00:03:03,929 --> 00:03:06,888
+It's that we all were just
+measuring like uniques and
+
+71
+00:03:06,968 --> 00:03:09,500
+everything just slightly
+different, which made it really
+
+72
+00:03:09,599 --> 00:03:11,751
+hard and everyone had a really
+good reason of why they were
+
+73
+00:03:11,770 --> 00:03:12,394
+doing it this way.
+
+74
+00:03:12,394 --> 00:03:17,294
+So we launched out our first
+standard and honestly I thought
+
+75
+00:03:17,314 --> 00:03:19,301
+for sure it was going to be like
+a short-term deal because we
+
+76
+00:03:19,342 --> 00:03:22,050
+started seeing dynamic ad
+insertion kind of really start
+
+77
+00:03:22,069 --> 00:03:24,764
+coming to the forefront, and the
+major reason we are having
+
+78
+00:03:24,805 --> 00:03:27,991
+those download measurement
+standards at the IEB Tech Labs
+
+79
+00:03:28,050 --> 00:03:30,925
+is so we can count ads that are
+embedded within the download.
+
+80
+00:03:30,925 --> 00:03:33,275
+So I just thought it was going
+to be a short-term issue.
+
+81
+00:03:33,918 --> 00:03:35,102
+Fast forward about 10 years.
+
+82
+00:03:35,102 --> 00:03:40,118
+We are still talking about it,
+and I think that there's a lot
+
+83
+00:03:40,139 --> 00:03:41,985
+of challenges with an audio.
+
+84
+00:03:41,985 --> 00:03:44,955
+One is that it's pretty
+independent.
+
+85
+00:03:44,955 --> 00:03:48,044
+Still, even on the streaming
+side, we have a lot of different
+
+86
+00:03:48,044 --> 00:03:52,413
+ways to approach problems, from
+a coding to open and closed
+
+87
+00:03:52,453 --> 00:03:56,406
+gardens, and then also, I think,
+the other challenges,
+
+88
+00:03:57,167 --> 00:04:00,860
+everything from content taxonomy
+like are we all going to just
+
+89
+00:04:00,920 --> 00:04:01,882
+use Apple forever?
+
+90
+00:04:01,882 --> 00:04:04,225
+How are we going to be able to
+define this?
+
+91
+00:04:04,225 --> 00:04:08,853
+I mean, there are so many
+inherent kind of challenges that
+
+92
+00:04:08,853 --> 00:04:10,716
+IAB are trying to overcome.
+
+93
+00:04:10,716 --> 00:04:13,907
+Then you add layers of
+programmatic, and that makes it
+
+94
+00:04:14,068 --> 00:04:15,512
+even a little bit more
+challenging.
+
+95
+00:04:15,512 --> 00:04:19,031
+What is interesting, though, is
+that we're seeing that we have
+
+96
+00:04:19,291 --> 00:04:25,009
+a really we're very similar to
+CTV, which at first I kind of
+
+97
+00:04:25,069 --> 00:04:27,865
+bristled against because I'm
+like I don't want to be like CTV
+
+98
+00:04:27,865 --> 00:04:30,867
+, but the nice thing is that
+when you have similarities with
+
+99
+00:04:30,927 --> 00:04:33,262
+a very large part of the
+industry, it does make it easier
+
+100
+00:04:33,262 --> 00:04:35,490
+for buyers to understand the
+nomenclature that we're talking
+
+101
+00:04:35,529 --> 00:04:38,769
+about, so their challenges are
+sometimes ours, which is not bad
+
+102
+00:04:38,769 --> 00:04:38,769
+.
+
+103
+00:04:40,079 --> 00:04:43,689
+Speaker 2: Now that's one thing
+that you and James, when you
+
+104
+00:04:43,709 --> 00:04:46,983
+were in Venice, were talking
+about was the problem with the
+
+105
+00:04:47,043 --> 00:04:52,894
+way that podcasting and buying
+of media is probably talking
+
+106
+00:04:52,954 --> 00:04:53,495
+Swahili.
+
+107
+00:04:53,495 --> 00:04:55,319
+The two parts are not talking
+right.
+
+108
+00:04:55,319 --> 00:05:01,153
+So what do we need to do in
+podcasting to make media buying
+
+109
+00:05:01,312 --> 00:05:01,533
+easier?
+
+110
+00:05:01,533 --> 00:05:05,216
+Because Tom Webster recently
+said that you know, or it was
+
+111
+00:05:05,237 --> 00:05:09,392
+the media leader that said that
+podcasts have a $74 billion
+
+112
+00:05:09,574 --> 00:05:13,225
+opportunity in advertising, but
+we're only getting about 0.2% of
+
+113
+00:05:13,225 --> 00:05:17,898
+all ad spend, although we are
+seeing the growth rapidly of
+
+114
+00:05:18,059 --> 00:05:20,644
+more and more people coming into
+the podcasting space as
+
+115
+00:05:20,704 --> 00:05:21,144
+listeners.
+
+116
+00:05:21,144 --> 00:05:25,211
+So we've got more listeners,
+we've got more engagement, and
+
+117
+00:05:25,372 --> 00:05:30,086
+yet we are still getting a micro
+, micro amount of the
+
+118
+00:05:30,869 --> 00:05:31,670
+advertising spend.
+
+119
+00:05:31,670 --> 00:05:33,293
+What can we do to change, rocky
+?
+
+120
+00:05:33,920 --> 00:05:35,884
+Speaker 3: You're right, it's so
+shocking I like to say.
+
+121
+00:05:35,884 --> 00:05:39,221
+You know, podcasting is the
+most popular and one of the most
+
+122
+00:05:39,221 --> 00:05:43,670
+consumed, underbought modern
+medias I've ever run across and
+
+123
+00:05:43,709 --> 00:05:44,672
+it's really frustrating.
+
+124
+00:05:44,672 --> 00:05:45,920
+And I said that in Venice.
+
+125
+00:05:45,920 --> 00:05:49,730
+I'm like it's just it's too
+hard to buy, and some people
+
+126
+00:05:49,769 --> 00:05:51,019
+took a little bit of bristle to
+that.
+
+127
+00:05:51,019 --> 00:05:53,026
+I'm like, well, let me rephrase
+it, it's too hard to buy at
+
+128
+00:05:53,067 --> 00:05:54,149
+scale for large brands.
+
+129
+00:05:54,149 --> 00:05:57,071
+And I think one of the
+challenges is what we're just
+
+130
+00:05:57,110 --> 00:05:59,762
+talking about is consistent
+measurement across the side.
+
+131
+00:05:59,822 --> 00:06:02,971
+So today we're getting bought,
+basically because you know we're
+
+132
+00:06:02,971 --> 00:06:04,495
+getting bought basically
+because we're getting the extra
+
+133
+00:06:04,574 --> 00:06:09,286
+10% buys that are happening at
+the buy level and we're not
+
+134
+00:06:09,427 --> 00:06:12,072
+actually part of what we call
+sales planning right now.
+
+135
+00:06:12,072 --> 00:06:16,750
+And that's just not podcasting,
+that's actually digital audio
+
+136
+00:06:16,810 --> 00:06:19,764
+as well if you look at it from a
+streaming standpoint, and we're
+
+137
+00:06:19,764 --> 00:06:23,252
+never going to get more than
+our 5% or 10% afterthought until
+
+138
+00:06:23,252 --> 00:06:26,985
+we are actually part of the
+media plant's initial planning
+
+139
+00:06:27,024 --> 00:06:29,317
+time, when they're looking at
+their year-long strategy.
+
+140
+00:06:29,317 --> 00:06:32,285
+We're talking millions upon
+millions of dollars and right
+
+141
+00:06:32,365 --> 00:06:36,362
+now, what we're focused on and
+we are working with partnerships
+
+142
+00:06:36,362 --> 00:06:38,848
+which will probably be coming
+out in the next couple months of
+
+143
+00:06:38,848 --> 00:06:42,526
+how to get a measurement into
+those platforms so then those
+
+144
+00:06:42,565 --> 00:06:46,161
+buyers can actually identify all
+right, how many like old school
+
+145
+00:06:46,161 --> 00:06:48,810
+stuff, like gross rating points
+, which some of them still use.
+
+146
+00:06:48,810 --> 00:06:52,586
+You know how, if I have 10 GRPs
+in New York, how can I bring
+
+147
+00:06:52,627 --> 00:06:55,401
+podcasts in there to basically
+target those listeners within
+
+148
+00:06:55,442 --> 00:06:57,908
+New York and how can we
+basically keep on expanding it?
+
+149
+00:06:57,908 --> 00:07:00,843
+Because at the end of the day,
+I don't, I don't, I don't blame
+
+150
+00:07:00,884 --> 00:07:02,447
+the demand or the advertising
+side.
+
+151
+00:07:02,608 --> 00:07:04,752
+It's really hard to be
+swivel-chairing.
+
+152
+00:07:04,752 --> 00:07:07,423
+I call between a whole bunch of
+different platforms to buy a
+
+153
+00:07:07,463 --> 00:07:13,009
+very large media spend and so I
+think really gosh, it's not like
+
+154
+00:07:13,009 --> 00:07:13,591
+a broken record.
+
+155
+00:07:13,591 --> 00:07:15,206
+But it comes back to
+measurement.
+
+156
+00:07:15,206 --> 00:07:17,560
+I mean, I would say that our
+biggest challenge and our
+
+157
+00:07:17,581 --> 00:07:20,689
+biggest opportunity in this
+industry right now is
+
+158
+00:07:20,750 --> 00:07:23,641
+measurement and I would say on
+the publisher side is also
+
+159
+00:07:23,661 --> 00:07:27,170
+making sure we're consistently
+passing the correct signals to
+
+160
+00:07:27,211 --> 00:07:27,853
+those buyers.
+
+161
+00:07:27,853 --> 00:07:31,000
+And that can mean everything
+from the type of content it is.
+
+162
+00:07:31,422 --> 00:07:35,769
+I would say brand safety is not
+so much of an issue, and I say
+
+163
+00:07:35,790 --> 00:07:39,141
+that just because most of the
+podcasts out there are pretty
+
+164
+00:07:39,182 --> 00:07:43,790
+brand safe and if a podcast user
+is going to go listen to that
+
+165
+00:07:43,870 --> 00:07:47,175
+certain type of podcast, it's a
+user-initiated action.
+
+166
+00:07:47,175 --> 00:07:50,788
+So I kind of look at it as if
+you want if an advertiser wants
+
+167
+00:07:50,809 --> 00:07:52,822
+to target that, that's what
+they're going to get, and also
+
+168
+00:07:52,841 --> 00:07:54,848
+dynamic ad insertion plays into
+that as well.
+
+169
+00:07:54,848 --> 00:07:59,166
+So really my goal this year is
+to figure out how we can get a
+
+170
+00:07:59,346 --> 00:08:02,653
+measurement of podcasts into the
+planning tools that buyers are
+
+171
+00:08:02,713 --> 00:08:06,779
+using today podcast into the
+planning tools that buyers are
+
+172
+00:08:06,800 --> 00:08:07,019
+using today.
+
+173
+00:08:10,740 --> 00:08:11,884
+Speaker 2: Okay, so we have to
+change on our side, but they
+
+174
+00:08:11,903 --> 00:08:13,468
+have to understand the platforms
+as well and get the tools for
+
+175
+00:08:13,488 --> 00:08:13,528
+it.
+
+176
+00:08:13,528 --> 00:08:16,899
+Now, bumper, which I love it's
+a lovely agency came out of
+
+177
+00:08:16,939 --> 00:08:17,761
+Pacific Content.
+
+178
+00:08:17,761 --> 00:08:20,788
+They talk about a download not
+being a listen and a listen
+
+179
+00:08:20,809 --> 00:08:22,252
+being how long, right?
+
+180
+00:08:22,252 --> 00:08:25,952
+So James and I talk about very
+consistently, listen time,
+
+181
+00:08:25,973 --> 00:08:28,884
+percent completed, as two
+metrics that need to be done in
+
+182
+00:08:28,925 --> 00:08:29,588
+podcasting.
+
+183
+00:08:29,588 --> 00:08:31,567
+Is that what the buyers want?
+
+184
+00:08:31,567 --> 00:08:34,303
+Because that's what Spotify and
+YouTube can give them.
+
+185
+00:08:34,303 --> 00:08:37,616
+First party data which says,
+yes, rocky listened to this
+
+186
+00:08:37,677 --> 00:08:42,150
+episode for 18 minutes, which is
+42% of that podcast.
+
+187
+00:08:42,150 --> 00:08:44,187
+Right, and Rocky's based here,
+here and here.
+
+188
+00:08:44,187 --> 00:08:45,870
+Female gender, demographic
+right, and Rocky's based here,
+
+189
+00:08:45,745 --> 00:08:47,447
+here and here female gender,
+demographic right, and that's
+
+190
+00:08:47,488 --> 00:08:48,109
+what the buyers want.
+
+191
+00:08:48,109 --> 00:08:49,932
+So what has to change?
+
+192
+00:08:49,932 --> 00:08:51,923
+Because at the moment, nothing
+seems to change.
+
+193
+00:08:52,886 --> 00:08:55,777
+Speaker 3: Well, I kind of look
+at the buy industry for podcasts
+
+194
+00:08:55,777 --> 00:08:57,100
+in two different buckets.
+
+195
+00:08:57,100 --> 00:09:00,970
+So the buyers are going to be
+buying at scale or typically be
+
+196
+00:09:00,990 --> 00:09:04,269
+transacting programmatically,
+and that's not just you, not
+
+197
+00:09:04,289 --> 00:09:05,134
+just open bidding.
+
+198
+00:09:05,134 --> 00:09:07,844
+That's what we call
+programmatic guarantee, which is
+
+199
+00:09:07,844 --> 00:09:12,003
+essentially just like executing
+an insertion order you still do
+
+200
+00:09:12,003 --> 00:09:14,149
+a handshake, you still
+negotiate the rates, it's just
+
+201
+00:09:14,230 --> 00:09:16,083
+you're not the one who's
+trafficking in it.
+
+202
+00:09:16,083 --> 00:09:17,969
+The demand side, or the
+advertiser, is actually
+
+203
+00:09:18,009 --> 00:09:20,982
+trafficking that, and that's
+going to be fueled by dynamic ad
+
+204
+00:09:20,982 --> 00:09:22,966
+insertion and when you get that
+, you're going to get the
+
+205
+00:09:23,006 --> 00:09:24,929
+impression counting, you're
+going to see the completion,
+
+206
+00:09:24,950 --> 00:09:27,595
+you're going to have portals,
+all the loveliness that they
+
+207
+00:09:27,700 --> 00:09:28,301
+absolutely want.
+
+208
+00:09:29,003 --> 00:09:34,452
+I am still a huge fan of what we
+call baked in or personal
+
+209
+00:09:34,472 --> 00:09:36,803
+endorsements, or live reads or
+fake reads, or that whole
+
+210
+00:09:36,823 --> 00:09:40,251
+category of direct advertising,
+or I'd even say within the
+
+211
+00:09:40,320 --> 00:09:43,287
+representation firms that are
+out there that represent those
+
+212
+00:09:43,307 --> 00:09:43,948
+podcasters.
+
+213
+00:09:43,948 --> 00:09:47,585
+Because the reason is is that
+direct really does work, because
+
+214
+00:09:47,585 --> 00:09:49,990
+you're able to really craft
+that creative.
+
+215
+00:09:49,990 --> 00:09:54,847
+And when I first I sold radio
+in my career, I sold air, and so
+
+216
+00:09:54,847 --> 00:09:57,581
+I didn't have a list, and back
+then all you had was yellow
+
+217
+00:09:57,601 --> 00:10:01,611
+pages and you used to take
+categories, and so my shtick was
+
+218
+00:10:01,611 --> 00:10:05,546
+that I would interview every
+on-air primetime, on-air talent,
+
+219
+00:10:05,546 --> 00:10:08,971
+find out where the eight slept,
+lived, and then I would go to
+
+220
+00:10:09,231 --> 00:10:10,774
+those places and do personal
+endorsements.
+
+221
+00:10:10,774 --> 00:10:12,666
+I find that when they're
+already passionate about the
+
+222
+00:10:12,706 --> 00:10:17,144
+brand, it's crazy and really
+we're getting to an area because
+
+223
+00:10:17,144 --> 00:10:20,491
+of all the privacy issues and
+the data issues the trend right
+
+224
+00:10:20,532 --> 00:10:21,793
+now and it's pro and con.
+
+225
+00:10:21,793 --> 00:10:23,807
+I'm not sure if I stand in one
+camp or other.
+
+226
+00:10:23,807 --> 00:10:27,111
+It's really about outcomes and
+I think the advertisers are
+
+227
+00:10:27,634 --> 00:10:30,687
+truly looking at the outcomes of
+their advertising, which really
+
+228
+00:10:30,687 --> 00:10:33,519
+bodes well for podcasts,
+because we've been so DR direct
+
+229
+00:10:33,639 --> 00:10:34,945
+respond focused for so long.
+
+230
+00:10:34,945 --> 00:10:38,658
+It's really trying to tie those
+two together For many years.
+
+231
+00:10:38,698 --> 00:10:42,046
+I tried to launch a programmatic
+marketplace at AdsWiz called
+
+232
+00:10:42,086 --> 00:10:46,114
+Podwave 10 years ago and I had
+national public media.
+
+233
+00:10:46,114 --> 00:10:47,744
+I had great advertisers ready
+to go.
+
+234
+00:10:47,744 --> 00:10:50,491
+I could not get the podcast
+publishers to come on board yet.
+
+235
+00:10:50,491 --> 00:10:54,328
+It was just way, way too soon,
+and now I'm seeing the inverse.
+
+236
+00:10:54,328 --> 00:10:56,881
+I think a lot of podcasters
+think that programmatic should
+
+237
+00:10:56,902 --> 00:11:00,150
+be 100% of their advertising and
+sometimes that could work.
+
+238
+00:11:00,150 --> 00:11:02,626
+When I say programmatic, I'm
+talking more open, not really
+
+239
+00:11:02,667 --> 00:11:06,033
+programmatic guarantee, and I
+believe that you should always
+
+240
+00:11:06,092 --> 00:11:09,255
+try to have a direct or a
+representation business working
+
+241
+00:11:09,395 --> 00:11:12,705
+with a podcaster and then the
+programmatic if it's open
+
+242
+00:11:12,745 --> 00:11:15,221
+bidding, it's kind of like it's
+the extra fill, the yield
+
+243
+00:11:15,260 --> 00:11:16,524
+optimization you should be doing
+.
+
+244
+00:11:16,524 --> 00:11:17,688
+It's symbiotic.
+
+245
+00:11:17,688 --> 00:11:20,740
+They should really try not to
+be one or the other and I think
+
+246
+00:11:20,759 --> 00:11:23,121
+that we have to think of it like
+that, especially as new
+
+247
+00:11:23,142 --> 00:11:23,743
+opportunities come up.
+
+248
+00:11:23,743 --> 00:11:25,004
+And I think that we have to
+think of it like that especially
+
+249
+00:11:25,004 --> 00:11:26,245
+as new opportunities come up
+with I'm a big fan of possible
+
+250
+00:11:26,264 --> 00:11:27,645
+hyper-local coming up here and I
+think there's great
+
+251
+00:11:27,666 --> 00:11:29,827
+opportunities across the bounds
+for podcasters.
+
+252
+00:11:30,607 --> 00:11:35,251
+Speaker 2: So, given your radio
+background and radio, I think,
+
+253
+00:11:35,371 --> 00:11:40,096
+has 15 minutes in the hour of
+ads, you know saturation, we're
+
+254
+00:11:40,135 --> 00:11:41,537
+not there with podcasting.
+
+255
+00:11:41,537 --> 00:11:47,822
+Now again, tom Webster's talked
+about three ads per podcast, an
+
+256
+00:11:47,822 --> 00:11:48,082
+hour podcast.
+
+257
+00:11:48,082 --> 00:11:52,634
+Do you see, in 2025, people
+upping that to five, six and
+
+258
+00:11:52,673 --> 00:11:54,839
+competing with the saturation of
+radio?
+
+259
+00:11:56,883 --> 00:11:58,706
+Speaker 3: I do and I wish they
+wouldn't.
+
+260
+00:11:58,706 --> 00:12:03,000
+And I am a hobby economist
+because I'm not trained, but I
+
+261
+00:12:03,100 --> 00:12:03,301
+do.
+
+262
+00:12:03,301 --> 00:12:04,563
+That's my thing is.
+
+263
+00:12:04,563 --> 00:12:08,913
+I like to research economics
+and I think we're kind of doing
+
+264
+00:12:08,932 --> 00:12:13,494
+a slight disservice when you
+keep on adding more spots to an
+
+265
+00:12:13,594 --> 00:12:14,014
+ad break.
+
+266
+00:12:14,014 --> 00:12:17,043
+The problem is that you're
+adding more supply.
+
+267
+00:12:17,043 --> 00:12:20,731
+My old local sales manager is
+in the back of my head saying
+
+268
+00:12:20,851 --> 00:12:23,298
+you know, basically constrict
+the supply so you can increase
+
+269
+00:12:23,357 --> 00:12:24,740
+the rate on the demand side of
+it.
+
+270
+00:12:24,740 --> 00:12:27,749
+I know that's easier said than
+done when everybody else is
+
+271
+00:12:27,828 --> 00:12:30,125
+opening up all their spot sets
+and they're getting more money.
+
+272
+00:12:30,506 --> 00:12:33,539
+But I think what happens is and
+I'm noticing it more myself as I
+
+273
+00:12:33,539 --> 00:12:36,326
+listen to such a wide variety
+of podcasts across the whole
+
+274
+00:12:36,405 --> 00:12:40,513
+ecosystem is that it is going to
+impact how people are going to
+
+275
+00:12:40,552 --> 00:12:44,793
+want to listen and when they
+know that you have a two-minute
+
+276
+00:12:44,832 --> 00:12:46,841
+spot break, they're going to
+take out their phone and they're
+
+277
+00:12:46,841 --> 00:12:50,910
+going to skip, versus having a
+30 or a 60-second spot break.
+
+278
+00:12:50,910 --> 00:12:52,583
+What is going to be your
+influence of pain?
+
+279
+00:12:52,583 --> 00:12:54,312
+Are you going to go ahead and
+open it up?
+
+280
+00:12:54,312 --> 00:12:57,225
+And I think when we keep the
+breaks tight, I'm a big fan of a
+
+281
+00:12:57,225 --> 00:12:58,087
+15-second ad.
+
+282
+00:12:58,910 --> 00:13:02,120
+I know that's really tight, but
+I find that we really have an
+
+283
+00:13:02,240 --> 00:13:06,254
+ADHD transactional brain
+nowadays and I think that people
+
+284
+00:13:06,254 --> 00:13:09,927
+really like to have concise
+messaging and I think that's one
+
+285
+00:13:09,927 --> 00:13:12,620
+of my biggest challenges with
+some endorsement or live reads
+
+286
+00:13:13,160 --> 00:13:16,589
+is the guys don't hold tight to
+like a clock when they're doing
+
+287
+00:13:16,629 --> 00:13:19,885
+their reads, and I've heard like
+two minute Casper ads.
+
+288
+00:13:19,885 --> 00:13:23,230
+Sometimes I'm like, oh my gosh,
+guys, you've got to keep it
+
+289
+00:13:23,269 --> 00:13:23,551
+tight.
+
+290
+00:13:23,551 --> 00:13:27,222
+And then also hearing the same
+bullet point creatives going
+
+291
+00:13:27,403 --> 00:13:28,044
+over and over.
+
+292
+00:13:28,044 --> 00:13:30,812
+The beautiful thing about live
+reads is they're not supposed to
+
+293
+00:13:30,812 --> 00:13:34,214
+burn out on creative and
+they're starting to burn out and
+
+294
+00:13:34,214 --> 00:13:36,923
+that's where I think it's an
+opportunity to mix up the
+
+295
+00:13:36,962 --> 00:13:39,149
+creative, have a different
+challenge, find out the first
+
+296
+00:13:39,188 --> 00:13:41,052
+demo, the second demo, the
+tertiary demo.
+
+297
+00:13:41,052 --> 00:13:43,414
+Make sure you're making a
+message towards that, just
+
+298
+00:13:43,455 --> 00:13:45,436
+because, at the end of the day,
+it increases your outcome, which
+
+299
+00:13:45,436 --> 00:13:47,041
+is going to increase the
+ability for you to get bought
+
+300
+00:13:47,061 --> 00:13:47,301
+again.
+
+301
+00:13:48,244 --> 00:13:51,110
+Speaker 2: Do you see AI ads
+being a better way of then
+
+302
+00:13:51,149 --> 00:13:52,393
+staying within those boundaries?
+
+303
+00:13:52,393 --> 00:13:56,649
+Create the script, have it AI
+driven, change the voices, make
+
+304
+00:13:56,690 --> 00:14:03,003
+it a little bit different, but
+you don't have the fallibility
+
+305
+00:14:03,023 --> 00:14:04,326
+of humans who are going to then
+drift over in your amount.
+
+306
+00:14:04,326 --> 00:14:07,113
+You said that Casper mattress
+ad goes from 15 seconds to two
+
+307
+00:14:07,200 --> 00:14:07,461
+minutes.
+
+308
+00:14:07,461 --> 00:14:10,548
+That's a bad ad, but an AI is
+never going to drift, so do you
+
+309
+00:14:10,589 --> 00:14:11,711
+go back to that format?
+
+310
+00:14:12,840 --> 00:14:16,774
+Speaker 3: Yeah, I think the way
+I look at AI voicing because I
+
+311
+00:14:16,815 --> 00:14:19,826
+almost call it like dynamic,
+creative to some extent is I
+
+312
+00:14:19,846 --> 00:14:22,043
+think there's great applications
+for it for certain types of
+
+313
+00:14:22,105 --> 00:14:24,561
+advertisers and certain types of
+outcomes that people want.
+
+314
+00:14:24,561 --> 00:14:28,671
+I'm never a person who's going
+to be like I'm cut and dry on it
+
+315
+00:14:28,671 --> 00:14:28,671
+.
+
+316
+00:14:28,671 --> 00:14:30,182
+I think every situation is
+different.
+
+317
+00:14:30,182 --> 00:14:33,890
+I do think that we should be
+testing it because I'm curious.
+
+318
+00:14:33,890 --> 00:14:38,206
+And then also, how do people
+feel if it's the announcers or
+
+319
+00:14:38,246 --> 00:14:41,153
+the talent's voice being
+synthesized into AI?
+
+320
+00:14:41,153 --> 00:14:43,989
+I also look at it from a
+different point of view.
+
+321
+00:14:44,230 --> 00:14:46,841
+Would it be exciting if you had
+a global brand that you could
+
+322
+00:14:46,922 --> 00:14:50,836
+actually switch to the correct
+language for that listener?
+
+323
+00:14:50,836 --> 00:14:52,504
+I think that could be possibly
+exciting.
+
+324
+00:14:52,504 --> 00:14:55,139
+Again, it'd have to definitely
+be a larger global brand or
+
+325
+00:14:55,158 --> 00:14:57,182
+brand that's in that country,
+but I think there's definitely
+
+326
+00:14:57,283 --> 00:14:58,264
+applications for it.
+
+327
+00:14:58,264 --> 00:15:02,650
+I don't think we should be too
+myopic to say that, oh, it's
+
+328
+00:15:02,691 --> 00:15:03,873
+going to kill the talent.
+
+329
+00:15:03,873 --> 00:15:04,874
+I don't know.
+
+330
+00:15:04,874 --> 00:15:05,554
+I think there's room.
+
+331
+00:15:05,554 --> 00:15:07,585
+We're such an emerging still
+industry.
+
+332
+00:15:07,585 --> 00:15:10,072
+I think right now we need to be
+testing and seeing what's
+
+333
+00:15:10,100 --> 00:15:12,807
+really working the best for
+serving not only the publishers
+
+334
+00:15:12,866 --> 00:15:15,662
+but also in creators as well as
+the advertisers in demand.
+
+335
+00:15:16,663 --> 00:15:17,986
+Speaker 2: Well, we will see
+what happens.
+
+336
+00:15:17,986 --> 00:15:20,513
+Now one of the other areas why
+are you against it?
+
+337
+00:15:20,552 --> 00:15:22,705
+Speaker 3: I'm kind of curious
+what's your view on it, sam yeah
+
+338
+00:15:22,705 --> 00:15:22,705
+.
+
+339
+00:15:22,745 --> 00:15:25,172
+Speaker 2: I think one of the
+trust points of podcasting is
+
+340
+00:15:25,500 --> 00:15:26,162
+the host.
+
+341
+00:15:26,162 --> 00:15:31,270
+You tune into the regular host
+and you build I think Alberto
+
+342
+00:15:31,371 --> 00:15:35,990
+from rsscom call it parasocial a
+one-way relationship with the
+
+343
+00:15:36,049 --> 00:15:39,279
+host, because you hear so much
+about their life through the
+
+344
+00:15:39,299 --> 00:15:43,149
+form of the podcast, but you
+then form a picture around that
+
+345
+00:15:43,188 --> 00:15:45,133
+person, but they don't know who
+you are as a listener.
+
+346
+00:15:45,133 --> 00:15:46,124
+Let's say so.
+
+347
+00:15:46,124 --> 00:15:48,273
+You have a trust relationship
+with that person.
+
+348
+00:15:48,273 --> 00:15:51,724
+So if you then break that trust
+relationship with an AI, I
+
+349
+00:15:51,804 --> 00:15:55,552
+think that's going to sort of
+juxtapose against the listener.
+
+350
+00:15:55,552 --> 00:15:57,143
+Oh, that's not what I expected.
+
+351
+00:15:57,143 --> 00:15:57,884
+No, I'm not sure.
+
+352
+00:15:57,884 --> 00:15:59,268
+I'm comfortable, I don't know.
+
+353
+00:15:59,268 --> 00:16:00,990
+Again, I don't know either.
+
+354
+00:16:01,030 --> 00:16:02,072
+Speaker 3: I think it's going to
+be interesting.
+
+355
+00:16:02,072 --> 00:16:07,203
+I think also that it really
+depends on the type of flavor of
+
+356
+00:16:07,203 --> 00:16:09,269
+your podcast, like I think
+certain ads are, you know, more
+
+357
+00:16:09,330 --> 00:16:14,524
+accepted on certain types of how
+the flavor and the flow of a
+
+358
+00:16:14,565 --> 00:16:15,448
+podcast is.
+
+359
+00:16:15,448 --> 00:16:17,881
+I think it's always really
+jarring when you're, you know,
+
+360
+00:16:17,942 --> 00:16:19,342
+having it's an interview.
+
+361
+00:16:19,342 --> 00:16:22,745
+It's very chilled and all of a
+sudden a FanDuel ad comes in and
+
+362
+00:16:22,745 --> 00:16:23,546
+kind of yells at you.
+
+363
+00:16:23,546 --> 00:16:28,730
+So I think it really comes down
+to the tonality of the podcast.
+
+364
+00:16:28,730 --> 00:16:31,173
+So that's why I'm never really
+cut and dry on everything and
+
+365
+00:16:32,033 --> 00:16:34,355
+some podcasts the hosts just
+don't have that type.
+
+366
+00:16:34,355 --> 00:16:36,596
+They're more informational,
+they're more educational.
+
+367
+00:16:36,596 --> 00:16:40,582
+I'm thinking of some of my
+economic podcasts I listen to.
+
+368
+00:16:40,582 --> 00:16:42,047
+I don't feel like I have a
+relationship with the host as
+
+369
+00:16:42,107 --> 00:16:43,631
+much as I have a relationship
+with the content that they
+
+370
+00:16:43,679 --> 00:16:46,386
+provide and I have a respect for
+the content they provide.
+
+371
+00:16:46,386 --> 00:16:47,590
+So it's a little different.
+
+372
+00:16:47,590 --> 00:16:49,643
+I think it's tough, right,
+because there's so many
+
+373
+00:16:49,663 --> 00:16:51,288
+different flavors of podcasts,
+right?
+
+374
+00:16:52,149 --> 00:16:54,701
+Speaker 2: So the one thing and
+we won't be able to go into a
+
+375
+00:16:54,783 --> 00:16:58,548
+great deal of depth here because
+it's too out there for the
+
+376
+00:16:58,589 --> 00:17:03,822
+moment but one of my beliefs is
+that the reason that users skip
+
+377
+00:17:03,982 --> 00:17:07,673
+ads and that's who the
+advertiser wants to reach right
+
+378
+00:17:07,813 --> 00:17:11,527
+at the end of the day is because
+their time and attention is not
+
+379
+00:17:11,527 --> 00:17:13,795
+valued by the ad that's
+delivered.
+
+380
+00:17:13,795 --> 00:17:18,688
+It's either contextually out of
+sort or the ad is just not in
+
+381
+00:17:18,788 --> 00:17:21,279
+line with what the content is
+that they're listening to and
+
+382
+00:17:21,842 --> 00:17:23,968
+actually most of the time you're
+going, actually I don't want to
+
+383
+00:17:23,968 --> 00:17:27,307
+listen to an ad at all and the
+podcaster doesn't care because
+
+384
+00:17:27,548 --> 00:17:30,539
+they've been paid, but the only
+person who's not getting the
+
+385
+00:17:30,601 --> 00:17:34,430
+value is the advertiser, which
+is why I go back to how long did
+
+386
+00:17:34,430 --> 00:17:37,503
+the person listen to the ad and
+how much did they complete the
+
+387
+00:17:37,585 --> 00:17:37,724
+ad.
+
+388
+00:17:37,724 --> 00:17:41,462
+So I built a model I'm not
+going to go into today for true
+
+389
+00:17:41,482 --> 00:17:44,296
+fans that actually measures how
+long someone listens to an ad
+
+390
+00:17:44,696 --> 00:17:47,125
+and their engagement level, and
+that's, I think, going to be a
+
+391
+00:17:47,165 --> 00:17:47,988
+much more powerful way.
+
+392
+00:17:48,008 --> 00:17:50,965
+Speaker 3: But, as I said so
+well, on the dynamic side we've
+
+393
+00:17:50,986 --> 00:17:53,782
+been counting quartiles for 10
+years, much like the video side,
+
+394
+00:17:53,782 --> 00:17:57,792
+so we're able to see when
+somebody you know bails out 25,
+
+395
+00:18:03,099 --> 00:18:04,825
+50 or 75% within like a 30, 15
+or 60 second ad.
+
+396
+00:18:04,825 --> 00:18:05,606
+I would say that I think it's
+exciting.
+
+397
+00:18:05,606 --> 00:18:08,295
+I think the challenge comes in
+is that you know, in our
+
+398
+00:18:08,415 --> 00:18:12,088
+openness that I look because
+we're very open web, we believe
+
+399
+00:18:12,108 --> 00:18:14,961
+in free media and open standards
+and we always have been a sound
+
+400
+00:18:14,961 --> 00:18:16,951
+stack because we are
+independent, we're bootstrapped,
+
+401
+00:18:16,951 --> 00:18:18,380
+we're not owned by a media
+company.
+
+402
+00:18:18,380 --> 00:18:21,309
+We get to build whatever we
+want to, which is challenging
+
+403
+00:18:21,329 --> 00:18:22,313
+and fun at the same time.
+
+404
+00:18:22,313 --> 00:18:25,183
+But I really think that it's
+always tough when you don't have
+
+405
+00:18:25,183 --> 00:18:26,190
+control of the client.
+
+406
+00:18:26,269 --> 00:18:27,035
+I'll be honest with you.
+
+407
+00:18:27,035 --> 00:18:29,463
+That's why we started dynamic
+ad insertion in the beginning,
+
+408
+00:18:29,483 --> 00:18:33,942
+because back in the day we had
+to fire a banner ad to count the
+
+409
+00:18:33,942 --> 00:18:38,009
+audio ad impression, which is
+really killing my soul because
+
+410
+00:18:38,029 --> 00:18:40,413
+it was like the advertiser was
+getting a two for one impression
+
+411
+00:18:40,413 --> 00:18:40,934
+at that time.
+
+412
+00:18:40,934 --> 00:18:43,507
+And so that's really where we
+started doing server-side ad
+
+413
+00:18:43,547 --> 00:18:46,385
+insertion on that side so we can
+accurately count, because we
+
+414
+00:18:46,405 --> 00:18:48,403
+didn't have control of Apple, we
+didn't have control of the
+
+415
+00:18:48,443 --> 00:18:48,806
+client.
+
+416
+00:18:48,806 --> 00:18:51,926
+It's, I mean, it goes back to
+streaming audio with Icecast,
+
+417
+00:18:51,946 --> 00:18:54,752
+shellcast, shellcast, yp, back
+in the day TuneIn.
+
+418
+00:18:54,752 --> 00:18:59,559
+I mean you can go through all
+the aggregation apps, the
+
+419
+00:18:59,579 --> 00:18:59,922
+aggregation apps.
+
+420
+00:18:59,922 --> 00:19:00,785
+You just don't have control
+over them.
+
+421
+00:19:00,785 --> 00:19:01,165
+But I don't know.
+
+422
+00:19:01,186 --> 00:19:02,170
+Speaker 2: We've been playing
+around with those chapter tags.
+
+423
+00:19:02,170 --> 00:19:02,431
+So we'll see.
+
+424
+00:19:02,431 --> 00:19:03,474
+Okay, let's hit a couple of
+questions.
+
+425
+00:19:03,474 --> 00:19:07,126
+So, given you talked about open
+, given you talked about you
+
+426
+00:19:07,146 --> 00:19:08,611
+know what you're doing with
+chapters.
+
+427
+00:19:08,611 --> 00:19:12,066
+Where are you with podcasting
+to the O?
+
+428
+00:19:12,066 --> 00:19:15,432
+There was a podcast out today
+from Mark Askwith which was
+
+429
+00:19:15,940 --> 00:19:19,284
+podcasting to the O has failed,
+and he openly admits that was
+
+430
+00:19:19,503 --> 00:19:23,067
+clickbait, but it was also a
+very interesting.
+
+431
+00:19:23,067 --> 00:19:25,509
+Okay, let's throw the
+conversation back open.
+
+432
+00:19:25,509 --> 00:19:26,411
+Has it succeeded?
+
+433
+00:19:26,411 --> 00:19:27,031
+Has it failed?
+
+434
+00:19:27,031 --> 00:19:28,773
+Has Soundstack adopted it?
+
+435
+00:19:28,773 --> 00:19:30,355
+And if they have, great.
+
+436
+00:19:30,355 --> 00:19:31,576
+And if they haven't, why not?
+
+437
+00:19:31,576 --> 00:19:34,932
+I mean, where do you sit as
+strategy director on this?
+
+438
+00:19:36,400 --> 00:19:39,102
+Speaker 3: I love a lot of the
+elements within Podcast 2.0.
+
+439
+00:19:39,102 --> 00:19:43,304
+I think the challenge with
+Podcast 2.0 is there are so many
+
+440
+00:19:43,304 --> 00:19:45,665
+options that you can do in
+there and the way that we
+
+441
+00:19:45,705 --> 00:19:46,185
+approach it.
+
+442
+00:19:46,185 --> 00:19:49,387
+As Soundstack, we definitely
+adopt some of the elements and
+
+443
+00:19:49,407 --> 00:19:49,768
+tags.
+
+444
+00:19:49,768 --> 00:19:54,330
+It really comes down to what
+our publishers are asking us to
+
+445
+00:19:54,431 --> 00:19:55,651
+implement.
+
+446
+00:19:55,651 --> 00:19:58,252
+You literally have implemented
+almost all of them, which is
+
+447
+00:19:58,492 --> 00:19:59,814
+incredibly impressive.
+
+448
+00:19:59,814 --> 00:20:02,095
+I have to say it's incredibly
+impressive.
+
+449
+00:20:02,095 --> 00:20:04,876
+I would say, obviously the
+transcripts, the person, the
+
+450
+00:20:04,916 --> 00:20:07,238
+location ones, because that
+makes a lot of sense.
+
+451
+00:20:07,238 --> 00:20:09,826
+A lot of our publishers also
+tend to be broadcasters or they
+
+452
+00:20:09,846 --> 00:20:11,010
+tend to be podcast networks.
+
+453
+00:20:11,010 --> 00:20:14,628
+And then also I wouldn't say
+it's a secret, but actually it
+
+454
+00:20:14,650 --> 00:20:18,646
+kind of is we actually provide a
+lot of the delivery for some
+
+455
+00:20:18,666 --> 00:20:20,609
+people who would be considered
+competitive to soundstack.
+
+456
+00:20:20,609 --> 00:20:23,715
+That I can't talk about because
+that's how we've grown as a
+
+457
+00:20:23,756 --> 00:20:24,037
+company.
+
+458
+00:20:24,037 --> 00:20:27,423
+We actually provide delivery
+and hosting for other companies.
+
+459
+00:20:27,944 --> 00:20:31,313
+But the one I'm excited about is
+, you know, the live item tag.
+
+460
+00:20:31,313 --> 00:20:32,904
+I mean that's the cause.
+
+461
+00:20:32,904 --> 00:20:36,256
+I see that as really like the
+cool thing about merging
+
+462
+00:20:36,296 --> 00:20:40,227
+possibilities between the linear
+as well as the on-demand and
+
+463
+00:20:40,647 --> 00:20:43,422
+and doing live events, and I
+mean this is like.
+
+464
+00:20:43,422 --> 00:20:46,569
+This is where it gets really
+cool for like local sports and
+
+465
+00:20:46,630 --> 00:20:47,792
+just it's just.
+
+466
+00:20:47,792 --> 00:20:51,268
+This is like a kind of a geek
+audio girl's dream come true,
+
+467
+00:20:51,888 --> 00:20:54,602
+and so I, to answer your
+question, do I think the podcast
+
+468
+00:20:54,602 --> 00:20:55,663
+2.0 has failed?
+
+469
+00:20:55,663 --> 00:21:00,494
+No, I would say that it has
+failed in its focus, and when I
+
+470
+00:21:00,555 --> 00:21:04,486
+say that is that I think we'd be
+better served if we find a
+
+471
+00:21:04,567 --> 00:21:06,714
+couple of the tags that are
+really going to help.
+
+472
+00:21:06,796 --> 00:21:09,222
+Either One's going to drive
+monetization, maybe for more
+
+473
+00:21:09,262 --> 00:21:11,829
+transparency within what I call
+programmatic signals.
+
+474
+00:21:11,829 --> 00:21:17,169
+One's going to help maybe merge
+the lit tag between linear and
+
+475
+00:21:17,288 --> 00:21:17,750
+on-demand.
+
+476
+00:21:17,750 --> 00:21:20,762
+Maybe one that helps out with
+metrics, I think, really
+
+477
+00:21:20,844 --> 00:21:24,251
+focusing, taking elements of it,
+the value for value.
+
+478
+00:21:24,251 --> 00:21:26,320
+One and I know that recently
+changed and I'm still trying to
+
+479
+00:21:26,340 --> 00:21:29,548
+follow you guys on how, because
+we don't do too much of that
+
+480
+00:21:29,608 --> 00:21:29,848
+type.
+
+481
+00:21:29,848 --> 00:21:32,201
+Most of our clients are
+enterprise clients.
+
+482
+00:21:32,201 --> 00:21:35,951
+I understand the concept, tip
+jar and trying to get that in
+
+483
+00:21:35,971 --> 00:21:38,483
+there, but I'll be honest with
+you, I still do the credit cards
+
+484
+00:21:38,483 --> 00:21:41,932
+with you guys, just because I'm
+on Pocket Cast, which is, I
+
+485
+00:21:41,991 --> 00:21:45,259
+feel, like a newer 2.0, but it's
+definitely not like the True
+
+486
+00:21:45,278 --> 00:21:46,923
+Fans app or some other stuff
+that we have on there.
+
+487
+00:21:47,505 --> 00:21:50,960
+Speaker 2: I think I'm equally
+giddy and excited about Lit as
+
+488
+00:21:51,020 --> 00:21:51,320
+you are.
+
+489
+00:21:51,320 --> 00:21:54,929
+One of my predictions for 2025
+was that it will go big.
+
+490
+00:21:54,929 --> 00:21:58,804
+Finally, adam and Dave do a
+live show every Friday night.
+
+491
+00:21:58,804 --> 00:22:01,551
+Todd Cochran and Rob Greenlee
+do a live show.
+
+492
+00:22:01,551 --> 00:22:03,645
+There are many that are doing
+it.
+
+493
+00:22:03,645 --> 00:22:06,147
+I think you've seen Netflix get
+into NFL.
+
+494
+00:22:06,147 --> 00:22:09,648
+You've seen Amazon get into
+football and soccer in this
+
+495
+00:22:09,689 --> 00:22:10,009
+country.
+
+496
+00:22:10,009 --> 00:22:14,599
+You've seen RSScom nearly got
+into it fully.
+
+497
+00:22:14,820 --> 00:22:18,530
+They adopted the live tag, but
+they didn't put a server
+
+498
+00:22:18,550 --> 00:22:21,619
+capability, an HLS server or an
+Icecast server into it, and I
+
+499
+00:22:21,641 --> 00:22:23,007
+think that's what's missing
+right now.
+
+500
+00:22:23,007 --> 00:22:27,593
+I think I've talked to James
+about the field construct for
+
+501
+00:22:27,613 --> 00:22:32,167
+the live item tag, start time,
+end time, name of URL for the
+
+502
+00:22:32,188 --> 00:22:32,449
+server.
+
+503
+00:22:32,449 --> 00:22:36,111
+All that is too geeky for the
+average user.
+
+504
+00:22:36,111 --> 00:22:37,987
+They need to just simply go to
+a host and go.
+
+505
+00:22:37,987 --> 00:22:39,292
+I want to go live a bit like
+StreamYard did or a bit like
+
+506
+00:22:39,313 --> 00:22:39,894
+Riverside a host and go.
+
+507
+00:22:39,894 --> 00:22:41,340
+I want to go live a bit like
+streamyard did or a bit like
+
+508
+00:22:41,421 --> 00:22:42,123
+riverside does.
+
+509
+00:22:42,123 --> 00:22:44,951
+Right, I want to go live, click
+that button and in the
+
+510
+00:22:44,990 --> 00:22:46,884
+background, it does all the
+geeky stuff for you.
+
+511
+00:22:46,884 --> 00:22:50,137
+They don't need to know how to
+do that, and so I'm really
+
+512
+00:22:50,239 --> 00:22:55,311
+hoping hosts will start to
+provide their clients, the
+
+513
+00:22:55,352 --> 00:22:59,588
+podcasters, with that one click
+access to live, and then I think
+
+514
+00:22:59,588 --> 00:23:00,980
+you'll see more people adopting
+it.
+
+515
+00:23:01,039 --> 00:23:02,906
+Speaker 3: Well, and that's why
+I think that Soundstack is
+
+516
+00:23:03,048 --> 00:23:03,348
+really.
+
+517
+00:23:03,348 --> 00:23:05,561
+This is why we get real excited
+about it, because this is
+
+518
+00:23:05,622 --> 00:23:09,248
+really in our sweet spot,
+because we know the Icecast
+
+519
+00:23:09,268 --> 00:23:09,669
+Showcast.
+
+520
+00:23:09,669 --> 00:23:13,643
+We just launched our own stream
+server with HLS and we're still
+
+521
+00:23:13,643 --> 00:23:18,061
+iterating and developing on
+streaming protocols and we just
+
+522
+00:23:18,102 --> 00:23:21,721
+look at it as for efficiency and
+how we can balance out our own
+
+523
+00:23:21,780 --> 00:23:22,765
+network that we own.
+
+524
+00:23:22,765 --> 00:23:26,499
+And so we get excited because
+we're finally seeing that we
+
+525
+00:23:26,519 --> 00:23:28,828
+could really help out the
+industry, because we are those
+
+526
+00:23:28,909 --> 00:23:31,861
+people who are independent who
+want to help out creators who
+
+527
+00:23:32,021 --> 00:23:35,571
+actually have incredible deep
+knowledge on streaming protocols
+
+528
+00:23:35,571 --> 00:23:35,571
+.
+
+529
+00:23:35,571 --> 00:23:39,534
+And I was listening to I think
+it was maybe a podcast 2.0 or
+
+530
+00:23:39,674 --> 00:23:43,023
+one of them with those guys and
+I could feel their frustration
+
+531
+00:23:43,104 --> 00:23:46,531
+of figuring out metadata within
+Icecast or Shoutcast.
+
+532
+00:23:46,531 --> 00:23:49,686
+And you're right, people think
+digital audio is all the same.
+
+533
+00:23:49,686 --> 00:23:50,569
+It's not.
+
+534
+00:23:50,569 --> 00:23:54,290
+It's audio, but the delivery
+mechanisms are so different.
+
+535
+00:23:54,839 --> 00:23:57,644
+And how can we at Soundstack
+help bridge that gap a little
+
+536
+00:23:57,683 --> 00:24:00,387
+bit is something that I'm really
+excited about and where I'm
+
+537
+00:24:00,469 --> 00:24:02,971
+working on, because I've been on
+revenue forever and I love
+
+538
+00:24:03,011 --> 00:24:06,145
+making revenue and I love, uh,
+and I love making publisher
+
+539
+00:24:06,185 --> 00:24:06,488
+success.
+
+540
+00:24:06,508 --> 00:24:08,779
+I like paying publishers, I like
+and I like seeing them continue
+
+541
+00:24:08,779 --> 00:24:11,671
+to grow because, I'll be honest
+with you, they're the heroes.
+
+542
+00:24:11,671 --> 00:24:14,883
+If we, if we don't support
+publishers, we don't really have
+
+543
+00:24:14,883 --> 00:24:17,048
+an industry anymore, and I
+don't think people kind of think
+
+544
+00:24:17,048 --> 00:24:17,550
+about that.
+
+545
+00:24:17,550 --> 00:24:21,097
+We can have an industry that's
+basically driven by the mega
+
+546
+00:24:21,137 --> 00:24:23,752
+companies and we'll be back to
+where radio was, you know, circa
+
+547
+00:24:23,752 --> 00:24:24,798
+1996.
+
+548
+00:24:24,798 --> 00:24:26,865
+And I don't think we really
+want that.
+
+549
+00:24:26,865 --> 00:24:29,700
+I think we want to keep
+independent voices thriving and
+
+550
+00:24:29,721 --> 00:24:32,063
+that's something that we're
+excited about too, because we
+
+551
+00:24:32,103 --> 00:24:33,428
+want to help out the industry
+with our knowledge.
+
+552
+00:24:33,428 --> 00:24:36,442
+We actually really understand
+that and I would say we probably
+
+553
+00:24:36,442 --> 00:24:39,606
+need a little bit more podcast
+2.0 people to kind of work with
+
+554
+00:24:39,688 --> 00:24:42,692
+us so we can figure out how we
+can help make it easier because,
+
+555
+00:24:42,692 --> 00:24:46,821
+you're right, it is deep, geeky
+yeah, given where sound stack
+
+556
+00:24:46,922 --> 00:24:49,769
+is, with its radio background
+and with its podcasting.
+
+557
+00:24:50,590 --> 00:24:53,303
+Speaker 2: So are you saying
+that you are going to enable
+
+558
+00:24:53,363 --> 00:24:57,853
+those radio stations to use
+medium equals radio for being a
+
+559
+00:24:57,873 --> 00:25:02,221
+little bit techie for a second,
+but fundamentally they will then
+
+560
+00:25:02,221 --> 00:25:04,164
+have another channel to market?
+
+561
+00:25:04,164 --> 00:25:07,071
+So, as I said, when I had my
+own radio station, we would do
+
+562
+00:25:07,621 --> 00:25:09,487
+DAB, but we would do web.
+
+563
+00:25:09,487 --> 00:25:13,898
+Alexa and lit wasn't around,
+but we had a shoutcast server
+
+564
+00:25:13,939 --> 00:25:17,807
+that would broadcast through
+those channels, and all I'm
+
+565
+00:25:18,008 --> 00:25:21,060
+hoping is that radio stations
+and people who run them, like
+
+566
+00:25:21,082 --> 00:25:22,065
+yourselves, go.
+
+567
+00:25:22,065 --> 00:25:24,064
+Yeah, no, don't worry, we're
+going to add one more
+
+568
+00:25:24,104 --> 00:25:25,328
+distribution channel for you.
+
+569
+00:25:25,328 --> 00:25:28,281
+It's going to be called a
+podcasting 2.0 or it's going to
+
+570
+00:25:28,301 --> 00:25:30,905
+be called, just you know, live
+item tag or whatever you want to
+
+571
+00:25:30,905 --> 00:25:33,366
+call it, and you don't need to
+do anything.
+
+572
+00:25:33,366 --> 00:25:35,561
+You need to broadcast what
+you're doing today, your shows,
+
+573
+00:25:35,962 --> 00:25:37,248
+and we'll distribute it for you.
+
+574
+00:25:41,660 --> 00:25:41,942
+Speaker 3: That's exactly.
+
+575
+00:25:41,942 --> 00:25:42,243
+That's exactly.
+
+576
+00:25:42,243 --> 00:25:43,571
+And then, conversely, we think
+it's really exciting that we've
+
+577
+00:25:43,592 --> 00:25:46,826
+already done beta tests with
+podcast networks of stacking
+
+578
+00:25:46,846 --> 00:25:48,411
+their content in a linear form.
+
+579
+00:25:48,411 --> 00:25:52,201
+So not only is it the ability
+to go full streaming when you
+
+580
+00:25:52,241 --> 00:25:55,087
+are going live, but also how can
+you archive that.
+
+581
+00:25:55,087 --> 00:25:56,425
+So I have a lean back
+experience.
+
+582
+00:25:56,425 --> 00:26:00,068
+So and this is not going to
+work for all podcast creators
+
+583
+00:26:00,148 --> 00:26:03,125
+Some of them have great,
+evergreen content that I could
+
+584
+00:26:03,184 --> 00:26:06,772
+probably listen to how stuff
+works for two years and not have
+
+585
+00:26:06,772 --> 00:26:07,721
+a repeat of their content.
+
+586
+00:26:07,721 --> 00:26:11,231
+I mean, how gasoline is made
+does not change that much, so I
+
+587
+00:26:11,271 --> 00:26:13,009
+mean, I think that it really
+depends on it.
+
+588
+00:26:13,009 --> 00:26:15,580
+But I think it's also really
+exciting because I can start
+
+589
+00:26:15,621 --> 00:26:16,741
+seeing verticalization.
+
+590
+00:26:16,741 --> 00:26:19,705
+Then we even know how can we
+take music stations.
+
+591
+00:26:19,705 --> 00:26:23,830
+We have 4500 music uh
+publishers on live 365.
+
+592
+00:26:23,830 --> 00:26:28,316
+How can we get, possibly,
+podcast content shows within
+
+593
+00:26:28,355 --> 00:26:31,432
+that streaming, which and this
+sounds familiar, sam it should,
+
+594
+00:26:31,451 --> 00:26:35,182
+because it's how radio has been
+running no, it's what I've been
+
+595
+00:26:35,282 --> 00:26:36,184
+shouting about.
+
+596
+00:26:36,484 --> 00:26:38,449
+Speaker 2: It's like itication.
+
+597
+00:26:38,449 --> 00:26:42,560
+Yes, it's like if the content
+doesn't have to be live live, it
+
+598
+00:26:42,560 --> 00:26:45,769
+can be live schedule, but it
+can be recorded into the live
+
+599
+00:26:45,808 --> 00:26:47,941
+schedule and it's so basic.
+
+600
+00:26:48,142 --> 00:26:51,167
+Speaker 3: We, we are we are
+very much the fans of create
+
+601
+00:26:51,208 --> 00:26:54,622
+something really cool once and
+let us help you distribute it as
+
+602
+00:26:54,622 --> 00:26:56,586
+many different ways as you
+possibly can.
+
+603
+00:26:56,586 --> 00:26:57,847
+I mean it does it's.
+
+604
+00:26:57,847 --> 00:27:00,894
+I would say that it's not that
+far to think that you know Barn
+
+605
+00:27:00,933 --> 00:27:01,213
+Talk.
+
+606
+00:27:01,213 --> 00:27:03,484
+You know, like a podcast group.
+
+607
+00:27:03,484 --> 00:27:06,751
+It should be in a country
+station on a syndicated time
+
+608
+00:27:06,811 --> 00:27:08,904
+period, I don't know eight
+o'clock on a Friday night on the
+
+609
+00:27:08,904 --> 00:27:09,306
+East Coast.
+
+610
+00:27:09,306 --> 00:27:12,083
+I mean, it's just like the old
+radio tricks that we used to
+
+611
+00:27:12,124 --> 00:27:13,125
+have for syndicated content.
+
+612
+00:27:13,125 --> 00:27:14,549
+Why would we not do that?
+
+613
+00:27:14,549 --> 00:27:15,340
+It's kind of cool.
+
+614
+00:27:15,441 --> 00:27:19,049
+I would say that probably that
+listener would probably enjoy a
+
+615
+00:27:19,109 --> 00:27:22,782
+15-minute segment on this, that
+probably that listener would
+
+616
+00:27:22,803 --> 00:27:23,768
+probably enjoy a 15-minute
+segment on this.
+
+617
+00:27:23,768 --> 00:27:24,913
+So that's why we get real
+excited about this, because we
+
+618
+00:27:24,933 --> 00:27:25,919
+just see it as a way of
+cross-pollinating content.
+
+619
+00:27:25,919 --> 00:27:28,145
+It's not going to be for
+everybody and we understand that
+
+620
+00:27:28,145 --> 00:27:28,145
+.
+
+621
+00:27:28,145 --> 00:27:31,104
+We're really trying to innovate
+and iterate on cool things and
+
+622
+00:27:31,124 --> 00:27:32,451
+we're like, wow, that'd be
+really cool.
+
+623
+00:27:32,451 --> 00:27:34,401
+And people are like, is that
+what radio used to?
+
+624
+00:27:34,401 --> 00:27:36,428
+Yeah, it is, but I think they
+forgot about this, so we're
+
+625
+00:27:36,448 --> 00:27:37,269
+going to bring it back up.
+
+626
+00:27:44,940 --> 00:27:45,844
+Speaker 2: Yeah, and I think
+Adam and Dave are very right,
+
+627
+00:27:45,864 --> 00:27:47,008
+the hyperlocal, as well, is
+going to come back into fashion.
+
+628
+00:27:47,008 --> 00:27:47,992
+I think that's going to be
+through live item tag.
+
+629
+00:27:47,992 --> 00:27:48,836
+Yeah, I think there's a lot of
+opportunity.
+
+630
+00:27:48,836 --> 00:27:50,240
+No, I think it's exciting and
+then think about the kids.
+
+631
+00:27:50,260 --> 00:27:53,203
+Speaker 3: We can get involved
+in this, and that's where I kind
+
+632
+00:27:53,203 --> 00:27:56,788
+of geek out, because it's like
+the Gen Z and Alpha is the ones
+
+633
+00:27:56,808 --> 00:27:57,650
+that are quite young.
+
+634
+00:27:57,650 --> 00:28:00,273
+It is really about putting
+their.
+
+635
+00:28:00,273 --> 00:28:02,175
+They're almost like micro
+broadcasters now.
+
+636
+00:28:02,175 --> 00:28:04,288
+I mean, that's essentially what
+TikTok and social is.
+
+637
+00:28:04,288 --> 00:28:08,330
+So how can we really grasp
+those people to become the new,
+
+638
+00:28:08,472 --> 00:28:11,528
+like journalists and like the
+producers of the future?
+
+639
+00:28:11,528 --> 00:28:14,428
+Because I mean, I'm not getting
+any younger.
+
+640
+00:28:14,428 --> 00:28:16,244
+I don't know about you, sam,
+but it's like that's.
+
+641
+00:28:16,244 --> 00:28:19,365
+We got to get those folks and
+those young people really
+
+642
+00:28:19,386 --> 00:28:23,928
+excited, and I think you're
+always starting to see
+
+643
+00:28:23,880 --> 00:28:24,260
+excitement.
+
+644
+00:28:24,260 --> 00:28:25,846
+That's what's so great about
+podcasting it really does target
+
+645
+00:28:25,846 --> 00:28:27,218
+younger folks, and so now we
+just got to get them creating
+
+646
+00:28:27,170 --> 00:28:28,769
+and, you know, possibly
+participate more in our industry
+
+647
+00:28:28,769 --> 00:28:29,550
+, which will be really fun.
+
+648
+00:28:30,393 --> 00:28:32,980
+Speaker 2: Awesome, I could talk
+to you all day with Rocky.
+
+649
+00:28:32,980 --> 00:28:35,124
+Now, look, we'll geek out after
+this show.
+
+650
+00:28:35,124 --> 00:28:37,749
+Now, rocky, if somebody wants
+to find out more about
+
+651
+00:28:37,808 --> 00:28:38,830
+Soundstack, where would they go?
+
+652
+00:28:40,393 --> 00:28:41,414
+Speaker 3: Soundstackcom.
+
+653
+00:28:41,414 --> 00:28:44,390
+We're obviously on LinkedIn and
+all the other social places.
+
+654
+00:28:44,390 --> 00:28:48,529
+Anyone can reach out to me at
+Rocky R-O-C-K-I-E.
+
+655
+00:28:48,529 --> 00:28:52,121
+Like the mountains, Rocky at
+Soundstackcom, and love
+
+656
+00:28:52,142 --> 00:28:54,249
+collaboration, love talking
+about the industry.
+
+657
+00:28:54,249 --> 00:28:57,589
+I believe there's really not
+any one answer.
+
+658
+00:28:57,589 --> 00:29:00,465
+I think it's all about making
+sure that we're all kind of
+
+659
+00:29:00,486 --> 00:29:03,111
+figuring out the best way path
+forward, and I'm excited about
+
+660
+00:29:03,151 --> 00:29:03,211
+it.
+
+661
+00:29:03,211 --> 00:29:05,586
+It's a great time to be in this
+industry right now.
+
+662
+00:29:05,586 --> 00:29:08,681
+We have our challenges, but
+it's interesting because, just
+
+663
+00:29:08,721 --> 00:29:11,608
+on the final thought, it's funny
+because everybody you know
+
+664
+00:29:11,669 --> 00:29:14,363
+wanted to be, you know, really
+popular and mainstream in
+
+665
+00:29:14,403 --> 00:29:17,666
+podcasts and now that it's
+happened, we're having a little
+
+666
+00:29:17,728 --> 00:29:20,991
+bit of a challenge dealing with
+our new popularity, which is a
+
+667
+00:29:21,051 --> 00:29:23,480
+really great problem to have if
+you look at it, you know.
+
+668
+00:29:23,480 --> 00:29:25,586
+So it's nice to know what your
+parents do when you say
+
+669
+00:29:25,626 --> 00:29:27,151
+podcasting, so it's cool.
+
+670
+00:29:29,143 --> 00:29:31,048
+Speaker 2: I remember when I was
+an army officer my mom was so
+
+671
+00:29:31,108 --> 00:29:32,625
+proud and then I said I was an
+entrepreneur.
+
+672
+00:29:32,625 --> 00:29:34,680
+One day she was like what the
+hell's an entrepreneur?
+
+673
+00:29:34,680 --> 00:29:38,170
+And if she was still alive and
+I said it was a podcaster, she'd
+
+674
+00:29:38,170 --> 00:29:38,530
+lose it.
+
+675
+00:29:38,530 --> 00:29:46,384
+She'd still alive and I said it
+was a podcaster, I should lose
+
+676
+00:29:46,403 --> 00:29:46,443
+it.
+
+677
+00:29:46,463 --> 00:29:47,306
+Speaker 3: You should have no
+idea what I did.
+
+678
+00:29:47,306 --> 00:29:48,609
+Rocky, will we see you in
+London at the London Podcast
+
+679
+00:29:48,630 --> 00:29:48,750
+Show?
+
+680
+00:29:48,750 --> 00:29:49,352
+Will we see you in Chicago?
+
+681
+00:29:49,352 --> 00:29:50,013
+Where are you going to be?
+
+682
+00:29:50,013 --> 00:29:50,375
+So, yes and yes.
+
+683
+00:29:50,375 --> 00:29:52,160
+So I am doing a panel or a
+fireside chat with Larry Rosen
+
+684
+00:29:52,180 --> 00:29:55,646
+from Edison Research, and then
+also I just booked my ticket
+
+685
+00:29:55,666 --> 00:30:00,064
+yesterday for London, so I will
+be in London, which I'm quite
+
+686
+00:30:00,104 --> 00:30:00,746
+excited about.
+
+687
+00:30:00,746 --> 00:30:03,162
+Soundsec has been there the
+past couple of years.
+
+688
+00:30:03,162 --> 00:30:05,869
+We're bringing about seven or
+eight people this year to that
+
+689
+00:30:05,910 --> 00:30:07,343
+show as well, so that'll be
+exciting.
+
+690
+00:30:08,065 --> 00:30:09,609
+Speaker 2: Nice, we'll catch up
+then properly.
+
+691
+00:30:09,609 --> 00:30:11,784
+Rocky Thomas, thank you so much
+.
+
+692
+00:30:11,784 --> 00:30:13,689
+It's been wonderful
+interviewing you.
+
+693
+00:30:13,689 --> 00:30:15,820
+I had to wait a while, but it
+was worth the wait.
+
+694
+00:30:16,622 --> 00:30:16,961
+Speaker 3: Same here.
+
+695
+00:30:16,961 --> 00:30:17,823
+I really enjoy it.
+
+696
+00:30:17,823 --> 00:30:19,564
+Thank you for your time and
+your support.

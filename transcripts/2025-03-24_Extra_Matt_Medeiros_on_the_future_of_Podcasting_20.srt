@@ -1,0 +1,3637 @@
+  1
+00:00:01,040 --> 00:00:04,548
+Speaker 1: The Pod News Weekly
+Review with Buzzsprout.
+
+2
+00:00:05,008 --> 00:00:07,894
+Speaker 2: Start podcasting,
+keep podcasting.
+
+3
+00:00:07,894 --> 00:00:11,007
+I'm joined by a very good
+friend of the show.
+
+4
+00:00:11,007 --> 00:00:12,231
+His name's Matt Medeiros.
+
+5
+00:00:12,231 --> 00:00:18,007
+He is a contributor to the
+podcasting 2.0 scene, but he
+
+6
+00:00:18,067 --> 00:00:22,521
+also writes thepodcastsetupcom
+and he also works for Rocket
+
+7
+00:00:22,562 --> 00:00:23,022
+Genius.
+
+8
+00:00:23,022 --> 00:00:25,690
+I think I've got there finally,
+edit 67.
+
+9
+00:00:25,690 --> 00:00:27,603
+No one noticed it was seamless,
+matt.
+
+10
+00:00:27,603 --> 00:00:28,888
+No one noticed it was perfect.
+
+11
+00:00:29,481 --> 00:00:31,588
+Speaker 1: You are great at your
+craft.
+
+12
+00:00:32,121 --> 00:00:32,825
+Speaker 2: Yeah, you can tell.
+
+13
+00:00:32,825 --> 00:00:34,546
+I've got the brain of the size
+of a pea.
+
+14
+00:00:34,546 --> 00:00:36,807
+How the hell do I do anything
+else in life?
+
+15
+00:00:36,807 --> 00:00:38,262
+Right, matt?
+
+16
+00:00:38,262 --> 00:00:39,406
+Welcome, welcome, welcome.
+
+17
+00:00:39,406 --> 00:00:41,701
+Now, what are we here to talk
+about?
+
+18
+00:00:41,701 --> 00:00:44,542
+I guess Because there are so
+many things we could talk about.
+
+19
+00:00:44,542 --> 00:00:47,643
+Since the beginning of the year
+, there seems to be a little bit
+
+20
+00:00:47,643 --> 00:00:51,825
+of a negativity to this thing
+called Podcasting 2.0.
+
+21
+00:00:51,825 --> 00:00:57,328
+It was kicked off a couple of
+weeks ago by Mark Asquith and
+
+22
+00:00:57,468 --> 00:01:01,128
+Danny Brown on their show In and
+Around Podcasting, where they
+
+23
+00:01:01,168 --> 00:01:04,710
+simply titled it has Podcasting
+2.0 Failed?
+
+24
+00:01:04,710 --> 00:01:06,551
+What were your thoughts?
+
+25
+00:01:07,852 --> 00:01:09,492
+Speaker 1: Yeah, so pleasure to
+be here, sam.
+
+26
+00:01:09,492 --> 00:01:10,212
+Thanks for having me.
+
+27
+00:01:10,212 --> 00:01:15,715
+The backdrop of my perspective
+on all this is I also cover
+
+28
+00:01:15,855 --> 00:01:16,376
+WordPress.
+
+29
+00:01:16,376 --> 00:01:18,936
+I have covered WordPress for 15
+years.
+
+30
+00:01:18,936 --> 00:01:21,337
+Wordpress is another open
+source publishing platform that
+
+31
+00:01:21,518 --> 00:01:23,197
+complements podcasting perfectly
+.
+
+32
+00:01:23,197 --> 00:01:29,983
+Todd at Blueberry knows this
+really well.
+
+33
+00:01:29,983 --> 00:01:31,766
+We were kind of competitors
+back in the day when I worked at
+
+34
+00:01:31,766 --> 00:01:33,290
+a podcast hosting company and
+I've seen the WordPress grow
+
+35
+00:01:33,331 --> 00:01:37,460
+through the lens of open source
+and I have a huge respect for
+
+36
+00:01:37,882 --> 00:01:38,602
+all the efforts.
+
+37
+00:01:38,602 --> 00:01:42,989
+People contribute their time
+and efforts to grow WordPress,
+
+38
+00:01:43,049 --> 00:01:45,795
+and I have the same affinity for
+this podcasting thing.
+
+39
+00:01:47,301 --> 00:01:50,567
+When I hear criticisms, like in
+the WordPress world, where
+
+40
+00:01:50,587 --> 00:01:53,501
+people say it's slow, it's
+lethargic, nobody uses this
+
+41
+00:01:53,581 --> 00:01:58,591
+anymore, yet 45% of the internet
+is powered by WordPress I
+
+42
+00:01:58,652 --> 00:02:01,144
+scratch my head and I say, well,
+we got to be doing something
+
+43
+00:02:01,224 --> 00:02:01,426
+right.
+
+44
+00:02:01,426 --> 00:02:03,653
+Same goes for podcasting.
+
+45
+00:02:03,653 --> 00:02:07,322
+When I see the RSS feed
+constantly get criticized or
+
+46
+00:02:07,403 --> 00:02:10,931
+podcasting 2.0 get criticized, I
+have to look at this and go
+
+47
+00:02:11,012 --> 00:02:15,127
+look, there are people trying to
+innovate in a space that is
+
+48
+00:02:15,688 --> 00:02:18,161
+fragmented, of course, but this
+is all done in the open.
+
+49
+00:02:18,161 --> 00:02:22,229
+This is your chance to vote and
+have a say in improving
+
+50
+00:02:22,288 --> 00:02:23,030
+podcasting.
+
+51
+00:02:23,030 --> 00:02:24,794
+Why punch down on it?
+
+52
+00:02:24,794 --> 00:02:28,743
+And even if things were said as
+like clickbait and to hype you
+
+53
+00:02:28,764 --> 00:02:29,887
+know, hype the conversation.
+
+54
+00:02:29,887 --> 00:02:32,281
+Only so much of that can go
+around.
+
+55
+00:02:32,281 --> 00:02:35,328
+Like, at some point we have to
+stop and say like here's all the
+
+56
+00:02:35,328 --> 00:02:40,230
+good things that podcasting 2.0
+efforts and RSS feeds grant us.
+
+57
+00:02:40,693 --> 00:02:42,719
+Right, when we look at the
+crowning achievement, you know
+
+58
+00:02:42,780 --> 00:02:47,187
+the ragtag team of podcasting
+2.0 folks got the transcript tag
+
+59
+00:02:47,187 --> 00:02:48,811
+adopted by Apple.
+
+60
+00:02:48,811 --> 00:02:53,385
+That is massive and I look at
+these as real solid wins, not
+
+61
+00:02:53,425 --> 00:02:57,181
+only for podcasting but for open
+source, for groups of people
+
+62
+00:02:57,703 --> 00:03:01,855
+without any VC backing, knocking
+on the door of Apple saying you
+
+63
+00:03:01,855 --> 00:03:05,425
+want this and Apple saying okay
+, we'll take it the biggest
+
+64
+00:03:05,465 --> 00:03:07,187
+company in existence, almost.
+
+65
+00:03:07,187 --> 00:03:11,581
+And you know I have to take a
+step back and say let's talk a
+
+66
+00:03:11,602 --> 00:03:15,431
+little bit more positively about
+Podcasting 2.0 instead of just
+
+67
+00:03:15,510 --> 00:03:18,808
+going at it for all of its you
+know warts and bruises.
+
+68
+00:03:18,808 --> 00:03:21,698
+Like, let's look at the good
+stuff happening.
+
+69
+00:03:21,698 --> 00:03:25,048
+Claire Wade Brown does this as
+well with her podcast Fantastic
+
+70
+00:03:25,408 --> 00:03:27,401
+resource for Podcasting 2.0.
+
+71
+00:03:27,401 --> 00:03:30,288
+And there should be more
+advocates like Claire, like
+
+72
+00:03:30,329 --> 00:03:33,622
+yourself and others, to just say
+we've got this thing here,
+
+73
+00:03:34,084 --> 00:03:36,810
+let's adopt it and let's be good
+stewards of it.
+
+74
+00:03:36,810 --> 00:03:39,340
+In my opinion, Okay.
+
+75
+00:03:39,419 --> 00:03:43,165
+Speaker 2: So, as you said, the
+Apple adoption was a crowning
+
+76
+00:03:43,205 --> 00:03:43,466
+moment.
+
+77
+00:03:43,466 --> 00:03:46,890
+I would argue back, playing
+devil's advocate, that Apple
+
+78
+00:03:46,950 --> 00:03:49,114
+only adopted it because there
+was a court case about
+
+79
+00:03:49,174 --> 00:03:53,219
+accessibility and transcripts
+and that they would not.
+
+80
+00:03:53,219 --> 00:03:58,087
+And I have spoken to the Apple
+team and they have no interest
+
+81
+00:03:58,149 --> 00:04:05,360
+in the person tag in anything
+else, particularly in anything
+
+82
+00:04:05,381 --> 00:04:05,461
+else.
+
+83
+00:04:05,461 --> 00:04:06,824
+Particularly so I'm playing
+devil's advocate here because I
+
+84
+00:04:06,843 --> 00:04:08,467
+think sometimes we can drink our
+own kool-aid and sometimes
+
+85
+00:04:08,487 --> 00:04:11,281
+believe that what's been
+achieved is because of what we
+
+86
+00:04:11,360 --> 00:04:15,628
+did rather than externalities
+that made them adopt it very
+
+87
+00:04:15,688 --> 00:04:16,029
+quickly.
+
+88
+00:04:16,410 --> 00:04:21,906
+Now, yeah, that said, that said,
+the podcasting 2.0 namespace
+
+89
+00:04:21,925 --> 00:04:23,670
+came about because adam curry,
+the inventor of podcasting 2.0
+
+90
+00:04:23,689 --> 00:04:24,971
+namespace, came about.
+
+91
+00:04:24,971 --> 00:04:28,860
+Because Adam Curry, the
+inventor of podcasting, went
+
+92
+00:04:28,901 --> 00:04:29,221
+away.
+
+93
+00:04:29,221 --> 00:04:32,088
+There was the podcasting ice
+age, where nothing really
+
+94
+00:04:32,168 --> 00:04:34,762
+happened and the stewardship was
+under Apple.
+
+95
+00:04:34,762 --> 00:04:38,250
+And then suddenly Adam and Dave
+Jones came back and said look,
+
+96
+00:04:38,271 --> 00:04:39,341
+you know, we should do something
+about it.
+
+97
+00:04:39,341 --> 00:04:45,130
+And was born the podcasting 2.0
+namespace and a number of
+
+98
+00:04:45,170 --> 00:04:49,043
+people uh, yourself, myself and
+many others included started
+
+99
+00:04:49,103 --> 00:04:51,009
+helping and working on it, and
+it's been great.
+
+100
+00:04:51,009 --> 00:04:55,180
+But tom webster wrote a post
+last week.
+
+101
+00:04:55,180 --> 00:04:56,382
+What did he say?
+
+102
+00:04:57,584 --> 00:04:57,745
+Speaker 1: yeah.
+
+103
+00:04:57,745 --> 00:05:00,651
+So there was a lot of criticism
+and I took it as criticism
+
+104
+00:05:00,692 --> 00:05:04,612
+because I was under the weight
+of all of podcasting 2.0
+
+105
+00:05:04,653 --> 00:05:09,345
+criticism, right, and the
+headline podcasting 3.0 was
+
+106
+00:05:09,384 --> 00:05:13,351
+something that just kind of, I
+guess, sparked me to write a
+
+107
+00:05:13,391 --> 00:05:16,785
+blog post and makea video, you
+know and coincidentally, yes, it
+
+108
+00:05:16,785 --> 00:05:18,850
+wasn't a podcast that I
+responded with, because I just
+
+109
+00:05:18,920 --> 00:05:21,345
+don't have a podcast for
+podcasts.
+
+110
+00:05:21,345 --> 00:05:24,310
+I don't have another podcast
+about podcasting, not yet anyway
+
+111
+00:05:24,310 --> 00:05:24,310
+.
+
+112
+00:05:24,310 --> 00:05:26,521
+So these were the mediums that
+I had to.
+
+113
+00:05:26,521 --> 00:05:32,658
+You know, share my opinions and
+I agree with a lot of what Tom
+
+114
+00:05:32,718 --> 00:05:36,125
+said, especially with his recent
+article that he put out today.
+
+115
+00:05:36,125 --> 00:05:42,504
+But the criticism for apps is
+certainly just and I look at
+
+116
+00:05:42,543 --> 00:05:44,754
+this as criticism all around.
+
+117
+00:05:44,875 --> 00:05:47,663
+I worked three years at a
+podcast hosting company as I was
+
+118
+00:05:47,663 --> 00:05:49,327
+the advocate for podcasting 2.0
+.
+
+119
+00:05:49,327 --> 00:05:51,173
+And this is not easy, right?
+
+120
+00:05:51,173 --> 00:05:55,132
+Hosts have to do their part,
+apps have to do their part, the
+
+121
+00:05:55,194 --> 00:05:58,324
+podcasters have to do their part
+in convincing listeners to do
+
+122
+00:05:58,363 --> 00:06:00,951
+it and, at the end of the day,
+the listener has to want to
+
+123
+00:06:01,050 --> 00:06:04,206
+engage in all this cool stuff
+that we're putting together.
+
+124
+00:06:04,206 --> 00:06:08,043
+But I just don't agree squarely
+putting the blame on the
+
+125
+00:06:08,103 --> 00:06:12,252
+Podcasting 2.0 team and, again,
+having just huge respect for
+
+126
+00:06:12,291 --> 00:06:13,882
+folks who dedicate their time to
+this.
+
+127
+00:06:13,882 --> 00:06:17,692
+Is the listener experience
+getting better for podcasting?
+
+128
+00:06:18,120 --> 00:06:20,345
+Like you said, I think a lot of
+us drink our own Kool-Aid
+
+129
+00:06:21,026 --> 00:06:28,480
+Probably not as much as we want
+it to be laid, probably not as
+
+130
+00:06:28,500 --> 00:06:29,702
+much as we want it to be.
+
+131
+00:06:29,702 --> 00:06:31,545
+Are we under the gun against
+YouTube and Spotify?
+
+132
+00:06:31,545 --> 00:06:32,107
+Absolutely.
+
+133
+00:06:32,107 --> 00:06:35,853
+Is it hard to put audio up
+against this behemoth video
+
+134
+00:06:36,112 --> 00:06:37,721
+social platform that is YouTube?
+
+135
+00:06:37,961 --> 00:06:43,427
+Yes, these are challenging times
+for podcasting, but I believe
+
+136
+00:06:43,988 --> 00:06:49,276
+that preserving all things open
+podcasting is important to
+
+137
+00:06:49,701 --> 00:06:54,209
+humanity and I think for
+publishers it is, at the very
+
+138
+00:06:54,309 --> 00:06:59,285
+least, a threat of insurance to
+say, well, if YouTube changes
+
+139
+00:06:59,305 --> 00:07:02,261
+the algorithm, if Spotify
+changes the algorithm, if some
+
+140
+00:07:02,300 --> 00:07:04,502
+other player comes into the game
+and they're trying to do a
+
+141
+00:07:04,802 --> 00:07:10,290
+walled garden, you always have
+your fundamental base of audio
+
+142
+00:07:10,470 --> 00:07:14,995
+RSS or your blog with written
+words of content to fall back on
+
+143
+00:07:14,995 --> 00:07:16,416
+as your foundation.
+
+144
+00:07:16,416 --> 00:07:19,204
+So it's a long way of getting
+at.
+
+145
+00:07:19,204 --> 00:07:23,814
+You know, I don't think Tom was
+completely off base.
+
+146
+00:07:23,814 --> 00:07:27,449
+He is steeped into this
+industry further than I am.
+
+147
+00:07:27,449 --> 00:07:32,605
+He is an award winner and I am
+not, so I have a high respect
+
+148
+00:07:32,644 --> 00:07:33,509
+for his point of view.
+
+149
+00:07:33,509 --> 00:07:37,129
+I am just coming from this as
+like let's not beat up the
+
+150
+00:07:37,168 --> 00:07:38,492
+podcasting 2.0 efforts.
+
+151
+00:07:38,492 --> 00:07:41,668
+Let's try to find the parts
+where we can make it shine and
+
+152
+00:07:41,728 --> 00:07:45,447
+adopt that as tech providers,
+hosts, apps and advocates.
+
+153
+00:07:46,259 --> 00:07:48,629
+Speaker 2: So, first of all,
+when I read Tom's article, I
+
+154
+00:07:49,432 --> 00:07:52,060
+wholeheartedly had to say,
+actually I agree with you.
+
+155
+00:07:52,060 --> 00:07:56,430
+And when I read or listened to
+Danny Brown and Mark Asquith
+
+156
+00:07:56,470 --> 00:07:59,185
+talk about how podcasting too,
+that I failed, I went.
+
+157
+00:07:59,185 --> 00:08:02,016
+It's not failed, but it's not
+succeeded.
+
+158
+00:08:02,016 --> 00:08:04,026
+I think there's a different way
+of phrasing that, right as in.
+
+159
+00:08:04,026 --> 00:08:04,891
+I think it's done some great
+things.
+
+160
+00:08:04,891 --> 00:08:06,240
+I think there's a different way
+of phrasing that, right as in.
+
+161
+00:08:06,240 --> 00:08:08,105
+I think it's done some great
+things.
+
+162
+00:08:08,105 --> 00:08:12,339
+I think there's been a
+tremendous effort by many people
+
+163
+00:08:12,339 --> 00:08:17,333
+to produce 27 plus tags that
+are metadata features that
+
+164
+00:08:17,413 --> 00:08:19,839
+enhance the podcasting
+experience.
+
+165
+00:08:19,839 --> 00:08:22,807
+They don't change the audio but
+they make it a better way of
+
+166
+00:08:22,846 --> 00:08:25,773
+discovery or interactivity or
+monetization.
+
+167
+00:08:25,773 --> 00:08:28,629
+So I think those things are
+unquestionable.
+
+168
+00:08:28,629 --> 00:08:32,264
+But I think companies like
+Spotify, where we often say,
+
+169
+00:08:32,284 --> 00:08:36,192
+well, why aren't they adopting
+the podcasting 2.0 standards and
+
+170
+00:08:36,192 --> 00:08:38,154
+all these things, they can't.
+
+171
+00:08:38,154 --> 00:08:40,347
+I mean, I've been in large
+corporates they can't.
+
+172
+00:08:40,347 --> 00:08:46,154
+They cannot wait for the
+ratification of a new tag before
+
+173
+00:08:46,154 --> 00:08:47,538
+they can adopt it.
+
+174
+00:08:47,538 --> 00:08:48,681
+They haven't got the time.
+
+175
+00:08:48,681 --> 00:08:51,947
+They've got shareholders,
+they've got investors, they've
+
+176
+00:08:51,988 --> 00:08:53,711
+got 680 million users.
+
+177
+00:08:53,711 --> 00:08:58,326
+They need to go and make money
+from that market and they cannot
+
+178
+00:08:58,326 --> 00:08:58,628
+wait.
+
+179
+00:08:58,628 --> 00:09:02,943
+So you know, you could argue,
+they use what is called the pod
+
+180
+00:09:03,024 --> 00:09:04,869
+love chapters, same as YouTube.
+
+181
+00:09:04,869 --> 00:09:09,384
+So why can't they call those
+open chapters?
+
+182
+00:09:09,384 --> 00:09:11,149
+Because there's more people
+using them than the podcasting
+
+183
+00:09:11,169 --> 00:09:12,072
+2.0 chapters.
+
+184
+00:09:12,072 --> 00:09:13,183
+It's just a moniker.
+
+185
+00:09:13,183 --> 00:09:16,149
+Calling it open, it's just
+because we want it to be open
+
+186
+00:09:16,652 --> 00:09:18,179
+across platform standard.
+
+187
+00:09:18,179 --> 00:09:21,528
+But actually, spotify could
+argue with YouTube that it is a
+
+188
+00:09:21,567 --> 00:09:23,131
+better, more open standard.
+
+189
+00:09:23,131 --> 00:09:27,481
+Right could argue with YouTube
+that it is a better, more open
+
+190
+00:09:27,522 --> 00:09:27,702
+standard.
+
+191
+00:09:27,702 --> 00:09:27,842
+Right.
+
+192
+00:09:27,863 --> 00:09:28,323
+James has argued that.
+
+193
+00:09:28,323 --> 00:09:29,746
+Why are we adding a new image
+tag when there is already a
+
+194
+00:09:29,826 --> 00:09:31,991
+image tag available that is in
+adoption?
+
+195
+00:09:31,991 --> 00:09:33,562
+There's a media tag.
+
+196
+00:09:33,562 --> 00:09:37,995
+So all I'm trying to say is
+that I don't think we can expect
+
+197
+00:09:37,995 --> 00:09:41,283
+the large corporate companies
+to come and adopt these things.
+
+198
+00:09:41,283 --> 00:09:45,874
+Maybe they will, apple, but
+they'll be bit piece adoptions.
+
+199
+00:09:45,874 --> 00:09:48,730
+They won't be mass adoptions of
+what's been produced.
+
+200
+00:09:48,730 --> 00:09:54,264
+So I think when Tom Webster
+said two things, one was where
+
+201
+00:09:54,303 --> 00:09:56,049
+is podcasting 3.0?
+
+202
+00:09:56,049 --> 00:09:58,589
+I want to ask what does that
+mean?
+
+203
+00:09:58,589 --> 00:10:02,807
+And then the other one was he
+talked about it being rudderless
+
+204
+00:10:02,807 --> 00:10:03,429
+and tillerless.
+
+205
+00:10:03,429 --> 00:10:05,166
+What do you think he meant by
+that?
+
+206
+00:10:05,386 --> 00:10:09,847
+Speaker 1: first, yeah, I mean,
+once again it was a little
+
+207
+00:10:09,889 --> 00:10:13,504
+disheartening for me to read
+those words, but then also I got
+
+208
+00:10:13,504 --> 00:10:18,164
+the double take of Adam and
+Dave sort of almost agreeing
+
+209
+00:10:18,225 --> 00:10:23,905
+with that thread of thought and
+I sort of lost a little bit of
+
+210
+00:10:23,926 --> 00:10:27,471
+air in my chest because I was
+like man once again, like you
+
+211
+00:10:27,511 --> 00:10:29,921
+guys have been doing an amazing
+job, and you know I won't
+
+212
+00:10:29,941 --> 00:10:32,842
+belabor this but like just a
+huge amounts of respect for both
+
+213
+00:10:32,842 --> 00:10:36,245
+sides, but especially those who
+have committed the time to
+
+214
+00:10:36,284 --> 00:10:37,986
+podcasting 2.0.
+
+215
+00:10:37,986 --> 00:10:43,370
+Yeah, you know, when I look at
+again, if you look at WordPress
+
+216
+00:10:43,750 --> 00:10:47,113
+as an open source movement, and
+I look at what, what I've been
+
+217
+00:10:47,793 --> 00:10:52,277
+in for the last 15 to nearly 20
+years, yes, there are more
+
+218
+00:10:52,317 --> 00:10:52,697
+community.
+
+219
+00:10:52,697 --> 00:10:55,341
+It's a first of all.
+
+220
+00:10:55,341 --> 00:10:56,644
+It's a much bigger community,
+right, you're talking about
+
+221
+00:10:56,663 --> 00:11:01,052
+40,000 people in Slack that are,
+you know, interested in
+
+222
+00:11:01,131 --> 00:11:04,363
+committing to WordPress, never
+mind the hundreds of thousands
+
+223
+00:11:04,383 --> 00:11:06,005
+of people who develop for it,
+right?
+
+224
+00:11:06,005 --> 00:11:07,708
+So huge, huge community.
+
+225
+00:11:07,708 --> 00:11:11,160
+And, yes, there are regular
+meetings, like we have the
+
+226
+00:11:11,201 --> 00:11:14,229
+Friday afternoon show, as, like
+the air quotes boardroom as the
+
+227
+00:11:14,349 --> 00:11:15,731
+only official meeting that I see
+.
+
+228
+00:11:16,841 --> 00:11:18,404
+Could it be more organized?
+
+229
+00:11:18,404 --> 00:11:24,799
+Yes, what I know is that open
+source is slow and messy and you
+
+230
+00:11:24,799 --> 00:11:28,720
+know it's a snowball effect as
+it rolls down the mountain it
+
+231
+00:11:28,740 --> 00:11:31,302
+gets a little bit bigger and a
+little bit bigger and it's just
+
+232
+00:11:31,322 --> 00:11:35,532
+gonna take time for that to grow
+.
+
+233
+00:11:35,532 --> 00:11:39,702
+And you know it's unfortunate
+that I feel like now both sides
+
+234
+00:11:39,743 --> 00:11:42,024
+feel like, yeah, there's nothing
+really here, it's just a little
+
+235
+00:11:42,024 --> 00:11:43,389
+experiment that we're all doing
+.
+
+236
+00:11:43,389 --> 00:11:44,725
+I wish it wasn't.
+
+237
+00:11:44,725 --> 00:11:47,850
+I wish there was more
+organization around it.
+
+238
+00:11:47,850 --> 00:11:50,847
+I know Adam and Dave just don't
+have the time nor want to be in
+
+239
+00:11:50,847 --> 00:11:52,032
+that direction.
+
+240
+00:11:52,820 --> 00:11:56,293
+Hosts when I was at my time at a
+hosting company, hosts would be
+
+241
+00:11:56,293 --> 00:12:00,365
+perfect to get together and try
+to get some momentum going
+
+242
+00:12:00,846 --> 00:12:07,519
+around this so that there can be
+quarterly meetings going around
+
+243
+00:12:07,519 --> 00:12:08,722
+this, so that there can be
+quarterly meetings.
+
+244
+00:12:08,722 --> 00:12:10,125
+You know some kind of in public
+meeting that breaks down the
+
+245
+00:12:10,144 --> 00:12:11,788
+different 2.0 tags that are
+being adopted.
+
+246
+00:12:11,788 --> 00:12:17,264
+You know, once again I look at
+if you were to buy an account
+
+247
+00:12:17,304 --> 00:12:20,131
+from GoDaddy, you're going to
+get WordPress one way versus a
+
+248
+00:12:20,172 --> 00:12:20,592
+Bluehost.
+
+249
+00:12:20,592 --> 00:12:21,942
+You're going to get WordPress
+one way.
+
+250
+00:12:21,942 --> 00:12:24,986
+It's still WordPress at the
+core, but this open source
+
+251
+00:12:25,106 --> 00:12:29,754
+framework allows them to build
+their own experiences and I hope
+
+252
+00:12:29,754 --> 00:12:34,690
+that's what that hosts will do
+and apps will do in a more joint
+
+253
+00:12:34,690 --> 00:12:35,051
+effort.
+
+254
+00:12:35,051 --> 00:12:37,643
+So I guess at the end of the
+day, as the dust settles.
+
+255
+00:12:37,643 --> 00:12:42,437
+From this it sounds like it is
+slightly rudderless, though I
+
+256
+00:12:42,498 --> 00:12:46,125
+hope for a future where it does
+get a little bit more organized,
+
+257
+00:12:46,125 --> 00:12:49,793
+much to the corporate chagrin
+of podcasting 2.0, I guess.
+
+258
+00:12:50,799 --> 00:12:53,942
+Speaker 2: I think mirroring
+your point about the way that
+
+259
+00:12:54,283 --> 00:12:58,008
+web hosting companies have
+adopted WordPress and they are a
+
+260
+00:12:58,008 --> 00:13:00,190
+different experience based on a
+different host.
+
+261
+00:13:00,190 --> 00:13:02,793
+I think that's true with
+podcasting as well.
+
+262
+00:13:02,793 --> 00:13:06,096
+You'll see Buzzsprout have
+implemented some of the tags.
+
+263
+00:13:06,096 --> 00:13:09,327
+You'll see RSS have implemented
+others Captivate, blueberry,
+
+264
+00:13:09,749 --> 00:13:14,650
+pod2, podhome All of them have
+got different levels of adoption
+
+265
+00:13:14,650 --> 00:13:14,650
+.
+
+266
+00:13:14,650 --> 00:13:20,110
+As an app developer TrueFans I
+wish they'd go faster and
+
+267
+00:13:20,152 --> 00:13:22,366
+further, but that's just my
+desire.
+
+268
+00:13:22,366 --> 00:13:27,841
+But they are making business
+decisions about their customer
+
+269
+00:13:27,880 --> 00:13:32,071
+base and the amount of time in
+engineering required and also in
+
+270
+00:13:32,071 --> 00:13:32,932
+customer support.
+
+271
+00:13:32,932 --> 00:13:36,830
+So you can ask them to go
+faster, but they will go as fast
+
+272
+00:13:36,830 --> 00:13:37,451
+as they want to go.
+
+273
+00:13:38,480 --> 00:13:41,783
+Have you ever heard the parable
+of the elephant and the four
+
+274
+00:13:41,823 --> 00:13:42,344
+blind men?
+
+275
+00:13:42,344 --> 00:13:48,089
+Yeah, right, yes, I think
+that's what podcasting 2.0 is.
+
+276
+00:13:48,089 --> 00:13:51,591
+We all look at it as what we
+want it to be.
+
+277
+00:13:51,591 --> 00:13:55,934
+It's transcripts, it's
+micropayments, it's live, it's
+
+278
+00:13:56,216 --> 00:13:58,256
+whatever we think it wants to be
+right.
+
+279
+00:13:58,256 --> 00:14:04,105
+And I think people adopt or
+look at podcasting 2.0 when they
+
+280
+00:14:04,105 --> 00:14:07,344
+see it and they touch it in
+many different ways and somebody
+
+281
+00:14:07,344 --> 00:14:09,854
+will describe it in one way and
+somebody will describe another,
+
+282
+00:14:09,854 --> 00:14:13,003
+but it's still an elephant if
+they could all see what it was.
+
+283
+00:14:13,003 --> 00:14:14,947
+So this is my issue.
+
+284
+00:14:14,947 --> 00:14:19,301
+I think we as a group have
+missed a trick, and I think we
+
+285
+00:14:19,341 --> 00:14:22,447
+all know that, because the
+podcast standards project was
+
+286
+00:14:22,528 --> 00:14:25,673
+going to be the marketing arm of
+Podcasting 2.0.
+
+287
+00:14:25,673 --> 00:14:31,051
+And I stepped up to be the
+evangelist and I wanted to do
+
+288
+00:14:31,091 --> 00:14:34,027
+that role, but sadly I don't
+believe I can do that role
+
+289
+00:14:34,067 --> 00:14:38,349
+without funding, so that role
+doesn't exist.
+
+290
+00:14:38,349 --> 00:14:42,988
+But I did think and I genuinely
+believed that the smart, smart
+
+291
+00:14:43,008 --> 00:14:46,703
+people who work with Adam and
+Dave and what I would call the
+
+292
+00:14:47,044 --> 00:14:51,687
+R&D of podcasting 2.0, coming up
+with some crazy ideas, some hit
+
+293
+00:14:51,687 --> 00:14:53,945
+the cutting room floor, some
+make it through.
+
+294
+00:14:53,945 --> 00:14:58,104
+Those people would then chuck
+that over to the podcast
+
+295
+00:14:58,124 --> 00:15:00,445
+standards project group who
+would then be in the marketing
+
+296
+00:15:00,504 --> 00:15:03,207
+side of the business saying, yep
+, we'll adopt that tag as
+
+297
+00:15:03,227 --> 00:15:05,019
+ex-host and, yes, we'll adopt
+that tag as ex-host and, yes,
+
+298
+00:15:05,058 --> 00:15:08,386
+we'll market it this way and we
+will spend time and money
+
+299
+00:15:08,927 --> 00:15:11,903
+pushing that to the end user so
+they're made aware.
+
+300
+00:15:11,903 --> 00:15:14,875
+And I think that's what I had
+hoped would happen.
+
+301
+00:15:14,916 --> 00:15:18,965
+But I don't believe that will
+happen now and in the last three
+
+302
+00:15:18,965 --> 00:15:23,235
+or four weeks I've tried and
+Adam has done, clearly, told me
+
+303
+00:15:23,475 --> 00:15:27,077
+and the rest of the community he
+is the inventor of podcasting,
+
+304
+00:15:27,129 --> 00:15:28,736
+but he will not be the
+evangelist.
+
+305
+00:15:28,736 --> 00:15:30,475
+He will not be at the events.
+
+306
+00:15:30,475 --> 00:15:33,833
+He was treated badly by podcast
+movement and I think he's just
+
+307
+00:15:34,054 --> 00:15:36,395
+said screw it, I'm not going to
+go and put myself.
+
+308
+00:15:36,395 --> 00:15:38,817
+You know you wouldn't get Tim
+Berners-Lee walking into an
+
+309
+00:15:38,876 --> 00:15:41,116
+event and going oh, we're
+talking about the web, who are
+
+310
+00:15:41,136 --> 00:15:41,256
+you?
+
+311
+00:15:41,256 --> 00:15:48,100
+And I just think you know there
+was no respect to Adam.
+
+312
+00:15:48,100 --> 00:15:48,524
+So guess what?
+
+313
+00:15:48,524 --> 00:15:49,149
+We've lost that one.
+
+314
+00:15:49,330 --> 00:15:54,581
+So I think the other part of
+what I wanted to say was we are
+
+315
+00:15:54,601 --> 00:15:55,484
+missing the marketing.
+
+316
+00:15:55,484 --> 00:15:57,517
+That's one of my beliefs.
+
+317
+00:15:57,517 --> 00:16:01,857
+So I think podcasting 1.0 was
+Adam, with Dave Weiner coming up
+
+318
+00:16:01,857 --> 00:16:04,081
+with the enclosure 20 odd years
+ago.
+
+319
+00:16:04,081 --> 00:16:05,004
+Right, that's 1.0.
+
+320
+00:16:05,004 --> 00:16:10,861
+I think Adam and Dave Jones
+came back and said, okay, we can
+
+321
+00:16:10,861 --> 00:16:11,462
+make this better.
+
+322
+00:16:11,462 --> 00:16:14,339
+And that was, I think, the
+start of podcasting 2.0.
+
+323
+00:16:14,339 --> 00:16:20,360
+Now I think that could have
+been of the 27 tags, maybe eight
+
+324
+00:16:20,360 --> 00:16:23,616
+or 10 of those tags could have
+been part of 2.0.
+
+325
+00:16:25,230 --> 00:16:29,139
+And I think and I've said it
+over a year ago that we missed a
+
+326
+00:16:29,139 --> 00:16:34,460
+trick to align ourselves with
+the monikers of the web web 3.0,
+
+327
+00:16:34,460 --> 00:16:36,302
+now web 4.0 that's coming out.
+
+328
+00:16:36,302 --> 00:16:42,200
+So I think web 3.0 is a
+decentralized, own your data
+
+329
+00:16:42,419 --> 00:16:46,212
+monetization, bitcoin,
+blockchain platform.
+
+330
+00:16:46,212 --> 00:16:48,519
+That's what people think of Web
+3.0.
+
+331
+00:16:48,519 --> 00:16:52,580
+Web 2.0 is Facebook, it's
+Twitter, it's centralized, it's
+
+332
+00:16:52,760 --> 00:16:55,177
+ad-driven and that's what I
+think we are.
+
+333
+00:16:55,177 --> 00:16:59,696
+I think podcasting 2.0 today is
+DAI, I think it's host-read ads
+
+334
+00:16:59,696 --> 00:17:01,115
+, I think it's all of that stuff
+.
+
+335
+00:17:01,115 --> 00:17:06,171
+It's centralized around YouTube
+and Spotify and Apple, and I
+
+336
+00:17:06,230 --> 00:17:12,614
+think RSS is a perfect analogy
+of a Web 3.0 app with all of its
+
+337
+00:17:12,614 --> 00:17:16,795
+characteristics multiple hosts,
+multiple apps own your RSS, own
+
+338
+00:17:16,795 --> 00:17:19,875
+your data, move it to where you
+want, and data portability
+
+339
+00:17:19,934 --> 00:17:20,498
+exists, right.
+
+340
+00:17:20,498 --> 00:17:23,678
+All of those characteristics of
+podcasting are all the
+
+341
+00:17:23,718 --> 00:17:25,061
+characteristics of Web 3.0.
+
+342
+00:17:25,061 --> 00:17:29,549
+And I think we as a community
+then could have made it easier
+
+343
+00:17:29,769 --> 00:17:35,363
+for non-technical people and for
+publishers and even some hosts
+
+344
+00:17:36,471 --> 00:17:40,902
+to adopt bits of the elephant
+instead of trying to adopt the
+
+345
+00:17:40,981 --> 00:17:41,604
+whole elephant.
+
+346
+00:17:42,549 --> 00:17:44,115
+Speaker 1: And I think that's
+what we missed.
+
+347
+00:17:44,115 --> 00:18:15,211
+Yeah, it's a marketing play
+no-transcript that just do
+
+348
+00:18:15,412 --> 00:18:16,795
+boosts, just boosts.
+
+349
+00:18:16,795 --> 00:18:22,064
+Or an exploration of chapters,
+or an app search engine that
+
+350
+00:18:22,203 --> 00:18:23,451
+just does transcripts.
+
+351
+00:18:23,451 --> 00:18:26,663
+They're just these individual
+tags.
+
+352
+00:18:26,663 --> 00:18:30,614
+One could have an entire app
+just on that.
+
+353
+00:18:30,614 --> 00:18:33,401
+Right, I understand what I'm
+saying to a guy who's building
+
+354
+00:18:33,421 --> 00:18:36,435
+an entire platform, you know,
+using all this stuff.
+
+355
+00:18:36,435 --> 00:18:40,669
+But there could be, you know,
+just a place where you go for
+
+356
+00:18:40,910 --> 00:18:43,454
+all live episodes happening
+using the lit tag.
+
+357
+00:18:43,454 --> 00:18:48,144
+Right now, that's all it is,
+you know, and that's where I
+
+358
+00:18:48,590 --> 00:18:51,979
+feel like I look around as just
+an advocate myself to be like no
+
+359
+00:18:51,979 --> 00:18:54,071
+, there's opportunity to build
+this stuff here.
+
+360
+00:18:54,071 --> 00:18:55,096
+The tech exists.
+
+361
+00:18:55,096 --> 00:18:57,689
+You just have to align this
+with some marketing and
+
+362
+00:18:57,709 --> 00:18:57,950
+messaging.
+
+363
+00:18:57,950 --> 00:19:02,599
+I mean, are you going to build
+the next you know massive social
+
+364
+00:19:02,599 --> 00:19:03,480
+media platform?
+
+365
+00:19:03,480 --> 00:19:08,191
+Probably not, but a host could
+adopt this kind of thinking, you
+
+366
+00:19:08,191 --> 00:19:12,318
+know, and I think it's just
+very important and I would be
+
+367
+00:19:13,201 --> 00:19:14,844
+remiss to just not mention.
+
+368
+00:19:15,049 --> 00:19:17,796
+I understand, like, maybe
+podcasting 2.0 is not the best
+
+369
+00:19:17,836 --> 00:19:18,096
+title.
+
+370
+00:19:18,096 --> 00:19:21,531
+Maybe value being tied so
+closely and misconstrued to
+
+371
+00:19:21,612 --> 00:19:25,539
+Bitcoin all the time is also not
+a good thing, because I've been
+
+372
+00:19:25,539 --> 00:19:29,193
+operating under the auspice of
+value for value since I started
+
+373
+00:19:29,234 --> 00:19:30,877
+my podcast 15 years ago.
+
+374
+00:19:30,877 --> 00:19:35,354
+I just put out content and I
+turn to sponsors and I say I've
+
+375
+00:19:35,374 --> 00:19:36,636
+got a valuable audience here.
+
+376
+00:19:36,636 --> 00:19:38,102
+How about you sponsor it?
+
+377
+00:19:38,102 --> 00:19:42,557
+And the numbers are 20, 30, 40,
+x of what you would hear.
+
+378
+00:19:42,557 --> 00:19:46,383
+You know, tom and and even
+James report on for CPM, like
+
+379
+00:19:47,304 --> 00:19:50,374
+podcast, does 50, $60,000 a year
+in sponsorship.
+
+380
+00:19:50,374 --> 00:19:52,038
+And it's a fraction.
+
+381
+00:19:52,038 --> 00:19:56,593
+You know the the download
+counts are very small, but it's
+
+382
+00:19:56,614 --> 00:20:02,124
+a super trusted audience that I
+have and that is the essence of
+
+383
+00:20:02,163 --> 00:20:02,891
+value for value.
+
+384
+00:20:02,951 --> 00:20:06,099
+That is the essence of like
+being able to build something
+
+385
+00:20:06,240 --> 00:20:08,173
+your way, monetize it your way.
+
+386
+00:20:08,173 --> 00:20:11,461
+That sort of bucks the trend of
+, well, if you're on YouTube,
+
+387
+00:20:11,480 --> 00:20:14,316
+you got to have, you know, at
+least 500 subscribers before you
+
+388
+00:20:14,316 --> 00:20:16,569
+can turn on monetization and
+then, when we do, you're going
+
+389
+00:20:16,609 --> 00:20:17,392
+to get three cents.
+
+390
+00:20:17,392 --> 00:20:20,476
+It's like, well, I don't want
+to be a part of that.
+
+391
+00:20:20,476 --> 00:20:24,741
+I want to be able to adopt this
+technology and sort of do it my
+
+392
+00:20:24,741 --> 00:20:25,022
+way.
+
+393
+00:20:25,022 --> 00:20:27,611
+I mean, it takes a different
+kind of person to lead that
+
+394
+00:20:27,651 --> 00:20:30,640
+charge, but I, you know, through
+education, through my efforts
+
+395
+00:20:30,941 --> 00:20:34,478
+and others' efforts, I hope that
+we can educate folks that you
+
+396
+00:20:34,498 --> 00:20:37,413
+don't always have to fit the
+mold of the algorithm to get
+
+397
+00:20:37,452 --> 00:20:38,134
+this stuff done.
+
+398
+00:20:38,134 --> 00:20:39,478
+You can do it your way.
+
+399
+00:20:39,478 --> 00:20:42,912
+And again, that's what I love
+about podcasting in general and,
+
+400
+00:20:42,912 --> 00:20:44,795
+of course, the efforts of
+Podcasting 2.0.
+
+401
+00:20:44,815 --> 00:20:46,497
+Speaker 2: I wholeheartedly
+agree.
+
+402
+00:20:46,497 --> 00:20:51,644
+I think, you know, what we
+should see is piecemeal use of
+
+403
+00:20:51,724 --> 00:20:55,896
+the tags and people will adopt
+apps based on that.
+
+404
+00:20:55,896 --> 00:20:57,781
+So Adam and Dave are building
+Godcaster.
+
+405
+00:20:57,781 --> 00:20:59,932
+It's using some tags, not using
+all tags.
+
+406
+00:20:59,932 --> 00:21:01,854
+There are other apps out there.
+
+407
+00:21:01,854 --> 00:21:07,382
+There's music-specific focus
+podcasting like Wavelake, like
+
+408
+00:21:07,442 --> 00:21:09,765
+Tune FM, like LM Beats.
+
+409
+00:21:09,765 --> 00:21:13,194
+There are audiobook specific
+ones as well.
+
+410
+00:21:13,194 --> 00:21:17,542
+So there are generalist apps
+like Fountain, true Fans,
+
+411
+00:21:17,663 --> 00:21:21,612
+podverse, podcast Guru, and
+there are vertical specific ones
+
+412
+00:21:21,612 --> 00:21:21,612
+.
+
+413
+00:21:22,432 --> 00:21:24,413
+But I think I go back to my
+point.
+
+414
+00:21:24,413 --> 00:21:28,355
+When I woke up after reading
+Tom Webster's post and having
+
+415
+00:21:28,435 --> 00:21:34,618
+mulled over it overnight, and I
+read the title, which was called
+
+416
+00:21:34,618 --> 00:21:40,241
+Podcasting 3.0, and when I was
+in marketing with Netscape and
+
+417
+00:21:40,281 --> 00:21:44,605
+Microsoft you know I've been
+down this road in was it HTML1,
+
+418
+00:21:44,664 --> 00:21:46,046
+2, 3, 4, 5,.
+
+419
+00:21:46,046 --> 00:21:51,050
+We use monikers very well with
+iPhone 10, 11, 12, 13, 14, 15,
+
+420
+00:21:51,092 --> 00:21:53,477
+right, and Apple knows that
+iPhone 17,.
+
+421
+00:21:53,477 --> 00:21:55,402
+Ooh, new phone, what's in it?
+
+422
+00:21:55,402 --> 00:21:56,251
+What's the features?
+
+423
+00:21:56,251 --> 00:21:58,480
+And that's what I want us to do
+with podcasting.
+
+424
+00:21:58,480 --> 00:22:01,411
+I want podcasting 2.0 to have a
+cutoff line.
+
+425
+00:22:01,411 --> 00:22:05,423
+I want it to be 10 tags, 12
+tags, whatever that decision is,
+
+426
+00:22:05,423 --> 00:22:08,692
+and then the next set of tags
+are the next version.
+
+427
+00:22:08,692 --> 00:22:13,221
+So in podcasting 3.0, I would
+put micropayments in there and I
+
+428
+00:22:13,221 --> 00:22:13,722
+agree with you.
+
+429
+00:22:13,722 --> 00:22:16,757
+By the way, value for value is
+not micropayments, it is a
+
+430
+00:22:17,318 --> 00:22:20,851
+economic thinking, theory of
+Correct.
+
+431
+00:22:20,851 --> 00:22:20,990
+Yeah.
+
+432
+00:22:20,990 --> 00:22:24,057
+So it's more of a theoretical
+way of monetizing and it's not
+
+433
+00:22:24,116 --> 00:22:28,765
+specific to any mechanism of
+monetization which the two get
+
+434
+00:22:28,809 --> 00:22:29,310
+conflated.
+
+435
+00:22:29,310 --> 00:22:32,998
+But I would put, you know,
+bitcoin wallets and micro
+
+436
+00:22:33,038 --> 00:22:34,721
+payments into the 3.0.
+
+437
+00:22:34,721 --> 00:22:38,676
+I'd put live into the 3.0, I'd
+probably put wallet switching
+
+438
+00:22:39,137 --> 00:22:40,121
+into the 3.0.
+
+439
+00:22:40,121 --> 00:22:43,570
+I would put other more advanced
+technical things.
+
+440
+00:22:43,570 --> 00:22:46,278
+So it's easier then for
+companies to say yes, yes, we're
+
+441
+00:22:46,278 --> 00:22:47,821
+podcasting 2.0 compliant.
+
+442
+00:22:47,821 --> 00:22:50,914
+We have chapters, transcripts
+and all these nice, easy to
+
+443
+00:22:50,976 --> 00:22:54,278
+understand things we bring along
+the audience with us.
+
+444
+00:22:54,990 --> 00:22:57,515
+And then, guess what, there's
+another version of podcasting.
+
+445
+00:22:57,515 --> 00:22:58,498
+It's called 3.0.
+
+446
+00:22:58,498 --> 00:23:00,455
+Oh right, what's in this one
+now?
+
+447
+00:23:00,455 --> 00:23:04,059
+Now, I've got the elephant's
+trunk and I've got its tail and
+
+448
+00:23:04,099 --> 00:23:05,222
+I've got one foot.
+
+449
+00:23:05,222 --> 00:23:08,935
+I can get my head around the
+body now and maybe the ears are
+
+450
+00:23:08,996 --> 00:23:12,048
+next and maybe I can understand,
+and then I can put it all
+
+451
+00:23:12,068 --> 00:23:16,618
+together and go oh, I see, this
+is the new podcasting thing.
+
+452
+00:23:16,618 --> 00:23:17,800
+This is the whole elephant.
+
+453
+00:23:17,800 --> 00:23:21,740
+But I think we're asking people
+to understand what a whole
+
+454
+00:23:21,859 --> 00:23:25,432
+elephant is when they can only
+feel or understand parts of it,
+
+455
+00:23:25,512 --> 00:23:29,034
+and that's my problem, and I
+think tom webster said it very
+
+456
+00:23:29,094 --> 00:23:29,275
+well.
+
+457
+00:23:29,275 --> 00:23:34,809
+Podcasting 2.0 apps have failed
+because, as an app developer,
+
+458
+00:23:35,731 --> 00:23:38,920
+we are not gaining market share
+in the way that spotify and
+
+459
+00:23:38,960 --> 00:23:42,791
+youtube are doing it, and so,
+therefore, are all of our
+
+460
+00:23:42,872 --> 00:23:45,933
+efforts leading to nothing.
+
+461
+00:23:47,655 --> 00:23:50,217
+Speaker 1: I'm not a developer
+but I have a chatbot that tells
+
+462
+00:23:50,237 --> 00:23:50,637
+me I am.
+
+463
+00:23:50,637 --> 00:23:55,080
+And I certainly wouldn't want
+to debate Tom Webster on his
+
+464
+00:23:55,540 --> 00:23:58,242
+knowledge in, like, let's say,
+the ad tech industry or the ad
+
+465
+00:23:58,282 --> 00:23:59,483
+industry for podcasting.
+
+466
+00:23:59,483 --> 00:24:04,548
+But I see a world you know
+where I hear Todd talk about.
+
+467
+00:24:04,548 --> 00:24:08,069
+Well, we have a way to look at,
+let's say, completion rate of
+
+468
+00:24:08,509 --> 00:24:09,871
+episode listening with chapters.
+
+469
+00:24:09,871 --> 00:24:15,101
+Right, let's say, we got the
+chapter tag and maybe why I'm so
+
+470
+00:24:15,101 --> 00:24:18,928
+critical or what made me
+critical of Tom's post was I
+
+471
+00:24:18,968 --> 00:24:22,260
+would love to see Tom and maybe
+he is, I just don't know it like
+
+472
+00:24:22,260 --> 00:24:25,736
+advocate for, okay, bad
+platforms or large publishers.
+
+473
+00:24:25,736 --> 00:24:28,743
+Like we've got this chapter
+thing over here and see, see
+
+474
+00:24:28,763 --> 00:24:31,198
+down there in podcasting 2.0,
+there's this tag called chapters
+
+475
+00:24:31,198 --> 00:24:31,198
+.
+
+476
+00:24:31,198 --> 00:24:36,750
+We can tie up a way of
+reporting on completion rate by
+
+477
+00:24:36,770 --> 00:24:38,556
+just leveraging, let's say, this
+chapter tag.
+
+478
+00:24:38,556 --> 00:24:39,458
+You complete the chapter.
+
+479
+00:24:39,458 --> 00:24:43,547
+We know you've made it x, xyz
+percent through the episode and,
+
+480
+00:24:43,547 --> 00:24:46,404
+by the way, chapters, we can
+display an ad or something like
+
+481
+00:24:46,424 --> 00:24:47,971
+that, an impression for your
+brand.
+
+482
+00:24:48,634 --> 00:24:52,243
+I would love to see those
+efforts tied in Now.
+
+483
+00:24:52,243 --> 00:24:55,042
+That would also mean that Tom
+would come up with some data or
+
+484
+00:24:55,083 --> 00:24:58,056
+some feedback from big ad tech
+and that means folks in the
+
+485
+00:24:58,076 --> 00:25:01,105
+podcasting 2.0 world would have
+to look at that and say, ok,
+
+486
+00:25:02,109 --> 00:25:04,376
+critical feedback, let's adopt
+it, let's think about it.
+
+487
+00:25:04,376 --> 00:25:08,727
+Let's not shun it away because
+it came from, you know, amazon
+
+488
+00:25:08,787 --> 00:25:11,349
+or some you know big publisher
+that we don't like to, uh, you
+
+489
+00:25:11,369 --> 00:25:12,055
+know, align with.
+
+490
+00:25:12,055 --> 00:25:15,001
+Let's look at it respectively
+just like tom's respecting the
+
+491
+00:25:15,041 --> 00:25:18,440
+podcast 2.0 tags, I would love
+to see that world where, uh, you
+
+492
+00:25:18,440 --> 00:25:21,491
+know, tom, is that conduit to
+add tech and advertiser
+
+493
+00:25:21,932 --> 00:25:25,880
+advertisers out there and
+leverage some of this technology
+
+494
+00:25:25,880 --> 00:25:28,644
+so that we can see something
+happen.
+
+495
+00:25:29,825 --> 00:25:33,770
+You know, in that space, once
+again, tiny little tag pulled
+
+496
+00:25:33,830 --> 00:25:37,808
+out of Podcasting 2.0 that makes
+a good impact or a big impact.
+
+497
+00:25:37,808 --> 00:25:40,257
+It doesn't have to be the whole
+enchilada, you know.
+
+498
+00:25:40,257 --> 00:25:46,574
+You know I don't go to therapy
+I should, but I've been thinking
+
+499
+00:25:46,574 --> 00:25:46,574
+.
+
+500
+00:25:46,574 --> 00:25:50,400
+I've been thinking about why I
+am like this, I am the way that
+
+501
+00:25:50,420 --> 00:25:54,988
+I am, and you know Tom wrote an
+article that uses the brand name
+
+502
+00:25:54,988 --> 00:25:56,470
+Saab right from automobiles.
+
+503
+00:25:56,470 --> 00:26:00,761
+I grew up in a General Motors
+dealership and General Motors
+
+504
+00:26:01,164 --> 00:26:01,326
+right.
+
+505
+00:26:01,326 --> 00:26:02,535
+My family owned a General
+Motors dealership.
+
+506
+00:26:03,758 --> 00:26:05,442
+Speaker 2: Most of us grew up in
+a home, but it's very nice to
+
+507
+00:26:05,462 --> 00:26:06,546
+know you grew up in a dealership
+.
+
+508
+00:26:06,954 --> 00:26:09,477
+Speaker 1: Maybe that explains a
+lot Quite literally.
+
+509
+00:26:09,477 --> 00:26:12,640
+It like quite literally worked
+there when I was like five until
+
+510
+00:26:12,640 --> 00:26:16,523
+I was 20 something, but I
+always, like I just grew up in a
+
+511
+00:26:16,523 --> 00:26:19,186
+space where General Motors was
+constantly telling you what to
+
+512
+00:26:19,227 --> 00:26:22,589
+do Right, here's the cars you
+have to sell, here's, here's how
+
+513
+00:26:22,589 --> 00:26:24,912
+much money you get for
+advertising in this pool.
+
+514
+00:26:24,912 --> 00:26:27,518
+Everything else figured out
+yourself, and it was just
+
+515
+00:26:27,538 --> 00:26:29,545
+constant like breathing down our
+necks.
+
+516
+00:26:29,545 --> 00:26:31,790
+And it was just constant like
+breathing down our necks.
+
+517
+00:26:31,790 --> 00:26:36,900
+And maybe, as I had, this
+therapeutic moment is that's.
+
+518
+00:26:36,900 --> 00:26:38,424
+You know this, you know
+corporate overlord is stuff that
+
+519
+00:26:38,424 --> 00:26:40,794
+I've never been I've been able
+to jive with, because I grew up
+
+520
+00:26:40,834 --> 00:26:43,781
+watching my father pull his hair
+out going I can't do this
+
+521
+00:26:44,144 --> 00:26:45,346
+because of what GM is doing.
+
+522
+00:26:45,346 --> 00:26:47,703
+And then they went bankrupt and
+that's a whole other story.
+
+523
+00:26:47,703 --> 00:26:51,301
+But you know, that's, that's
+how I've sort of gotten to this
+
+524
+00:26:51,382 --> 00:26:52,144
+place in my life.
+
+525
+00:26:53,185 --> 00:26:53,886
+Speaker 2: How do we fix it?
+
+526
+00:26:53,886 --> 00:26:58,023
+We can moan and groan, we can
+talk about it succeeded.
+
+527
+00:26:58,023 --> 00:27:00,381
+If you listen to Adam and Dave,
+it's a massive success.
+
+528
+00:27:00,381 --> 00:27:04,001
+Look at the adoption, look at
+all this, and I don't decry them
+
+529
+00:27:04,001 --> 00:27:04,001
+.
+
+530
+00:27:04,001 --> 00:27:08,243
+What I said was when Danny and
+Mark used the clickbait, has
+
+531
+00:27:08,263 --> 00:27:10,409
+podcasting 2.0 failed?
+
+532
+00:27:10,409 --> 00:27:15,179
+They could have equally said
+has podcasting 2.0 succeeded?
+
+533
+00:27:15,179 --> 00:27:16,643
+And then we could have said
+what does success look like?
+
+534
+00:27:16,643 --> 00:27:20,720
+And Adam and Dave gave their
+opinion of what success looks
+
+535
+00:27:20,820 --> 00:27:22,244
+like, and that's fine.
+
+536
+00:27:22,244 --> 00:27:26,837
+Tom Webster doesn't think that
+their opinion of success is the
+
+537
+00:27:26,897 --> 00:27:29,000
+same as his opinion of what
+success looks like.
+
+538
+00:27:29,000 --> 00:27:31,125
+So there is a gap between the
+two.
+
+539
+00:27:31,125 --> 00:27:35,979
+And what does podcasting 3.0
+then have to be?
+
+540
+00:27:35,979 --> 00:27:37,442
+What do the apps have to do?
+
+541
+00:27:37,442 --> 00:27:41,436
+Tom wants a big shiny button
+and he wants serendipity.
+
+542
+00:27:42,618 --> 00:27:46,126
+I actually and I'm probably
+going to be laughed out of every
+
+543
+00:27:46,126 --> 00:27:49,640
+podcast in the future I would
+say web 4.0.
+
+544
+00:27:49,640 --> 00:27:51,083
+Oh my God, did he just say that
+?
+
+545
+00:27:51,083 --> 00:27:54,169
+Web 4.0 is Gentic AI?
+
+546
+00:27:54,169 --> 00:27:58,824
+It's the idea of an interface
+that will be personalised to us,
+
+547
+00:27:58,824 --> 00:28:00,527
+voice enabled potentially.
+
+548
+00:28:00,527 --> 00:28:03,643
+We've all moved the creepy line
+, as I call it.
+
+549
+00:28:03,643 --> 00:28:06,934
+We now probably have a Google
+Home, alexa or whatever.
+
+550
+00:28:06,934 --> 00:28:09,761
+In our house, we've all
+interfaced to some sort of voice
+
+551
+00:28:09,761 --> 00:28:13,140
+system, even if dumb siri can't
+understand a word we say.
+
+552
+00:28:13,140 --> 00:28:16,232
+But we've all tried it and now
+we're getting more intelligent
+
+553
+00:28:16,273 --> 00:28:19,722
+versions of that and their
+interfaces to the web, and I
+
+554
+00:28:19,782 --> 00:28:23,357
+think what we're going to see
+with podcasting for dodo god,
+
+555
+00:28:23,659 --> 00:28:27,386
+there's another one to add to
+the book is going to be a user
+
+556
+00:28:27,426 --> 00:28:31,086
+interface where, hey, matt,
+you've got three comments,
+
+557
+00:28:31,127 --> 00:28:34,439
+you've got a new podcast ready
+for you and you're in the car,
+
+558
+00:28:34,538 --> 00:28:38,047
+hands-free, and it's talking,
+and I think Adam and Dave have
+
+559
+00:28:38,146 --> 00:28:41,279
+even said they've called it the
+Rachel Maddow problem, which is
+
+560
+00:28:41,780 --> 00:28:45,328
+they don't want to see the
+podcasting 1.0, 2.0.
+
+561
+00:28:46,355 --> 00:28:48,460
+Structure of lists and playlists
+.
+
+562
+00:28:48,460 --> 00:28:51,104
+And have I got through my email
+list?
+
+563
+00:28:51,104 --> 00:28:53,567
+Have I read all the episodes or
+listened to all the episodes?
+
+564
+00:28:53,567 --> 00:28:54,628
+Have I got through everything?
+
+565
+00:28:54,628 --> 00:28:55,509
+Right, I'm ready for next week.
+
+566
+00:28:55,509 --> 00:28:58,824
+And Rachel Maddow was talking
+about how she wants a
+
+567
+00:28:58,864 --> 00:29:02,059
+destination, a community, an end
+point, and I think we're
+
+568
+00:29:02,079 --> 00:29:05,277
+beginning to hear things like
+content, commerce and community
+
+569
+00:29:05,317 --> 00:29:08,115
+being the driving fact that you
+hear that from Substack, you
+
+570
+00:29:08,154 --> 00:29:12,166
+hear that from YouTube, you hear
+it from other platforms that
+
+571
+00:29:12,207 --> 00:29:16,000
+are trying to make that happen
+PodPay and I think those are the
+
+572
+00:29:16,000 --> 00:29:17,665
+driving thoughts.
+
+573
+00:29:17,665 --> 00:29:21,263
+So now we've got to look at oh,
+dare I say it, going back to
+
+574
+00:29:21,325 --> 00:29:21,905
+portals.
+
+575
+00:29:21,905 --> 00:29:24,453
+Even my word you know let's go
+back.
+
+576
+00:29:24,494 --> 00:29:25,555
+Speaker 1: Everything comes full
+circle.
+
+577
+00:29:25,835 --> 00:29:29,701
+Speaker 2: Yeah well, mike Homer
+, who was the driver at Netscape
+
+578
+00:29:29,701 --> 00:29:35,409
+for the Netscape portal, helped
+or instigated creating RSS it
+
+579
+00:29:35,449 --> 00:29:39,362
+wasn't Dave Weiner and the idea
+was that RSS would bring you the
+
+580
+00:29:39,362 --> 00:29:41,959
+weather, the sport, the news,
+and then it would be created
+
+581
+00:29:42,019 --> 00:29:43,083
+onto a portal page.
+
+582
+00:29:43,083 --> 00:29:45,509
+And Adam and Dave are
+fundamentally saying the Rachel
+
+583
+00:29:45,550 --> 00:29:48,463
+Maddow problem is what I want to
+create, rachel Maddow world,
+
+584
+00:29:49,134 --> 00:29:55,227
+and I want that world to be my
+blog, my events, my merch, my
+
+585
+00:29:55,288 --> 00:29:58,800
+podcast, whatever, and it all
+comes to one portal page.
+
+586
+00:29:58,800 --> 00:30:00,726
+So I think that's where we're
+heading.
+
+587
+00:30:00,726 --> 00:30:03,740
+And then there's an interface
+layer on top that will be voice.
+
+588
+00:30:03,740 --> 00:30:08,076
+How we get there, how soon we
+get there, I have no idea.
+
+589
+00:30:08,698 --> 00:30:11,082
+But my bigger question to you,
+matt, is who's going to lead the
+
+590
+00:30:11,082 --> 00:30:11,423
+charge?
+
+591
+00:30:11,423 --> 00:30:13,626
+Because, as I, because as I
+said when I woke up and said
+
+592
+00:30:13,646 --> 00:30:17,334
+well, if I want to call it
+podcasting 3.0, who do I have to
+
+593
+00:30:17,334 --> 00:30:18,076
+ask permission?
+
+594
+00:30:18,076 --> 00:30:22,405
+Do I have to go to adam and say
+, adam, is it okay that we now
+
+595
+00:30:22,465 --> 00:30:24,096
+start calling this podcasting
+3.0?
+
+596
+00:30:24,096 --> 00:30:27,579
+And adam will say I'm not the
+leader, so then I'll look at the
+
+597
+00:30:27,579 --> 00:30:28,160
+pod stage.
+
+598
+00:30:28,160 --> 00:30:30,303
+Davey, can I call it podcast?
+
+599
+00:30:30,303 --> 00:30:32,184
+Nope, nothing to do with me,
+mate.
+
+600
+00:30:32,184 --> 00:30:36,190
+Then I go James Cridland, do I
+ask you Nope, okay.
+
+601
+00:30:36,190 --> 00:30:39,141
+Head of Amazon, head of Apple,
+head of Spotify?
+
+602
+00:30:39,141 --> 00:30:44,278
+Who's the person who's going to
+anoint it and say yes, I grant
+
+603
+00:30:44,317 --> 00:30:47,046
+you the permission to use it as
+podcasting 3.0.
+
+604
+00:30:54,535 --> 00:30:55,740
+Speaker 1: And that goes back to
+tom's premise there is no one
+
+605
+00:30:55,760 --> 00:30:56,061
+at the tiller.
+
+606
+00:30:56,061 --> 00:30:56,463
+Yeah, so I'll get.
+
+607
+00:30:56,503 --> 00:30:57,528
+Speaker 2: I'll get kicked out
+of all the podcast events
+
+608
+00:30:57,548 --> 00:30:57,871
+alongside of you.
+
+609
+00:30:57,891 --> 00:31:00,961
+Speaker 1: Good, because I have
+another crazy idea so it's just
+
+610
+00:31:01,022 --> 00:31:02,708
+a good quick couple threads of
+thought here.
+
+611
+00:31:02,708 --> 00:31:06,637
+This is why I am such a huge
+advocate for open source and and
+
+612
+00:31:06,637 --> 00:31:12,027
+why I think my task in my
+online career life is to
+
+613
+00:31:12,126 --> 00:31:13,368
+advocate for open source.
+
+614
+00:31:13,368 --> 00:31:14,717
+It doesn't mean I'm a fanatic.
+
+615
+00:31:14,717 --> 00:31:18,690
+I'm not using the graphene OS
+phone and, like I'm detached
+
+616
+00:31:18,750 --> 00:31:20,194
+from you know, cell carriers.
+
+617
+00:31:20,194 --> 00:31:24,365
+But open source very important,
+because I think I don't have an
+
+618
+00:31:24,365 --> 00:31:25,407
+answer of who leads it.
+
+619
+00:31:25,407 --> 00:31:30,747
+But I think what we'll see is
+this trend in people realizing
+
+620
+00:31:30,807 --> 00:31:35,435
+that, oh, like the Maddow effect
+, yes, every publisher should be
+
+621
+00:31:35,435 --> 00:31:40,505
+omni-channel and, quite frankly
+, we had a stimulus, a steroid
+
+622
+00:31:41,125 --> 00:31:44,336
+of traffic when we had COVID
+right.
+
+623
+00:31:44,336 --> 00:31:46,804
+That's when I got hired at
+Castos Podcast Hosting.
+
+624
+00:31:46,804 --> 00:31:50,637
+I mean, we were selling podcast
+hosting accounts left and right
+
+625
+00:31:50,637 --> 00:31:50,637
+.
+
+626
+00:31:50,637 --> 00:31:53,637
+Private podcast feeds was a
+thing Companies were doing
+
+627
+00:31:53,657 --> 00:31:55,724
+because that's how they were
+communicating to people at home.
+
+628
+00:31:55,724 --> 00:32:01,846
+It was a massive shot of of
+purchasing and consumers coming
+
+629
+00:32:01,866 --> 00:32:03,921
+into podcasting and now we see
+this dip.
+
+630
+00:32:03,921 --> 00:32:06,564
+We also see this dip from
+organic traffic.
+
+631
+00:32:06,564 --> 00:32:09,862
+We see this dip from social
+media traffic because there's
+
+632
+00:32:09,902 --> 00:32:14,196
+just so much noise and Google's
+losing search and AI is up and
+
+633
+00:32:14,237 --> 00:32:14,517
+coming.
+
+634
+00:32:14,517 --> 00:32:21,269
+So a publisher who's trying to
+stay afloat without big money or
+
+635
+00:32:21,269 --> 00:32:26,442
+without spending on ads needs
+omni-channel audio video,
+
+636
+00:32:26,824 --> 00:32:31,340
+written newsletter and community
+right, it's the whole stack
+
+637
+00:32:31,803 --> 00:32:35,176
+that we need and what I'm
+looking for in the future.
+
+638
+00:32:35,176 --> 00:32:36,259
+This is the crazy theory.
+
+639
+00:32:36,259 --> 00:32:41,655
+Part is, with the introduction
+of AI, you want to have these
+
+640
+00:32:41,896 --> 00:32:45,469
+open standards to build from,
+because now people can build
+
+641
+00:32:45,609 --> 00:32:48,518
+that stack, like Rachel Maddow
+can build that stack.
+
+642
+00:32:48,518 --> 00:32:52,707
+Let's say, with AI, Proofread
+all your code, people, before
+
+643
+00:32:52,767 --> 00:32:57,306
+James throws a shoe at me, don't
+ship bad code.
+
+644
+00:32:57,306 --> 00:32:58,107
+Understand what you're doing.
+
+645
+00:32:58,107 --> 00:33:02,259
+But the point is, is open
+source allows us to have that
+
+646
+00:33:02,338 --> 00:33:05,286
+framework, so that, okay, I want
+to build from that.
+
+647
+00:33:05,286 --> 00:33:08,980
+I want to build my own stack,
+my own community with all of my
+
+648
+00:33:09,039 --> 00:33:11,744
+content in my little website app
+.
+
+649
+00:33:11,744 --> 00:33:16,421
+Right, matt can build a tiny,
+tiny version of TrueFans just
+
+650
+00:33:16,480 --> 00:33:17,563
+for Matt's content.
+
+651
+00:33:17,563 --> 00:33:21,796
+Or TrueFans can build the
+portal for Matt and Matt can
+
+652
+00:33:21,955 --> 00:33:22,537
+adopt that.
+
+653
+00:33:22,537 --> 00:33:28,807
+I think this is why we need to
+keep open source available, so
+
+654
+00:33:28,887 --> 00:33:31,540
+that we have something to pull
+from, so that it's not closed
+
+655
+00:33:31,580 --> 00:33:35,143
+source and that innovation just
+doesn't come from closed source
+
+656
+00:33:35,182 --> 00:33:35,604
+software.
+
+657
+00:33:35,644 --> 00:33:37,836
+When it comes to, you know,
+podcasting, listening
+
+658
+00:33:37,916 --> 00:33:39,500
+experiences, you know.
+
+659
+00:33:39,500 --> 00:33:43,028
+So my crazy world is advocate
+for this stuff.
+
+660
+00:33:43,028 --> 00:33:47,801
+Let people know that RSS is
+alive and well dare I say that
+
+661
+00:33:48,182 --> 00:33:51,426
+and that we have a framework to
+pull from and maybe the new
+
+662
+00:33:51,948 --> 00:33:55,640
+leaders come from the market
+shift.
+
+663
+00:33:55,640 --> 00:33:56,882
+Youtube is great.
+
+664
+00:33:56,882 --> 00:34:00,656
+Now they want podcasts, they're
+friendly with podcasts, but how
+
+665
+00:34:00,656 --> 00:34:03,685
+many times have we seen
+something end up in the Google
+
+666
+00:34:03,727 --> 00:34:04,288
+graveyard?
+
+667
+00:34:04,288 --> 00:34:07,115
+Right, it's only a matter of
+time.
+
+668
+00:34:07,115 --> 00:34:09,559
+Hey, youtube's the biggest
+place for podcasting.
+
+669
+00:34:09,559 --> 00:34:12,302
+Yes, because they quite
+literally shut down the Google
+
+670
+00:34:12,322 --> 00:34:16,228
+podcast app and they said all of
+you come over here now.
+
+671
+00:34:16,228 --> 00:34:19,501
+So, yes, okay, great, it's the
+it, because it's the only place
+
+672
+00:34:19,561 --> 00:34:21,907
+on Google I literally have to
+put my podcast now.
+
+673
+00:34:22,594 --> 00:34:25,420
+So I think what we'll see is
+this market shift where
+
+674
+00:34:25,501 --> 00:34:29,217
+eventually, the top level money
+dries out at the big places.
+
+675
+00:34:29,217 --> 00:34:32,625
+They tighten the grip around,
+like distribution and what you
+
+676
+00:34:32,644 --> 00:34:35,378
+can do with a podcast, and
+inevitably, like it happened to
+
+677
+00:34:35,398 --> 00:34:38,766
+Spotify and then YouTube came in
+, inevitably another player
+
+678
+00:34:38,827 --> 00:34:39,248
+shows up.
+
+679
+00:34:39,248 --> 00:34:42,902
+But I think the new leadership
+are going to come from people
+
+680
+00:34:43,021 --> 00:34:45,086
+who are looking at these big
+platforms going.
+
+681
+00:34:45,086 --> 00:34:48,117
+You know what I actually don't
+need, that I don't need to be on
+
+682
+00:34:48,117 --> 00:34:48,777
+YouTube anymore.
+
+683
+00:34:48,777 --> 00:34:52,465
+I can spin up, actually, my own
+little video library, because
+
+684
+00:34:52,626 --> 00:34:56,472
+AI has helped me do it and cost
+of distributing video at a small
+
+685
+00:34:56,472 --> 00:34:59,940
+scale actually isn't that bad,
+so I can start to build my own
+
+686
+00:35:00,302 --> 00:35:02,807
+omni-channel stack the Maddow
+effect once again.
+
+687
+00:35:02,807 --> 00:35:05,721
+Yeah, I don't have a direct
+answer who will lead it, but I
+
+688
+00:35:05,760 --> 00:35:10,360
+have a hope that more people
+will spin up their own, you know
+
+689
+00:35:10,360 --> 00:35:13,893
+efforts leveraging Podcasting
+2.0 and other open source
+
+690
+00:35:14,074 --> 00:35:16,001
+efforts to serve their audience.
+
+691
+00:35:16,875 --> 00:35:19,885
+Speaker 2: Yeah, again, I don't
+know who will lead the charge,
+
+692
+00:35:20,655 --> 00:35:23,684
+but Aesop's fable comes to mind
+the tortoise and the hare.
+
+693
+00:35:23,684 --> 00:35:26,021
+Those systems are always the
+hare.
+
+694
+00:35:26,021 --> 00:35:29,516
+They are always the ones who
+have the deeper pockets, the
+
+695
+00:35:29,556 --> 00:35:32,826
+better marketing, the
+engineering teams that can go
+
+696
+00:35:32,894 --> 00:35:37,184
+and build proprietary technology
+, but it's the tortoise, behind
+
+697
+00:35:37,684 --> 00:35:40,818
+which, I think, is the open
+source that then comes back and
+
+698
+00:35:40,878 --> 00:35:44,206
+eventually, look at you know the
+thing that makes me laugh the
+
+699
+00:35:44,246 --> 00:35:48,166
+most, when I was at netscape,
+we've, we fought ie, and now ie
+
+700
+00:35:48,226 --> 00:35:49,228
+is basically chrome.
+
+701
+00:35:49,228 --> 00:35:52,184
+So microsoft edge is chrome and
+chrome is basically firefox,
+
+702
+00:35:52,105 --> 00:35:53,036
+and fire Edge is Chrome and
+Chrome is basically Firefox and
+
+703
+00:35:53,056 --> 00:35:54,623
+Firefox is basically Netscape.
+
+704
+00:35:54,623 --> 00:35:57,876
+Right, so the thing came full
+circle eventually, where
+
+705
+00:35:57,896 --> 00:36:02,096
+Microsoft adopted the open
+standard underlying it, and I
+
+706
+00:36:02,135 --> 00:36:07,360
+think I don't suspect that
+Spotify or YouTube will do
+
+707
+00:36:07,420 --> 00:36:08,664
+anything anytime soon.
+
+708
+00:36:08,664 --> 00:36:09,246
+They don't need to.
+
+709
+00:36:09,246 --> 00:36:11,684
+They've got massive revenues
+and massive market share.
+
+710
+00:36:11,684 --> 00:36:19,597
+But I do think that there will
+be a point where they go oh, how
+
+711
+00:36:19,597 --> 00:36:20,018
+can we evolve?
+
+712
+00:36:20,018 --> 00:36:22,324
+And and the thing that I do
+hope and this is my last point,
+
+713
+00:36:22,403 --> 00:36:25,128
+I guess is Apple is missing in
+action.
+
+714
+00:36:25,614 --> 00:36:29,762
+I think Apple could be the
+champion of the open standards
+
+715
+00:36:30,161 --> 00:36:30,702
+community.
+
+716
+00:36:30,702 --> 00:36:34,509
+I think Apple could be the
+counterweight to Spotify and
+
+717
+00:36:34,550 --> 00:36:36,541
+YouTube and they're failing.
+
+718
+00:36:36,541 --> 00:36:38,121
+They're just failing.
+
+719
+00:36:38,121 --> 00:36:43,126
+I joke with James, the IE7 of
+podcasting.
+
+720
+00:36:43,126 --> 00:36:44,902
+They're an awful client.
+
+721
+00:36:44,902 --> 00:36:49,657
+They've not innovated for God
+knows how long and my worry is
+
+722
+00:36:49,778 --> 00:36:52,144
+that Apple themselves know Apple
+themselves.
+
+723
+00:36:52,164 --> 00:36:55,123
+This week, mark Gruber basically
+threw Apple under the bus.
+
+724
+00:36:55,123 --> 00:36:58,257
+The number one Apple fan
+basically said Apple
+
+725
+00:36:58,297 --> 00:37:00,630
+intelligence is another year
+away.
+
+726
+00:37:00,630 --> 00:37:01,355
+It's failed.
+
+727
+00:37:01,355 --> 00:37:05,425
+And I think, when I look at
+what we started off with, saying
+
+728
+00:37:05,425 --> 00:37:09,226
+that how great the podcasting
+community has got to get
+
+729
+00:37:09,686 --> 00:37:10,978
+transcripts and the TXT tags
+into Apple.
+
+730
+00:37:10,978 --> 00:37:12,891
+I want has got to get
+transcripts and the txt tags
+
+731
+00:37:12,911 --> 00:37:13,112
+into apple.
+
+732
+00:37:13,112 --> 00:37:17,068
+I want apple then to adopt the
+person tag and and the other
+
+733
+00:37:17,108 --> 00:37:21,639
+tags, the location tag and all
+these tags, and be that company
+
+734
+00:37:21,840 --> 00:37:25,987
+that is the champion of
+podcasting 2.0 or the new name
+
+735
+00:37:26,027 --> 00:37:30,307
+space, and adopt as many tags as
+they can, and only then do.
+
+736
+00:37:30,307 --> 00:37:33,177
+I think we'll get a
+counterweight to Spotify and
+
+737
+00:37:33,237 --> 00:37:36,603
+YouTube, because Apple has the
+marketing clout behind them and
+
+738
+00:37:36,623 --> 00:37:38,447
+the market share to do it.
+
+739
+00:37:38,447 --> 00:37:42,224
+But here's the kicker Don't
+hold your breath, because
+
+740
+00:37:42,244 --> 00:37:43,025
+they're not going to do it.
+
+741
+00:37:45,275 --> 00:37:47,780
+Speaker 1: Yeah Well, yeah, I
+guess, never say never.
+
+742
+00:37:47,780 --> 00:37:51,262
+But I agree with you, like I,
+there needs to be a continued
+
+743
+00:37:51,302 --> 00:37:53,195
+champion for a podcasting 2.0.
+
+744
+00:37:53,195 --> 00:37:57,164
+Right now, it's still herding
+cats, which are, you know, the
+
+745
+00:37:57,184 --> 00:38:00,318
+community behind podcasting 2.0,
+the hosts, the app developers,
+
+746
+00:38:01,039 --> 00:38:04,715
+um, and the podcasters, right,
+getting everyone on board, and I
+
+747
+00:38:04,715 --> 00:38:08,324
+, you know, I think that all I
+can do is continue to advocate
+
+748
+00:38:08,385 --> 00:38:10,429
+for it so that light doesn't
+burn out.
+
+749
+00:38:10,429 --> 00:38:12,773
+In my opinion, matt.
+
+750
+00:38:12,934 --> 00:38:14,518
+Speaker 2: Matt medeiros, thank
+you so much.
+
+751
+00:38:14,518 --> 00:38:16,985
+Thank you for coming on and
+sharing your thoughts with us.
+
+752
+00:38:16,985 --> 00:38:22,202
+Podcasting 2.0, 3.0, 4.0 is not
+going to die and there are too
+
+753
+00:38:22,222 --> 00:38:23,925
+many good people behind it.
+
+754
+00:38:23,925 --> 00:38:28,039
+But I do think it's not going
+to go as fast or as far as
+
+755
+00:38:28,099 --> 00:38:31,385
+people think and it may take a
+little time for the tortoise to
+
+756
+00:38:31,425 --> 00:38:32,347
+catch up to the hare.
+
+757
+00:38:32,347 --> 00:38:37,197
+But when it does look out hare,
+we're going to win, I agree.
+
+758
+00:38:37,197 --> 00:38:39,902
+I agree, sam, get updated every
+day.
+
+759
+00:38:39,902 --> 00:38:43,181
+Subscribe to our newsletter at
+podnewsnet.
+
+760
+00:38:44,315 --> 00:38:46,063
+Speaker 1: Tell your friends and
+grow the show.
+
+761
+00:38:46,255 --> 00:38:47,079
+Speaker 2: And support us.
+
+762
+00:38:48,235 --> 00:38:51,079
+Speaker 1: The Pod News Weekly
+Review will return next week.
+
+763
+00:38:51,079 --> 00:38:52,224
+Keep listening.
