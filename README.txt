@@ -2,8 +2,10 @@ Podnews Weekly Review - Transcript Analysis
 ============================================
 
 This project analyzes transcripts from the Podnews Weekly Review podcast
-(https://podnews.net/podcast/i8xe9) to extract insights about the podcasting
-industry.
+(https://weekly.podnews.net) to extract insights about the podcasting industry.
+
+This report is presented by The Podcast Setup (https://thepodcastsetup.com)
+and is not affiliated with Podnews, James Cridland, or Sam Sethi.
 
 What This Project Does
 ----------------------
@@ -70,5 +72,5 @@ Podcast content belongs to Podnews Weekly Review.
 
 Credits
 -------
-Podnews Weekly Review: https://podnews.net/podcast/i8xe9
-Hosted by James Cridland and Sam Sethi
+Report by: The Podcast Setup (https://thepodcastsetup.com)
+Source podcast: Podnews Weekly Review (https://weekly.podnews.net)
